@@ -493,10 +493,8 @@ button{background:none;border:0;padding:0;cursor:pointer}
   </section>
 
   <section class="view" id="view-info" hidden>
-    <div class="section"><h2>航班</h2><span class="n"></span></div>
-    <div class="stack">
-      <div class="empty">還沒有航班資訊</div>
-    </div>
+    <div class="section"><h2>航班</h2><span class="n">都是當地時間</span></div>
+    <div class="stack" id="flights"></div>
     <div class="section"><h2>打包清單</h2><span class="n" id="pack-n"></span></div>
     <div class="prog"><i id="pack-prog"></i></div>
     <div class="list" id="pack-list"></div>
@@ -554,10 +552,15 @@ button{background:none;border:0;padding:0;cursor:pointer}
 (() => {
 const $ = (s, el = document) => el.querySelector(s);
 const DAYS = [
-  { m: 1, d: 15, w: '五', place: 'Osaka', sub: '抵達' }, { m: 1, d: 16, w: '六', place: 'Osaka', sub: '還沒排行程' },
+  { m: 1, d: 15, w: '五', place: 'Osaka', sub: '21:45 抵達關西機場' }, { m: 1, d: 16, w: '六', place: 'Osaka', sub: '還沒排行程' },
   { m: 1, d: 17, w: '日', place: 'Osaka', sub: '還沒排行程' }, { m: 1, d: 18, w: '一', place: 'Osaka', sub: '還沒排行程' },
   { m: 1, d: 19, w: '二', place: 'Osaka', sub: '還沒排行程' }, { m: 1, d: 20, w: '三', place: 'Osaka', sub: '還沒排行程' },
-  { m: 1, d: 21, w: '四', place: 'Osaka', sub: '回家' },
+  { m: 1, d: 21, w: '四', place: 'Osaka', sub: '20:55 關西機場起飛回家' },
+];
+// Local times at each airport (Japan is one hour ahead of Taiwan). `end` is when the flight stops being "next" in the info hero.
+const FLIGHTS = [
+  { leg: '去程', no: 'GK 54', air: 'Jetstar Japan', m: 1, d: 15, w: '五', from: 'TPE', fromZh: '桃園', dep: '18:15', to: 'KIX', toZh: '關西', arr: '21:45', dur: '飛約 2 小時 30 分', end: new Date(2027, 0, 15, 21, 45) },
+  { leg: '回程', no: 'AK 177', air: 'AirAsia', m: 1, d: 21, w: '四', from: 'KIX', fromZh: '關西', dep: '20:55', to: 'TPE', toZh: '桃園', arr: '23:15', dur: '飛約 3 小時 20 分', end: new Date(2027, 0, 21, 20, 55) },
 ];
 const CATS = { outdoor: '戶外', sight: '景點', food: '吃喝', shop: '伴手禮', stay: '住宿' };
 const MEMBERS = ['子庭', '彥文'];
@@ -662,7 +665,8 @@ function renderHero() {
     h.innerHTML = `<div class="eyebrow">記帳 · ${MEMBERS.length} 人</div><div class="hero-big money">${t.n ? 'NT$ ' + fmtN(t.total) : 'NT$ 0'}</div><div class="hero-lead">${t.n ? `每人約 <b>NT$ ${fmtN(t.total / MEMBERS.length)}</b> · ${t.n} 筆 · 1 TWD = ${S.fx} JPY` : '還沒有消費，按下面的＋開始記'}</div>`;
     tb.innerHTML = `<span>記帳</span><small>NT$ ${fmtN(t.total)} · ${t.n} 筆</small>`;
   } else {
-    h.innerHTML = `<div class="eyebrow">航班 · 1 月 15 日出發</div><div class="hero-big zh">還沒有<br>航班</div><div class="hero-lead">訂好機票再把航班填進來</div>`;
+    const f = FLIGHTS.find(x => now() < x.end) || FLIGHTS[FLIGHTS.length - 1];
+    h.innerHTML = `<div class="eyebrow">${f.leg} · ${f.m} 月 ${f.d} 日 週${f.w}</div><div class="hero-big">${esc(f.no)}</div><div class="hero-lead"><b>${f.dep}</b> ${f.fromZh}起飛${f.arr ? ` · ${f.arr} 抵達${f.toZh}` : ''}</div>`;
     tb.innerHTML = `<span>資訊</span><small>航班 · 備忘</small>`;
   }
 }
@@ -1030,6 +1034,16 @@ document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click'
   const v = b.dataset.copy;
   navigator.clipboard?.writeText(v).then(() => toast('已複製 ' + v)).catch(() => { const r = document.createRange(); r.selectNodeContents($('#pnr')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); });
 }));
+
+/* ---------- flights ---------- */
+function renderFlights() {
+  $('#flights').innerHTML = FLIGHTS.map(f => `<div class="flight">
+    <div class="code"><span>${f.leg} · ${f.m} 月 ${f.d} 日 週${f.w}</span><b>${esc(f.no)}</b></div>
+    <div class="legs"><div class="leg"><div class="city">${f.from}</div><div class="time">${f.dep}</div></div><div class="line"></div><div class="leg to"><div class="city">${f.to}</div><div class="time">${f.arr}</div></div></div>
+    <div class="meta">${[f.air, `${f.fromZh} → ${f.toZh}`, f.dur].filter(Boolean).join(' · ')}</div>
+  </div>`).join('');
+}
+renderFlights();
 
 /* ---------- data ---------- */
 function renderAll() { renderDays(); renderPlan(); renderCats(); renderIdeas(); renderNotes(); renderPacking(); renderExpenses(); renderHero(); renderWho(); }
