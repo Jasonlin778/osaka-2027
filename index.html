@@ -269,6 +269,9 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .flight .line::before{content:"";position:absolute;left:0;top:-3px;width:7px;height:7px;border-radius:50%;border:1.5px solid var(--fg);background:var(--bg)}
 .flight .line::after{content:"";position:absolute;right:0;top:-3px;width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}
 .flight .meta{font-size:13px;letter-spacing:-.006em;color:var(--muted);margin-top:14px;padding-top:12px;border-top:1px dashed var(--faint)}
+.stay-name{font-family:var(--display);font-size:22px;font-weight:300;letter-spacing:-.02em;line-height:1.2;margin:10px 0 0}
+.flight.stay .meta{line-height:1.6;margin-top:10px}
+.flight.stay .ghostbtn{margin:10px 0 0;text-decoration:none}
 .kv{display:grid;grid-template-columns:1fr auto;gap:0 16px;padding:4px 20px}
 .kv div{padding:13px 0;border-bottom:1px solid var(--faint);font-size:15px;letter-spacing:-.012em;min-width:0}
 .kv div:nth-last-child(-n+2){border-bottom:0}
@@ -495,6 +498,8 @@ button{background:none;border:0;padding:0;cursor:pointer}
   <section class="view" id="view-info" hidden>
     <div class="section"><h2>航班</h2><span class="n">都是當地時間</span></div>
     <div class="stack" id="flights"></div>
+    <div class="section"><h2>住宿</h2><span class="n">都在梅田</span></div>
+    <div class="stack" id="stays"></div>
     <div class="section"><h2>打包清單</h2><span class="n" id="pack-n"></span></div>
     <div class="prog"><i id="pack-prog"></i></div>
     <div class="list" id="pack-list"></div>
@@ -511,13 +516,13 @@ button{background:none;border:0;padding:0;cursor:pointer}
     <div id="notes-list"></div>
     <div class="section"><h2>照片來源</h2></div>
     <div class="kv credits">
-      <div class="k">道頓堀</div><div class="v">Martin Falbisoner · CC BY-SA 4.0</div>
-      <div class="k">大阪城</div><div class="v">Martin Falbisoner · CC BY-SA 4.0</div>
-      <div class="k">伏見稻荷</div><div class="v">Basile Morin · CC BY-SA 4.0</div>
+      <div class="k">梅田夜景</div><div class="v">掬茶 · CC BY-SA 4.0</div>
+      <div class="k">新世界通天閣</div><div class="v">Sakai Yayoi · CC0</div>
       <div class="k">東大寺</div><div class="v">Martin Falbisoner · CC BY-SA 4.0</div>
-      <div class="k">清水寺</div><div class="v">Martin Falbisoner · CC BY-SA 4.0</div>
+      <div class="k">Grand Green 大阪</div><div class="v">Fotoinjp · CC BY 4.0</div>
+      <div class="k">錦市場</div><div class="v">ignis · CC BY-SA 3.0</div>
       <div class="k">神戶港</div><div class="v">Martin Falbisoner · CC BY-SA 4.0</div>
-      <div class="k">大阪城夜景</div><div class="v">Martin Falbisoner · CC BY-SA 4.0</div>
+      <div class="k">道頓堀</div><div class="v">Martin Falbisoner · CC BY-SA 4.0</div>
       <div class="k">嵐山竹林</div><div class="v">Basile Morin · CC BY-SA 4.0</div>
       <div class="k">道頓堀招牌</div><div class="v">DXR · CC BY-SA 4.0</div>
       <div class="k">梅田</div><div class="v">DXR · CC BY-SA 4.0</div>
@@ -552,22 +557,26 @@ button{background:none;border:0;padding:0;cursor:pointer}
 (() => {
 const $ = (s, el = document) => el.querySelector(s);
 const DAYS = [
-  { m: 1, d: 15, w: '五', place: 'Osaka', sub: '21:45 抵達關西機場' }, { m: 1, d: 16, w: '六', place: 'Osaka', sub: '還沒排行程' },
-  { m: 1, d: 17, w: '日', place: 'Osaka', sub: '還沒排行程' }, { m: 1, d: 18, w: '一', place: 'Osaka', sub: '還沒排行程' },
-  { m: 1, d: 19, w: '二', place: 'Osaka', sub: '還沒排行程' }, { m: 1, d: 20, w: '三', place: 'Osaka', sub: '還沒排行程' },
-  { m: 1, d: 21, w: '四', place: 'Osaka', sub: '20:55 關西機場起飛回家' },
+  { m: 1, d: 15, w: '五', place: 'Osaka', sub: '21:45 抵達關西機場' }, { m: 1, d: 16, w: '六', place: 'Osaka', sub: '天王寺 · 日本橋 · 難波' },
+  { m: 1, d: 17, w: '日', place: 'Nara', sub: '奈良公園 · 東大寺 · 阿倍野夜景' }, { m: 1, d: 18, w: '一', place: 'Umeda', sub: '中崎町 · 梅田 · 換飯店' },
+  { m: 1, d: 19, w: '二', place: 'Kyoto', sub: '京都站 · 錦市場 · 寺町' }, { m: 1, d: 20, w: '三', place: 'Kobe', sub: '新神戶 · 北野 · 元町 · 港邊' },
+  { m: 1, d: 21, w: '四', place: 'Umeda', sub: '20:55 關西機場起飛回家' },
 ];
 // Local times at each airport (Japan is one hour ahead of Taiwan). `end` is when the flight stops being "next" in the info hero.
 const FLIGHTS = [
   { leg: '去程', no: 'GK 54', air: 'Jetstar Japan', m: 1, d: 15, w: '五', from: 'TPE', fromZh: '桃園', dep: '18:15', to: 'KIX', toZh: '關西', arr: '21:45', dur: '飛約 2 小時 30 分', end: new Date(2027, 0, 15, 21, 45) },
   { leg: '回程', no: 'AK 177', air: 'AirAsia', m: 1, d: 21, w: '四', from: 'KIX', fromZh: '關西', dep: '20:55', to: 'TPE', toZh: '桃園', arr: '23:15', dur: '飛約 3 小時 20 分', end: new Date(2027, 0, 21, 20, 55) },
 ];
+const STAYS = [
+  { when: '1/15 – 1/18', nights: '3 晚', name: 'Hotel Villa Fontaine Grand 大阪梅田', addr: '大阪市北区曽根崎 2-15-9 梅田ガーデン 4–8F', times: 'Check-in 15:00 · 退房 11:00', how: 'JR 大阪站御堂筋南口走約 6 分，地鐵東梅田 2 號出口約 2 分', q: 'Hotel Villa Fontaine Grand Osaka Umeda' },
+  { when: '1/18 – 1/21', nights: '3 晚', name: 'Hotel Hankyu GRAN RESPIRE OSAKA', addr: '大阪市北区大深町 5-54 Grand Green 大阪 南館，櫃台在 5F', times: 'Check-in 15:00 · 退房 12:00', how: 'JR 大阪站うめきた地下口、西口走約 4 分；2F 入口 0:30–6:00 關閉', q: 'Hotel Hankyu Gran Respire Osaka' },
+];
 const CATS = { outdoor: '戶外', sight: '景點', food: '吃喝', shop: '伴手禮', stay: '住宿' };
 const MEMBERS = ['子庭', '彥文'];
 const ECATS = { food: ['🍜', '吃喝'], transport: ['🚗', '交通'], stay: ['🏡', '住宿'], play: ['🎡', '玩樂'], shop: ['🛍️', '購物'], other: ['💸', '其他'] };
 const INI = m => m.replace(/^蔡/, '').slice(0, 1).toUpperCase();
 const inis = names => names.length ? `<span class="ini">${names.map(m => `<i title="${esc(m)}">${esc(INI(m))}</i>`).join('')}</span>` : '';
-const WXPOS = { Osaka: [34.6937, 135.5023] };
+const WXPOS = { Osaka: [34.6937, 135.5023], Umeda: [34.7025, 135.4959], Nara: [34.6851, 135.8048], Kyoto: [35.0116, 135.7681], Kobe: [34.6901, 135.1955] };
 const WMO = c => c <= 1 ? ['☀️', '晴'] : c === 2 ? ['⛅', '多雲'] : c === 3 ? ['☁️', '陰'] : c < 50 ? ['🌫', '霧'] : c < 60 ? ['🌦', '毛毛雨'] : c < 70 ? ['🌧', '雨'] : c < 80 ? ['🌧', '雨'] : c < 90 ? ['🌦', '陣雨'] : ['⛈', '雷雨'];
 const fmtN = n => Math.round(n).toLocaleString('en-US');
 const fmtAmt = (n, cur) => cur === 'JPY' ? '¥ ' + fmtN(n) : 'NT$ ' + fmtN(n);
@@ -576,7 +585,7 @@ const GLYPH = { outdoor: '山', sight: '寺', food: '食', shop: '禮', stay: '�
 const LINK_LABEL = { stay: '訂房', shop: '哪裡買', food: '地圖', sight: '地圖', outdoor: '地圖' };
 const THUMBS = new Set([]);
 const PHOTOS = {
-  day: ['img/dotonbori.jpg', 'img/osakajo.jpg', 'img/fushimi-inari.jpg', 'img/todaiji.jpg', 'img/kiyomizu.jpg', 'img/kobe.jpg', 'img/osakajo-night.jpg'],
+  day: ['img/umeda-night.jpg', 'img/shinsekai.jpg', 'img/todaiji.jpg', 'img/grand-green.jpg', 'img/nishiki.jpg', 'img/kobe.jpg', 'img/umeda-view.jpg'],
   ideas: 'img/arashiyama.jpg', info: 'img/dotonbori.jpg', cost: 'img/dotonbori-neon.jpg',
 };
 let photoCur = null, photoFlip = false;
@@ -1044,6 +1053,12 @@ function renderFlights() {
   </div>`).join('');
 }
 renderFlights();
+$('#stays').innerHTML = STAYS.map(h => `<div class="flight stay">
+    <div class="code"><span>${h.when}</span><b>${h.nights}</b></div>
+    <div class="stay-name">${esc(h.name)}</div>
+    <div class="meta">${esc(h.addr)}<br>${esc(h.times)}<br>${esc(h.how)}</div>
+    <a class="ghostbtn" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(h.q)}" target="_blank" rel="noopener">地圖 ↗</a>
+  </div>`).join('');
 
 /* ---------- data ---------- */
 function renderAll() { renderDays(); renderPlan(); renderCats(); renderIdeas(); renderNotes(); renderPacking(); renderExpenses(); renderHero(); renderWho(); }
