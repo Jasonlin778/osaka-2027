@@ -182,6 +182,80 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .tl-item .note{font-size:14px;letter-spacing:-.01em;color:var(--muted);margin-top:4px;overflow-wrap:anywhere;white-space:pre-line;line-height:1.45}
 .tl-item .tag{display:inline-block;margin-top:8px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:3px 8px;border-radius:999px}
 
+.tl-item .card{padding:0;overflow:hidden;cursor:pointer}
+.pic{position:relative;display:block;width:100%;background:var(--ctl);overflow:hidden}
+.tl-item .pic{aspect-ratio:2.1/1}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.tl-item .main{display:block;width:100%;text-align:left}
+.tl-item .title{display:block;padding:12px 16px 0}
+.tl-item .card>.rich,.alt>.rich{padding:6px 16px 0}
+.tl-item .card::after{content:"";display:block;height:14px}
+.tl-item .tag{position:absolute;left:10px;top:10px;margin:0;background:var(--accent);color:var(--on-accent)}
+/* notes: the app formats plain text, so editing stays plain typing */
+.rich{font-size:14px;letter-spacing:-.01em;line-height:1.5;color:var(--muted);overflow-wrap:anywhere}
+.rich p{margin:4px 0 0}
+.rich ul{list-style:none;margin:4px 0 0;padding:0}
+.rich li{position:relative;padding-left:13px;margin-top:3px}
+.rich li::before{content:"";position:absolute;left:1px;top:.62em;width:4px;height:4px;border-radius:50%;background:var(--muted2)}
+.rich b{font-weight:600;color:var(--fg)}
+.rich .yen{font-family:var(--display);font-weight:500;color:var(--accent);white-space:nowrap}
+.rich .tm{font-family:var(--display);font-weight:500;color:var(--fg);font-variant-numeric:tabular-nums;white-space:nowrap}
+.rich .warn{font-weight:600;color:var(--danger)}
+.rich .sub{margin:12px 0 2px;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted)}
+.pl{display:flex;align-items:center;gap:9px;width:100%;text-align:left;padding:8px 0;border-bottom:1px solid var(--faint);font-size:14px;line-height:1.35;min-width:0}
+.pl:last-child{border-bottom:0}
+.pl i{flex:0 0 7px;width:7px;height:7px;border-radius:50%;background:var(--dot,var(--muted2))}
+.pl span{flex:1;min-width:0}
+.pl b{font-weight:500;color:var(--fg)}
+.pl small{font-size:12.5px;color:var(--muted);margin-left:6px}
+.pl em{flex:0 0 auto;font-style:normal;font-size:11.5px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:3px 8px;border-radius:999px}
+.pl:active{opacity:.6}
+.skip .pl{padding:6px 0}.skip .pl b{color:var(--muted);font-weight:400}
+/* route options under a day */
+.alts{margin-bottom:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.alt{display:flex;flex-direction:column;overflow:hidden;cursor:pointer;min-width:0;padding-bottom:12px;transition:transform .2s var(--ease-std)}
+.alt:active{transform:scale(.98)}
+.alt .pic{aspect-ratio:2/1}
+.alt .lb{position:absolute;left:8px;top:8px;font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff}
+.alt .main{display:block;width:100%;text-align:left}
+.alt .t{display:block;font-family:var(--display);font-size:24px;font-weight:300;letter-spacing:-.02em;line-height:1;padding:11px 12px 0;font-variant-numeric:tabular-nums}
+.alt .t small{font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:0;color:var(--muted);margin-left:5px}
+.alt .n{display:block;font-size:14px;font-weight:600;line-height:1.3;padding:5px 12px 0}
+.alt>.rich{padding:2px 12px 0;font-size:13px}
+.alt.best{grid-column:1/-1;box-shadow:inset 0 1px 0 var(--hilite),var(--glow)}
+.alt.best .pic{aspect-ratio:3/1}
+.alt:last-child:nth-child(even){grid-column:1/-1}
+.alt:last-child:nth-child(even) .pic{aspect-ratio:3/1}
+.alt.best .lb{background:var(--accent);color:var(--on-accent)}
+/* detail sheet: photo, notes, menu, map link */
+.sheet.detail{padding:0;display:flex;flex-direction:column;max-height:88svh;overflow:hidden;background:var(--bg)!important}
+.detail .scroll{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-bottom:12px}
+.detail .pic{aspect-ratio:16/9}
+.detail .pic small{position:absolute;right:10px;bottom:8px;font-size:10.5px;color:#fff;background:rgba(0,0,0,.45);padding:2px 7px;border-radius:999px}
+.detail .x{position:absolute;right:12px;top:12px;z-index:2;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;font-size:20px;font-weight:300;display:grid;place-items:center;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.detail .x.back{right:auto;left:12px}
+.detail .in{padding:18px 20px 4px}
+.detail .when{font-size:13px;font-weight:600;color:var(--accent)}
+.sheet.detail h2{margin:3px 0 0;font-family:var(--sans);font-size:22px;font-weight:600;line-height:1.25;letter-spacing:-.02em}
+.detail .ja{font-size:13px;color:var(--muted);margin-top:3px}
+.detail .rich{font-size:15px;margin-top:8px}
+.detail .sec{margin:22px 0 4px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.detail .sec h3{margin:0;font-size:17px;font-weight:600}
+.detail .sec small{font-size:12px;color:var(--muted);text-align:right}
+.detail .sec a{color:var(--accent);font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
+.mi{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:9px 0;border-bottom:1px solid var(--faint);font-size:15px;line-height:1.35}
+.mi:last-of-type{border-bottom:0}
+.mi span{min-width:0}
+.mi small{display:block;font-size:12px;color:var(--muted)}
+.mi .star{font-size:11px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:2px 7px;border-radius:999px;margin-left:6px;white-space:nowrap}
+.mi .yen{flex:0 0 auto;max-width:42%;text-align:right;font-family:var(--display);color:var(--fg);font-variant-numeric:tabular-nums}
+.mi .yen.q{font-size:13px;color:var(--muted2);font-family:var(--sans)}
+.detail .alert{margin:12px 0 0;padding:10px 13px;border-radius:14px;font-size:14px;line-height:1.45;background:color-mix(in oklch,var(--danger) 10%,transparent);color:var(--fg)}
+.detail .foot{display:flex;gap:10px;padding:12px 20px calc(14px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--faint)}
+.detail .foot .btn{text-align:center;text-decoration:none;font-size:16px;padding:13px 18px}
+.credits .v a{color:inherit}
+.more{margin-top:12px}.more summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--accent);padding:8px 0}.more .kv{margin-top:8px;grid-template-columns:1fr 1.2fr}
+
 /* ---------- ideas ---------- */
 .banner{position:relative;display:block;width:100%;border:0;padding:0;text-align:left;cursor:pointer;height:132px;border-radius:var(--r-card);overflow:hidden;margin:4px 0 6px;text-decoration:none;color:#fff;box-shadow:var(--shadow-lg);isolation:isolate;transition:transform .2s var(--ease-std)}
 .banner:active{transform:scale(.985)}
@@ -527,6 +601,7 @@ button{background:none;border:0;padding:0;cursor:pointer}
       <div class="k">道頓堀招牌</div><div class="v">DXR · CC BY-SA 4.0</div>
       <div class="k">梅田</div><div class="v">DXR · CC BY-SA 4.0</div>
     </div>
+    <details class="more"><summary>行程照片來源（都有裁切縮小）</summary><div class="kv credits" id="credits"></div></details>
   </section>
 </div>
 
@@ -551,6 +626,7 @@ button{background:none;border:0;padding:0;cursor:pointer}
     <button type="submit" class="btn" id="save">儲存</button>
   </div>
 </form>
+<div class="sheet detail" id="detail" role="dialog" aria-modal="true" aria-label="詳細" inert></div>
 <div class="toast glass" id="toast"></div>
 
 <script>
@@ -660,7 +736,7 @@ function renderHero() {
   const h = $('#hero-text'), tb = $('#topbar-in');
   if (S.tab === 'plan') {
     const d = DAYS[S.day];
-    const items = S.plan.filter(p => p.day === S.day).sort(byTime);
+    const items = dayItems(S.day);
     const first = items[0];
     h.innerHTML = `<div class="eyebrow">Day ${S.day + 1} · 週${d.w} · ${d.m} 月 ${d.d} 日</div><div class="hero-big">${esc(d.place)}</div><div class="hero-lead">${first ? `<b>${esc(first.time || '')}</b> ${esc(first.title)}` : esc(d.sub)}</div><div class="wx" id="wx"></div>`;
     tb.innerHTML = `<span class="num">${d.m}.${d.d}</span><span>${esc(d.place)}</span><small>週${d.w} · Day ${S.day + 1}</small>`;
@@ -729,25 +805,106 @@ function renderDays() {
   renderDayWeather();
   $('#days').querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { S.day = +b.dataset.i; store.set('day', S.day); renderDays(); renderPlan(); syncPhoto(); renderHero(); }));
 }
+const dayItems = i => S.plan.filter(p => p.day === i && !p.alt).sort(byTime); // `alt` marks a route option, shown as a small block under the day
+const altItems = i => S.plan.filter(p => p.day === i && p.alt).sort((a, b) => (a.ord ?? 0) - (b.ord ?? 0));
+const ALT_TITLE = { 0: ['落地後怎麼到飯店', '看幾點出關，挑一個'] };
 function renderPlan() {
-  const items = S.plan.filter(p => p.day === S.day).sort(byTime);
+  const items = dayItems(S.day), alts = altItems(S.day);
   const ti = todayIdx(); const n = now(); const hm = `${String(n.getHours()).padStart(2, '0')}:${String(n.getMinutes()).padStart(2, '0')}`;
   let nowId = null;
   if (ti === S.day) { for (const p of items) if ((p.time || '00:00') <= hm) nowId = p.id; }
   let html = items.length ? items.map((p, idx) => {
     const past = ti > S.day || (ti === S.day && nowId && items.findIndex(x => x.id === nowId) > idx);
-    return `<button class="tl-item" type="button" data-id="${p.id}" data-now="${p.id === nowId ? 1 : 0}" data-past="${past ? 1 : 0}">
+    return `<div class="tl-item" data-id="${esc(p.id)}" data-now="${p.id === nowId ? 1 : 0}" data-past="${past ? 1 : 0}">
       <span class="time">${esc(p.time) || ''}</span><span class="rail"><i class="dot"></i></span>
-      <span class="card"><span class="title">${esc(p.title)}</span>${p.note ? `<div class="note">${esc(p.note)}</div>` : ''}${p.id === nowId ? '<span class="tag">現在</span>' : ''}</span>
-    </button>`; }).join('') : emptyCard('plan');
+      <div class="card"><button class="main" type="button"><span class="pic">${picImg(p)}${p.id === nowId ? '<span class="tag">現在</span>' : ''}</span><span class="title">${esc(p.title)}</span></button>${p.note ? `<div class="rich">${rich(p.note)}</div>` : ''}</div>
+    </div>`; }).join('') : emptyCard('plan');
+  if (alts.length) {
+    const [h, sub] = ALT_TITLE[S.day] || ['其他走法', ''];
+    html += `<div class="section"><h2>${h}</h2><span class="n">${sub}</span></div><div class="alts">${alts.map((p, i) => `<div class="alt card${i ? '' : ' best'}" data-id="${esc(p.id)}">
+      <button class="main" type="button"><span class="pic">${picImg(p)}<span class="lb">${esc(p.alt)}</span></span><span class="t">${p.time ? esc(p.time) + '<small>發車</small>' : '隨時'}</span><span class="n">${esc(p.title)}</span></button>${p.note ? `<div class="rich">${rich(p.note)}</div>` : ''}</div>`).join('')}</div>`;
+  }
   if (canEdit()) html += `<button class="add" type="button" id="add-plan">＋ 新增這天的行程</button>`;
   if (items.length) html += `<button class="ghostbtn" type="button" id="copy-day">⧉ 複製這天行程</button>`;
   $('#plan-list').innerHTML = html;
-  $('#copy-day')?.addEventListener('click', () => { const d = DAYS[S.day]; copyText(`${d.m}/${d.d} 週${d.w} · ${d.place}\n` + items.map(p => `${p.time || '--:--'} ${p.title}${p.note ? '（' + p.note.replace(/\n/g, ' ') + '）' : ''}`).join('\n')); });
-  $('#plan-list').querySelectorAll('.tl-item').forEach(b => b.addEventListener('click', () => canEdit() && openSheet('plan', S.plan.find(p => p.id === b.dataset.id))));
+  $('#copy-day')?.addEventListener('click', () => { const d = DAYS[S.day]; const line = p => `${p.time || '--:--'} ${p.alt ? `［${p.alt}］` : ''}${p.title}${p.note ? '（' + p.note.replace(/\*\*/g, '').replace(/\n/g, ' ') + '）' : ''}`; copyText(`${d.m}/${d.d} 週${d.w} · ${d.place}\n` + [...items, ...alts].map(line).join('\n')); });
   $('#add-plan')?.addEventListener('click', () => openSheet('plan', null));
   if (S.tab === 'plan') renderHero();
 }
+$('#plan-list').addEventListener('click', e => {
+  const pl = e.target.closest('[data-place]'); if (pl) return openPlace(pl.dataset.place, pl.querySelector('small')?.innerHTML);
+  const b = e.target.closest('[data-id]'); if (b) openBlock(S.plan.find(p => p.id === b.dataset.id));
+});
+
+/* ---------- places: photo, menu and Google Maps link for anything named in the plan (places.json) ---------- */
+let P = { places: [], pics: [], photos: {} }, byKey = [];
+const PDOT = { food: 'var(--c2)', cafe: 'var(--c7)', shop: 'var(--c1)', anime: 'var(--c6)', vintage: 'var(--c8)', paper: 'var(--c3)', sight: 'var(--c5)', move: 'var(--c4)' };
+const placeAt = t => { const l = t.trimStart().toLowerCase(); return byKey.find(([k]) => l.startsWith(k))?.[1]; };          // line starts with a known place
+const placesIn = t => { let rest = String(t || '').toLowerCase(); const at = new Map(); for (const [k, p] of byKey) { const i = rest.indexOf(k); if (i < 0) continue; if (!at.has(p)) at.set(p, i); rest = rest.split(k).join(' '.repeat(k.length)); } return [...at].sort((x, y) => x[1] - y[1]).map(x => x[0]); }; // every known place in a text, in reading order
+const gmap = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+const picFor = p => {                                                                                                   // title keyword first, then a place in the title or note, then the day photo
+  const t = (p.title || '').toLowerCase(), hit = P.pics.find(([ks]) => ks.some(k => t.includes(k.toLowerCase())));
+  const slug = hit ? hit[1] : [...placesIn(p.title), ...placesIn(p.note)].find(x => x.img)?.img;
+  return slug ? `img/p/${slug}.jpg` : PHOTOS.day[p.day] || PHOTOS.ideas;
+};
+const picImg = p => P.ready ? `<img src="${picFor(p)}" alt="" loading="lazy" decoding="async">` : '';
+const placeRow = (p, name, extra) => `<button class="pl" type="button" data-place="${p.id}" style="--dot:${PDOT[p.t] || 'var(--muted2)'}"><i></i><span><b>${name}</b>${extra ? `<small>${extra}</small>` : ''}</span>${p.menu?.length ? '<em>菜單</em>' : '<em>地圖</em>'}</button>`;
+const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+  .replace(/(約 ?)?¥[\d,]+(–[\d,]+)?/g, '<span class="yen">$&</span>')
+  .replace(/(^|[^\d:>¥,/–-])((?:\d{1,2}[–-])?\d{1,2}:\d{2}(?:[–-]\d{1,2}:\d{2})?)(?![\d:])/g, '$1<span class="tm">$2</span>')
+  .replace(/(不定休|週[一二三四五六日、]+休|停駛|只收現金|只收電子支付|要先預約|要先網路預約|要先訂位|現場等|提早結束|要排隊|趕不上|還沒開)/g, '<span class="warn">$1</span>');
+const splitTop = t => { const out = ['']; let d = 0; for (const c of t) { if (c === '（' || c === '(') d++; if (c === '）' || c === ')') d--; if (c === '、' && d <= 0) out.push(''); else out[out.length - 1] += c; } return out.map(x => x.trim()).filter(Boolean); };
+// a whole item that is a place name, with an optional remark in brackets; sentences that merely start with one stay text
+const asPlace = t => { const p = placeAt(t); if (!p) return null; const m = t.match(/^(.+?)\s*[（(](.*)[）)]\s*$/); if (/[，。→；：]/.test(m ? m[1] : t)) return null; return placeRow(p, esc(m ? m[1] : t), m ? inline(m[2]) : ''); };
+function rich(note) {
+  const out = []; let ul = [], rows = [];
+  const flush = () => { if (ul.length) { out.push(ul.length > 1 ? `<ul>${ul.map(x => `<li>${x}</li>`).join('')}</ul>` : `<p>${ul[0]}</p>`); ul = []; } if (rows.length) { out.push(`<div>${rows.join('')}</div>`); rows = []; } };
+  for (const raw of String(note || '').split('\n')) {
+    const line = raw.replace(/^\s*[-•・]\s*/, '').trim(); if (!line) continue;
+    const m = line.match(/^([^：（(]{1,16})：\s*(.+)$/); const segs = splitTop(m ? m[2] : line), ps = segs.map(asPlace);
+    if (ps.every(Boolean)) {
+      if (m) { flush(); out.push(`<div class="sub">${esc(m[1])}</div><div class="${m[1].includes('跳過') ? 'skip' : ''}">${ps.join('')}</div>`); }
+      else { if (ul.length) flush(); rows.push(...ps); }
+    } else { if (rows.length) flush(); ul.push(m ? `<b>${esc(m[1])}</b>　${inline(m[2])}` : inline(line)); }
+  }
+  flush(); return out.join('');
+}
+const menuHtml = p => {
+  const full = p.menu_url ? `<a href="${esc(p.menu_url)}" target="_blank" rel="noopener">完整菜單 ↗</a>` : '';
+  if (!p.menu?.length) return p.menu_url ? `<div class="sec"><h3>菜單</h3>${full}</div>` : '';
+  return `<div class="sec"><h3>菜單</h3>${full}</div>${p.menu.map(x => `<div class="mi"><span>${esc(x.n)}${x.star ? '<span class="star">招牌</span>' : ''}${x.ja && x.ja !== x.n ? `<small lang="ja">${esc(x.ja)}</small>` : ''}</span>${x.p ? `<span class="yen">${esc(x.p)}</span>` : '<span class="yen q">看現場</span>'}</div>`).join('')}${p.price_note ? `<div class="ja" style="margin-top:8px">價格來源：${esc(p.price_note)}，以店內為準</div>` : ''}`;
+};
+const factsHtml = p => `${p.what ? `<div class="rich"><p>${esc(p.what)}</p></div>` : ''}${p.hours || p.closed ? `<div class="rich"><p>${p.hours ? `<b>營業</b>　${inline(p.hours)}` : ''}${p.hours && p.closed ? ' · ' : ''}${p.closed ? inline(p.closed) : ''}</p></div>` : ''}${p.visit ? `<div class="alert">${inline(p.visit)}</div>` : ''}`;
+let opener = null;
+function showDetail(html, label, back) {
+  const el = $('#detail'); if (el.dataset.open !== '1') opener = document.activeElement; el.innerHTML = html; el.setAttribute('aria-label', label); el.inert = false; el.dataset.open = '1'; $('#dim').dataset.open = '1';
+  el.querySelector('.scroll').scrollTop = 0; const x = el.querySelector('.x:not(.back)'); x.addEventListener('click', closeDetail); x.focus({ preventScroll: true });
+  el.querySelector('.back')?.addEventListener('click', () => openBlock(back));
+  el.querySelectorAll('[data-place]').forEach(b => b.addEventListener('click', () => openPlace(b.dataset.place, b.querySelector('small')?.innerHTML, back)));
+}
+function closeDetail() { const el = $('#detail'); if (el.dataset.open !== '1') return; el.dataset.open = '0'; el.inert = true; $('#dim').dataset.open = '0'; opener?.focus?.({ preventScroll: true }); }
+addEventListener('keydown', e => { if (e.key === 'Escape') closeDetail(); });
+const closeX = '<button class="x" type="button" aria-label="關閉">×</button>';
+const picTag = src => { const c = P.photos[src.replace(/^img\/p\/|\.jpg$/g, '')]; return c?.mock ? '<small>示意圖</small>' : ''; };
+function openPlace(id, extra, back) { // extra = the remark written next to the name in the plan; back = the block it was opened from
+  const p = P.places.find(x => x.id === id); if (!p) return;
+  const src = p.img ? `img/p/${p.img}.jpg` : '';
+  showDetail(`${closeX}${back ? '<button class="x back" type="button" aria-label="返回">‹</button>' : ''}<div class="scroll">${src ? `<div class="pic"><img src="${src}" alt="">${picTag(src)}</div>` : `<div style="height:${back ? 46 : 6}px"></div>`}<div class="in"><h2 style="${src ? '' : 'padding-right:44px'}">${esc(p.n)}</h2>${p.ja && p.ja !== p.n ? `<div class="ja" lang="ja">${esc(p.ja)}</div>` : ''}${extra ? `<div class="rich"><p>${extra}</p></div>` : ''}${factsHtml(p)}${menuHtml(p)}</div></div>
+    <div class="foot"><a class="btn" href="${esc(p.u)}" target="_blank" rel="noopener">Google 地圖 ↗</a></div>`, p.n, back);
+}
+function openBlock(b) {
+  if (!b) return;
+  const main = placesIn(b.title), one = main.length === 1 ? main[0] : null, src = picFor(b), d = DAYS[b.day];
+  const url = one?.u || P.pics.find(([ks]) => ks.some(k => b.title.toLowerCase().includes(k.toLowerCase())))?.[2] || placesIn(b.note)[0]?.u || gmap(`${b.title} ${d.place}`);
+  showDetail(`${closeX}<div class="scroll"><div class="pic"><img src="${src}" alt="">${picTag(src)}</div><div class="in"><div class="when">${d.m}/${d.d} 週${d.w}${b.time ? ' · ' + esc(b.time) : ''}${b.alt ? ' · ' + esc(b.alt) : ''}</div><h2>${esc(b.title)}</h2>${one?.ja && one.ja !== one.n ? `<div class="ja" lang="ja">${esc(one.ja)}</div>` : ''}${b.note ? `<div class="rich">${rich(b.note)}</div>` : ''}${one ? factsHtml(one) + menuHtml(one) : main.length ? `<div class="rich">${main.map(p => placeRow(p, esc(p.n), '')).join('')}</div>` : ''}</div></div>
+    <div class="foot">${canEdit() ? '<button class="btn ghost" type="button" id="d-edit">編輯</button>' : ''}<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Google 地圖 ↗</a></div>`, b.title, b);
+  $('#d-edit')?.addEventListener('click', () => { closeDetail(); openSheet('plan', S.plan.find(p => p.id === b.id) || b); });
+}
+fetch('places.json').then(r => r.json()).then(j => {
+  P = { ...j, ready: 1 }; byKey = j.places.flatMap(p => (p.k || [p.n]).map(k => [k.toLowerCase(), p])).sort((a, b) => b[0].length - a[0].length);
+  const c = Object.values(j.photos); $('#credits').innerHTML = c.map(x => `<div class="k">${esc(x.cap)}</div><div class="v"><a href="${esc(x.pg)}" target="_blank" rel="noopener">${esc(x.by)} · ${esc(x.lic)}</a></div>`).join('');
+  renderPlan();
+}).catch(e => { P.ready = 1; renderPlan(); console.warn('places', e); });
 
 /* ---------- ideas ---------- */
 function renderCats() {
@@ -950,7 +1107,7 @@ const FIELDS = {
   plan: d => `
     <div class="two"><input id="f-time" type="time" value="${esc(d?.time)}" aria-label="時間"><div class="seg" id="f-day">${DAYS.map((x, i) => `<button type="button" data-v="${i}" aria-pressed="${(d?.day ?? S.day) === i}">${x.d}</button>`).join('')}</div></div>
     <input id="f-title" placeholder="要做什麼" value="${esc(d?.title)}" required>
-    <textarea id="f-note" placeholder="備註、地址、訂位資訊">${esc(d?.note)}</textarea>`,
+    <textarea id="f-note" placeholder="一行一個重點，**這樣**會變粗體" rows="6">${esc(d?.note)}</textarea>`,
   ideas: d => `
     <input id="f-name" placeholder="地點或活動" value="${esc(d?.name)}" required>
     <div class="seg" id="f-cat">${Object.entries(CATS).map(([k, v]) => `<button type="button" data-v="${k}" aria-pressed="${(d?.cat ?? (S.cat === 'all' ? 'sight' : S.cat)) === k}">${v}</button>`).join('')}</div>
@@ -998,7 +1155,7 @@ function openSheet(kind, doc, defaults) {
   setTimeout(() => $('#fields input:not([type=time])')?.focus(), 350);
 }
 function closeSheet() { $('#dim').dataset.open = '0'; $('#sheet').dataset.open = '0'; S.editing = null; }
-$('#dim').addEventListener('click', closeSheet);
+$('#dim').addEventListener('click', () => { closeDetail(); closeSheet(); });
 $('#cancel').addEventListener('click', closeSheet);
 $('#toplan').addEventListener('click', () => { const d = S.editing?.doc; if (!d) return; closeSheet(); setTimeout(() => openSheet('plan', null, { day: S.day, title: d.name, note: [d.area, d.note].filter(Boolean).join(' · ') }), 350); });
 const segVal = id => $(`#${id} [aria-pressed="true"]`)?.dataset.v;
@@ -1029,7 +1186,8 @@ $('#sheet').addEventListener('submit', async ev => {
   }
   $('#save').disabled = true;
   try {
-    if (doc) await S.db.doc(kind + '/' + doc.id).set(data); else await S.db.collection(kind).add(data);
+    if (doc) { const { id, ...keep } = doc; await S.db.doc(kind + '/' + id).set({ ...keep, ...data }); } // keep fields the form does not show (route labels, votes)
+    else await S.db.collection(kind).add(data);
     closeSheet(); toast('已儲存');
   } catch (e) { fail(e); } finally { $('#save').disabled = false; }
 });
