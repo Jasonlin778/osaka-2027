@@ -3943,7 +3943,8 @@
    "ll": [
     34.64645,
     135.513275
-   ]
+   ],
+   "img": "r-harukas-16f"
   },
   {
    "id": "r2",
@@ -3961,7 +3962,8 @@
    "ll": [
     34.674038,
     135.501312
-   ]
+   ],
+   "img": "r-shinsaibashi-parco"
   },
   {
    "id": "r3",
@@ -3978,7 +3980,8 @@
    "ll": [
     34.674038,
     135.501312
-   ]
+   ],
+   "img": "r-hands-notebooks"
   },
   {
    "id": "r4",
@@ -3996,7 +3999,8 @@
    "ll": [
     34.662411,
     135.501251
-   ]
+   ],
+   "img": "r-gashapon-aisle"
   },
   {
    "id": "r5",
@@ -4014,7 +4018,8 @@
    "ll": [
     34.683819,
     135.829865
-   ]
+   ],
+   "img": "r-kofukuji-kokuhokan"
   },
   {
    "id": "r6",
@@ -4032,7 +4037,8 @@
    "ll": [
     34.684093,
     135.835114
-   ]
+   ],
+   "img": "r-nara-museum"
   },
   {
    "id": "r7",
@@ -4050,7 +4056,8 @@
    "ll": [
     34.645473,
     135.513748
-   ]
+   ],
+   "img": "r-ufo-catcher"
   },
   {
    "id": "r8",
@@ -4068,7 +4075,8 @@
    "ll": [
     34.706814,
     135.499069
-   ]
+   ],
+   "img": "r-godzilla-head"
   },
   {
    "id": "r9",
@@ -4086,7 +4094,8 @@
    "ll": [
     34.983669,
     135.760468
-   ]
+   ],
+   "img": "r-kyoto-avanti"
   },
   {
    "id": "r10",
@@ -4104,7 +4113,8 @@
    "ll": [
     34.983669,
     135.760468
-   ]
+   ],
+   "img": "r-capsule-row"
   },
   {
    "id": "r11",
@@ -4122,7 +4132,8 @@
    "ll": [
     35.0036,
     135.7613
-   ]
+   ],
+   "img": "r-daimaru-kyoto"
   },
   {
    "id": "r12",
@@ -4140,7 +4151,8 @@
    "ll": [
     35.0095,
     135.7672
-   ]
+   ],
+   "img": "r-smart-coffee"
   },
   {
    "id": "r13",
@@ -4158,7 +4170,8 @@
    "ll": [
     35.0103,
     135.7672
-   ]
+   ],
+   "img": "r-kyukyodo"
   },
   {
    "id": "r14",
@@ -4176,7 +4189,8 @@
    "ll": [
     35.0109,
     135.769
-   ]
+   ],
+   "img": "r-zest-oike"
   },
   {
    "id": "r15",
@@ -4194,7 +4208,8 @@
    "ll": [
     34.706669,
     135.1978
-   ]
+   ],
+   "img": "r-takenaka-tools"
   },
   {
    "id": "r16",
@@ -4212,7 +4227,8 @@
    "ll": [
     34.691307,
     135.192245
-   ]
+   ],
+   "img": "r-nagasawa-pens"
   },
   {
    "id": "r17",
@@ -4230,7 +4246,8 @@
    "ll": [
     34.691673,
     135.192444
-   ]
+   ],
+   "img": "r-center-plaza"
   },
   {
    "id": "r18",
@@ -4248,7 +4265,8 @@
    "ll": [
     34.685867,
     135.182129
-   ]
+   ],
+   "img": "r-motomachi-arcade"
   },
   {
    "id": "r19",
@@ -4266,7 +4284,8 @@
    "ll": [
     34.687973,
     135.186035
-   ]
+   ],
+   "img": "r-fugetsudo"
   },
   {
    "id": "r20",
@@ -4284,7 +4303,8 @@
    "ll": [
     34.701881,
     135.496338
-   ]
+   ],
+   "img": "r-umeda-tsutaya"
   },
   {
    "id": "r21",
@@ -4302,7 +4322,8 @@
    "ll": [
     34.700523,
     135.494797
-   ]
+   ],
+   "img": "r-kitte-osaka"
   },
   {
    "id": "r22",
@@ -4320,7 +4341,8 @@
    "ll": [
     34.982719,
     135.754532
-   ]
+   ],
+   "img": "r-loft"
   },
   {
    "id": "r23",
@@ -4338,7 +4360,8 @@
    "ll": [
     34.700523,
     135.494797
-   ]
+   ],
+   "img": "r-bear-bread"
   }
  ],
  "pics": [
@@ -5600,6 +5623,153 @@
    "by": "Tokumeigakarinoaoshima",
    "lic": "CC0",
    "pg": "https://commons.wikimedia.org/wiki/File:Don_Quijote_Umeda_Store.JPG"
+  },
+  "r-harukas-16f": {
+   "cap": "阿倍野HARUKAS 16F（美術館同層）",
+   "by": "Wpcpey",
+   "lic": "CC BY 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Abeno_Harukas_Level_16_Sky_Garden_2014.jpg"
+  },
+  "r-shinsaibashi-parco": {
+   "cap": "心齋橋PARCO",
+   "by": "Mr.ちゅらさん",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:PARCO_Shinsaibashi_(3).jpg"
+  },
+  "r-hands-notebooks": {
+   "cap": "Hands 文具賣場",
+   "by": "Eliazar Parra Cardenas",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Shaped_notebooks!_Loved_Tokyu_Hands_2008_%E5%8D%98%E8%AA%9E%E5%B8%B3_(2993993486).jpg",
+   "mock": true
+  },
+  "r-gashapon-aisle": {
+   "cap": "扭蛋機走道",
+   "by": "Ubahnverleih",
+   "lic": "CC0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Gashapon_Shop_in_Akihabara,_Tokyo,_Japan.jpg",
+   "mock": true
+  },
+  "r-kofukuji-kokuhokan": {
+   "cap": "興福寺國寶館",
+   "by": "KENPEI",
+   "lic": "CC BY-SA 3.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Kofukuji_kokuhokan.jpg"
+  },
+  "r-nara-museum": {
+   "cap": "奈良國立博物館 佛像館",
+   "by": "Renate Hano",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Nationalmuseum_Nara_mit_Sikahirsch.jpg"
+  },
+  "r-ufo-catcher": {
+   "cap": "夾娃娃機",
+   "by": "Stephen Kelly from San Francisco, CA, US",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:UFO_Catcher_Arcade_Game,_Shinjuku_(53416842023).jpg",
+   "mock": true
+  },
+  "r-godzilla-head": {
+   "cap": "哥吉拉頭像（新宿）",
+   "by": "Olaf2",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Shinjuku-Toho-Geb%C3%A4ude_in_Tokio_03_(cropped).jpg",
+   "mock": true
+  },
+  "r-kyoto-avanti": {
+   "cap": "京都AVANTI",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC0",
+   "pg": "https://commons.wikimedia.org/wiki/File:KYOTO_AVANTI.jpg"
+  },
+  "r-capsule-row": {
+   "cap": "整排扭蛋機",
+   "by": "paranoidnotandroid",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Capsule_Machines_(3270817021).jpg",
+   "mock": true
+  },
+  "r-daimaru-kyoto": {
+   "cap": "大丸京都店",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:DAIMARU_KY%C5%8CTO_MISE.jpg"
+  },
+  "r-smart-coffee": {
+   "cap": "スマート珈琲店 鬆餅",
+   "by": "akira yamada from Yokohama, Japan",
+   "lic": "CC BY-SA 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Pancakes,_%22Smart_Coffee%22,_Ky%C5%8Dto.jpg"
+  },
+  "r-kyukyodo": {
+   "cap": "鳩居堂 京都本店",
+   "by": "Mariemon at Japanese Wikipedia",
+   "lic": "CC BY 3.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Kyukyodo6904.JPG"
+  },
+  "r-zest-oike": {
+   "cap": "ゼスト御池 地下街",
+   "by": "Aos.1905",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Zest_Oike_concourse_with_shop_signs_and_restaurant_area_guide_in_Kyoto_2026.jpg"
+  },
+  "r-takenaka-tools": {
+   "cap": "竹中大工道具館",
+   "by": "663highland",
+   "lic": "CC BY 2.5",
+   "pg": "https://commons.wikimedia.org/wiki/File:160312_Takenaka_Carpentry_Tools_Museum_Kobe_Japan03s3.jpg"
+  },
+  "r-nagasawa-pens": {
+   "cap": "ナガサワ文具センター 筆牆",
+   "by": "Masahiko OHKUBO",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Nagasawa_stationery_center_in_2008_(2408227866).jpg",
+   "mock": true
+  },
+  "r-center-plaza": {
+   "cap": "三宮センタープラザ",
+   "by": "Mti",
+   "lic": "CC BY-SA 3.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Center_plaza.JPG"
+  },
+  "r-motomachi-arcade": {
+   "cap": "神戶元町商店街",
+   "by": "DVMG",
+   "lic": "CC BY 3.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Kobe_Motomachi_Shopping_Street_-_panoramio.jpg",
+   "mock": true
+  },
+  "r-fugetsudo": {
+   "cap": "神戶風月堂 元町",
+   "by": "Mr.ちゅらさん",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Kobe_Fuugetsudou.jpg"
+  },
+  "r-umeda-tsutaya": {
+   "cap": "梅田蔦屋書店",
+   "by": "Fotoinjp",
+   "lic": "CC BY 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:LUCUA_1100_Level_9_TSUTAYA_BOOKS_Umeda_Store_2025.jpg"
+  },
+  "r-kitte-osaka": {
+   "cap": "KITTE大阪 中庭",
+   "by": "Fotoinjp",
+   "lic": "CC BY 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:KITTE_Osaka_2025.jpg"
+  },
+  "r-loft": {
+   "cap": "LOFT 文具賣場（門真店）",
+   "by": "Mr.ちゅらさん",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Kadoma_Loft_at_LaLaport_Kadoma.jpg",
+   "mock": true
+  },
+  "r-bear-bread": {
+   "cap": "小熊造型麵包",
+   "by": "bryan...",
+   "lic": "CC BY-SA 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Animal-shaped_bread_display,_Boudin_Bakery,_Pier_39,_San_Francisco_(37575009324).jpg",
+   "mock": true
   }
  }
 }

@@ -1,5 +1,5 @@
 // Offline cache for the Osaka 2027 app. Shell files are precached; place photos, fonts, Leaflet and Firebase scripts are cached as they are fetched.
-const V = 'osaka-20261224-4'; const SHELL = ["./", "index.html", "manifest.webmanifest", "basemap.json", "seed.json", "places.json", "icon-192.png", "icon-512.png", "icon-180.png", "img/umeda-night.jpg", "img/shinsekai.jpg", "img/todaiji.jpg", "img/grand-green.jpg", "img/nishiki.jpg", "img/kobe.jpg", "img/umeda-view.jpg", "img/dotonbori.jpg", "img/arashiyama.jpg", "img/dotonbori-neon.jpg"];
+const V = 'osaka-20261224-5'; const SHELL = ["./", "index.html", "manifest.webmanifest", "basemap.json", "seed.json", "places.json", "icon-192.png", "icon-512.png", "icon-180.png", "img/umeda-night.jpg", "img/shinsekai.jpg", "img/todaiji.jpg", "img/grand-green.jpg", "img/nishiki.jpg", "img/kobe.jpg", "img/umeda-view.jpg", "img/dotonbori.jpg", "img/arashiyama.jpg", "img/dotonbori-neon.jpg"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('osaka-') && k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
