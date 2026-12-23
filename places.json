@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21",
+ "checked": "2026-12-24",
  "places": [
   {
    "id": "x0",
@@ -66,6 +66,10 @@
      "ja": "ティラミス（ハーフ）",
      "p": "¥500"
     }
+   ],
+   "ll": [
+    34.677687,
+    135.506579
    ]
   },
   {
@@ -76,7 +80,11 @@
     "天王寺動物園"
    ],
    "u": "https://maps.app.goo.gl/vAguVHmEE8PHaXMs8",
-   "img": "zoo"
+   "img": "zoo",
+   "ll": [
+    34.651096,
+    135.508434
+   ]
   },
   {
    "id": "x2",
@@ -86,7 +94,11 @@
     "大阪市立美術館"
    ],
    "u": "https://maps.app.goo.gl/TCM8Hu2ja9VRE7RV9",
-   "img": "museum"
+   "img": "museum",
+   "ll": [
+    34.650116,
+    135.510352
+   ]
   },
   {
    "id": "x3",
@@ -158,6 +170,10 @@
      "ja": "コーラ",
      "p": "¥380"
     }
+   ],
+   "ll": [
+    34.644637,
+    135.514081
    ]
   },
   {
@@ -168,7 +184,11 @@
     "成城石井",
     "成城石井 阿倍野 and 店"
    ],
-   "u": "https://maps.app.goo.gl/6qvbZrZGN54ic7yN7"
+   "u": "https://maps.app.goo.gl/6qvbZrZGN54ic7yN7",
+   "ll": [
+    34.644484,
+    135.513882
+   ]
   },
   {
    "id": "x5",
@@ -178,7 +198,11 @@
     "Top of the Hill",
     "Top of the Hill 天王寺 MIO"
    ],
-   "u": "https://maps.app.goo.gl/T2r6RJhGM1Bg3KCe9"
+   "u": "https://maps.app.goo.gl/T2r6RJhGM1Bg3KCe9",
+   "ll": [
+    34.646505,
+    135.514937
+   ]
   },
   {
    "id": "x6",
@@ -237,6 +261,10 @@
      "n": "香蕉漂浮",
      "ja": "バナナフロート"
     }
+   ],
+   "ll": [
+    34.652492,
+    135.506088
    ]
   },
   {
@@ -247,7 +275,11 @@
     "Mandarake",
     "Mandarake Grand Chaos"
    ],
-   "u": "https://maps.app.goo.gl/g5treiEeMSaaU3NVA"
+   "u": "https://maps.app.goo.gl/g5treiEeMSaaU3NVA",
+   "ll": [
+    34.659152,
+    135.50561
+   ]
   },
   {
    "id": "x8",
@@ -258,7 +290,11 @@
     "Joshin Super Kids Land 本店"
    ],
    "u": "https://maps.app.goo.gl/S7FZBwXoCNoaNgWZ9",
-   "img": "nipponbashi"
+   "img": "nipponbashi",
+   "ll": [
+    34.659303,
+    135.505508
+   ]
   },
   {
    "id": "x9",
@@ -268,7 +304,11 @@
     "駿河屋 日本橋",
     "駿河屋 日本橋本館"
    ],
-   "u": "https://maps.app.goo.gl/J2W9zZ3W9zw8rLrFA"
+   "u": "https://maps.app.goo.gl/J2W9zZ3W9zw8rLrFA",
+   "ll": [
+    34.660204,
+    135.505711
+   ]
   },
   {
    "id": "x10",
@@ -277,7 +317,11 @@
    "k": [
     "Animate 日本橋"
    ],
-   "u": "https://maps.app.goo.gl/njrZZv4pEjZVMRuE6"
+   "u": "https://maps.app.goo.gl/njrZZv4pEjZVMRuE6",
+   "ll": [
+    34.660547,
+    135.504613
+   ]
   },
   {
    "id": "x11",
@@ -287,7 +331,11 @@
     "Taito Station",
     "Taito Station 日本橋"
    ],
-   "u": "https://maps.app.goo.gl/nq8LBwDgpWqNfEW57"
+   "u": "https://maps.app.goo.gl/nq8LBwDgpWqNfEW57",
+   "ll": [
+    34.660394,
+    135.506057
+   ]
   },
   {
    "id": "x12",
@@ -297,7 +345,11 @@
     "K-BOOKS",
     "K-BOOKS 難波壹番館"
    ],
-   "u": "https://maps.app.goo.gl/ENYThKhGfnQo5KaF6"
+   "u": "https://maps.app.goo.gl/ENYThKhGfnQo5KaF6",
+   "ll": [
+    34.661032,
+    135.505621
+   ]
   },
   {
    "id": "x13",
@@ -306,7 +358,11 @@
    "k": [
     "Jungle"
    ],
-   "u": "https://maps.app.goo.gl/WhqYk846ucgThMfF6"
+   "u": "https://maps.app.goo.gl/WhqYk846ucgThMfF6",
+   "ll": [
+    34.661731,
+    135.506187
+   ]
   },
   {
    "id": "x14",
@@ -315,7 +371,11 @@
    "k": [
     "Yellow Submarine 難波"
    ],
-   "u": "https://maps.app.goo.gl/H4s3EnndzZ9Rq7Xo8"
+   "u": "https://maps.app.goo.gl/H4s3EnndzZ9Rq7Xo8",
+   "ll": [
+    34.662213,
+    135.505149
+   ]
   },
   {
    "id": "x15",
@@ -325,7 +385,11 @@
     "Super Potato",
     "Super Potato Retro 館"
    ],
-   "u": "https://maps.app.goo.gl/SyGQv3rbv25PbmBB8"
+   "u": "https://maps.app.goo.gl/SyGQv3rbv25PbmBB8",
+   "ll": [
+    34.66196,
+    135.505058
+   ]
   },
   {
    "id": "x16",
@@ -335,7 +399,11 @@
     "Namba Parks"
    ],
    "u": "https://maps.app.goo.gl/imCwJYamWRJq7yVg8",
-   "img": "namba-parks"
+   "img": "namba-parks",
+   "ll": [
+    34.661608,
+    135.501935
+   ]
   },
   {
    "id": "x17",
@@ -344,7 +412,11 @@
    "k": [
     "Namba City"
    ],
-   "u": "https://maps.app.goo.gl/YPVqzMaxjNKfpEDZ7"
+   "u": "https://maps.app.goo.gl/YPVqzMaxjNKfpEDZ7",
+   "ll": [
+    34.662699,
+    135.50207
+   ]
   },
   {
    "id": "x18",
@@ -411,6 +483,10 @@
      "ja": "かに三種盛り",
      "p": "¥440"
     }
+   ],
+   "ll": [
+    34.663419,
+    135.503055
    ]
   },
   {
@@ -420,7 +496,11 @@
    "k": [
     "NAMBA SkyO"
    ],
-   "u": "https://maps.app.goo.gl/E1kene8DAxbYayP8A"
+   "u": "https://maps.app.goo.gl/E1kene8DAxbYayP8A",
+   "ll": [
+    34.66373,
+    135.500927
+   ]
   },
   {
    "id": "x20",
@@ -430,7 +510,11 @@
     "高島屋 大阪店",
     "高島屋大阪"
    ],
-   "u": "https://maps.app.goo.gl/i5qWvcfk8u2DeBmdA"
+   "u": "https://maps.app.goo.gl/i5qWvcfk8u2DeBmdA",
+   "ll": [
+    34.664609,
+    135.501263
+   ]
   },
   {
    "id": "x21",
@@ -496,6 +580,10 @@
      "ja": "ウィークエンドシトロン",
      "p": "¥490"
     }
+   ],
+   "ll": [
+    34.683633,
+    135.827463
    ]
   },
   {
@@ -563,6 +651,10 @@
      "ja": "自家製コールスローサラダ",
      "p": "約¥200–260"
     }
+   ],
+   "ll": [
+    34.703668,
+    135.500826
    ]
   },
   {
@@ -630,6 +722,10 @@
      "ja": "セットドリンク",
      "p": "+¥260〜"
     }
+   ],
+   "ll": [
+    34.704831,
+    135.499069
    ]
   },
   {
@@ -669,6 +765,10 @@
      "ja": "よもぎ餅 10個入り",
      "p": "¥2,000"
     }
+   ],
+   "ll": [
+    34.681943,
+    135.8289
    ]
   },
   {
@@ -730,6 +830,10 @@
      "ja": "まほろば大仏プリン（大）カスタード",
      "p": "¥1,200"
     }
+   ],
+   "ll": [
+    34.684071,
+    135.827667
    ]
   },
   {
@@ -740,7 +844,11 @@
     "興福寺"
    ],
    "u": "https://maps.app.goo.gl/D9p7VhS98p18Ux447",
-   "img": "kofukuji"
+   "img": "kofukuji",
+   "ll": [
+    34.683231,
+    135.831159
+   ]
   },
   {
    "id": "x27",
@@ -750,7 +858,11 @@
     "東大寺"
    ],
    "u": "https://maps.app.goo.gl/er2L9szw799ZWCuBA",
-   "img": "daibutsu"
+   "img": "daibutsu",
+   "ll": [
+    34.688985,
+    135.839816
+   ]
   },
   {
    "id": "x28",
@@ -760,7 +872,11 @@
     "奈良公園"
    ],
    "u": "https://maps.app.goo.gl/YQKCKw62H2cNw45XA",
-   "img": "deer"
+   "img": "deer",
+   "ll": [
+    34.685047,
+    135.843012
+   ]
   },
   {
    "id": "x29",
@@ -770,7 +886,11 @@
     "鹿苑"
    ],
    "u": "https://maps.app.goo.gl/ZjvcZ6rPqMcXnoGW6",
-   "img": "deer"
+   "img": "deer",
+   "ll": [
+    34.681029,
+    135.843067
+   ]
   },
   {
    "id": "x30",
@@ -838,6 +958,10 @@
      "ja": "季節の上生菓子 月ヶ瀬 お抹茶付",
      "p": "¥1,400"
     }
+   ],
+   "ll": [
+    34.679306,
+    135.839474
    ]
   },
   {
@@ -848,7 +972,11 @@
     "中川政七",
     "中川政七商店 奈良本店"
    ],
-   "u": "https://maps.app.goo.gl/aGi3925PsXw2fZWM8"
+   "u": "https://maps.app.goo.gl/aGi3925PsXw2fZWM8",
+   "ll": [
+    34.681103,
+    135.829876
+   ]
   },
   {
    "id": "x32",
@@ -857,7 +985,11 @@
    "k": [
     "coto mono"
    ],
-   "u": "https://maps.app.goo.gl/ZERYuao6fkiUXgdt6"
+   "u": "https://maps.app.goo.gl/ZERYuao6fkiUXgdt6",
+   "ll": [
+    34.677395,
+    135.832636
+   ]
   },
   {
    "id": "x33",
@@ -866,7 +998,11 @@
    "k": [
     "Kauri"
    ],
-   "u": "https://maps.app.goo.gl/9mLB6ESB1i57QC3R6"
+   "u": "https://maps.app.goo.gl/9mLB6ESB1i57QC3R6",
+   "ll": [
+    34.676627,
+    135.829132
+   ]
   },
   {
    "id": "x34",
@@ -912,6 +1048,10 @@
      "n": "烤牛肉三明治",
      "ja": "ローストビーフサンド"
     }
+   ],
+   "ll": [
+    34.669724,
+    135.51188
    ]
   },
   {
@@ -922,7 +1062,11 @@
     "Harukas 300"
    ],
    "u": "https://maps.app.goo.gl/msBSUHxGP7gdKFgz5",
-   "img": "harukas"
+   "img": "harukas",
+   "ll": [
+    34.646306,
+    135.513309
+   ]
   },
   {
    "id": "x36",
@@ -979,6 +1123,10 @@
      "ja": "三角チョコパイ 黒",
      "p": "約¥180〜"
     }
+   ],
+   "ll": [
+    34.645185,
+    135.513468
    ]
   },
   {
@@ -1044,6 +1192,10 @@
      "n": "豬肉味噌湯",
      "ja": "豚汁"
     }
+   ],
+   "ll": [
+    34.707118,
+    135.505879
    ]
   },
   {
@@ -1105,6 +1257,10 @@
      "ja": "抹茶ラテ",
      "p": "¥715"
     }
+   ],
+   "ll": [
+    34.705721,
+    135.504313
    ]
   },
   {
@@ -1114,7 +1270,11 @@
    "k": [
     "ONLY PLANET"
    ],
-   "u": "https://maps.app.goo.gl/Kq13gsWWdMnhFtW59"
+   "u": "https://maps.app.goo.gl/Kq13gsWWdMnhFtW59",
+   "ll": [
+    34.707634,
+    135.505401
+   ]
   },
   {
    "id": "x40",
@@ -1123,7 +1283,11 @@
    "k": [
     "green pepe"
    ],
-   "u": "https://maps.app.goo.gl/icLiRSfX8FFW6sqU7"
+   "u": "https://maps.app.goo.gl/icLiRSfX8FFW6sqU7",
+   "ll": [
+    34.707895,
+    135.505392
+   ]
   },
   {
    "id": "x41",
@@ -1184,6 +1348,10 @@
      "ja": "ラフランスティー",
      "p": "約¥780"
     }
+   ],
+   "ll": [
+    34.708774,
+    135.503457
    ]
   },
   {
@@ -1245,6 +1413,10 @@
      "ja": "USAGIクッキー",
      "p": "+¥100"
     }
+   ],
+   "ll": [
+    34.7086,
+    135.504
    ]
   },
   {
@@ -1306,6 +1478,10 @@
      "ja": "キャンドルケーキ",
      "p": "¥600"
     }
+   ],
+   "ll": [
+    34.708881,
+    135.504746
    ]
   },
   {
@@ -1316,7 +1492,11 @@
     "Elemeka",
     "Elemeka Laboratory"
    ],
-   "u": "https://maps.app.goo.gl/WhvaFGdKL59RfRor5"
+   "u": "https://maps.app.goo.gl/WhvaFGdKL59RfRor5",
+   "ll": [
+    34.709314,
+    135.503308
+   ]
   },
   {
    "id": "x45",
@@ -1371,6 +1551,10 @@
      "ja": "コーヒーフラッペ",
      "p": "約¥800"
     }
+   ],
+   "ll": [
+    34.708564,
+    135.50317
    ]
   },
   {
@@ -1381,7 +1565,11 @@
     "Pigsty",
     "Pigsty 梅田店"
    ],
-   "u": "https://maps.app.goo.gl/qzsq5vih2t9tr5jh7"
+   "u": "https://maps.app.goo.gl/qzsq5vih2t9tr5jh7",
+   "ll": [
+    34.707241,
+    135.501688
+   ]
   },
   {
    "id": "x47",
@@ -1391,7 +1579,11 @@
     "駿河屋 梅田茶屋町",
     "駿河屋 茶屋町"
    ],
-   "u": "https://maps.app.goo.gl/6JwUGkzBeRXv6XzM6"
+   "u": "https://maps.app.goo.gl/6JwUGkzBeRXv6XzM6",
+   "ll": [
+    34.707419,
+    135.500226
+   ]
   },
   {
    "id": "x48",
@@ -1401,7 +1593,11 @@
     "MARUZEN",
     "MARUZEN & ジュンク堂 梅田"
    ],
-   "u": "https://maps.app.goo.gl/abrJ9Ygw9WM2VpfUA"
+   "u": "https://maps.app.goo.gl/abrJ9Ygw9WM2VpfUA",
+   "ll": [
+    34.707419,
+    135.500226
+   ]
   },
   {
    "id": "x49",
@@ -1410,7 +1606,11 @@
    "k": [
     "Animate 梅田"
    ],
-   "u": "https://maps.app.goo.gl/KER6TcbacF8FhfNdA"
+   "u": "https://maps.app.goo.gl/KER6TcbacF8FhfNdA",
+   "ll": [
+    34.706958,
+    135.499081
+   ]
   },
   {
    "id": "x50",
@@ -1420,7 +1620,11 @@
     "扭蛋之森",
     "扭蛋之森 茶屋町"
    ],
-   "u": "https://maps.app.goo.gl/qd7JAf6CmQrw2nta7"
+   "u": "https://maps.app.goo.gl/qd7JAf6CmQrw2nta7",
+   "ll": [
+    34.707953,
+    135.499387
+   ]
   },
   {
    "id": "x51",
@@ -1430,7 +1634,11 @@
     "HEP FIVE"
    ],
    "u": "https://maps.app.goo.gl/BbEJZpAVj7VQy1KfA",
-   "img": "hepfive"
+   "img": "hepfive",
+   "ll": [
+    34.70409,
+    135.500463
+   ]
   },
   {
    "id": "x52",
@@ -1496,6 +1704,10 @@
      "ja": "ソフトドリンク（S）",
      "p": "¥200"
     }
+   ],
+   "ll": [
+    34.703767,
+    135.500103
    ]
   },
   {
@@ -1568,6 +1780,10 @@
      "ja": "ガーナミルク チョコレートニコパン",
      "p": "¥580"
     }
+   ],
+   "ll": [
+    34.704334,
+    135.500619
    ]
   },
   {
@@ -1578,7 +1794,11 @@
     "WEGO",
     "WEGO HEP FIVE"
    ],
-   "u": "https://maps.app.goo.gl/QZCv2CWrXaGymzzaA"
+   "u": "https://maps.app.goo.gl/QZCv2CWrXaGymzzaA",
+   "ll": [
+    34.704341,
+    135.500665
+   ]
   },
   {
    "id": "x55",
@@ -1588,7 +1808,11 @@
     "LOWECO",
     "LOWECO by JAM"
    ],
-   "u": "https://maps.app.goo.gl/LZjwd3EAZMuKuMMUA"
+   "u": "https://maps.app.goo.gl/LZjwd3EAZMuKuMMUA",
+   "ll": [
+    34.704091,
+    135.500419
+   ]
   },
   {
    "id": "x56",
@@ -1660,6 +1884,10 @@
      "ja": "黒蜜きな粉バニラ",
      "p": "¥539"
     }
+   ],
+   "ll": [
+    34.703218,
+    135.500005
    ]
   },
   {
@@ -1670,7 +1898,11 @@
     "Bandai Namco",
     "Bandai Namco Cross Store"
    ],
-   "u": "https://maps.app.goo.gl/Zw4dQ9abEQ4pqD3g9"
+   "u": "https://maps.app.goo.gl/Zw4dQ9abEQ4pqD3g9",
+   "ll": [
+    34.704144,
+    135.500436
+   ]
   },
   {
    "id": "x58",
@@ -1680,7 +1912,11 @@
     "LUCUA"
    ],
    "u": "https://maps.app.goo.gl/z958xdrYR3CqUtbZ8",
-   "img": "lucua"
+   "img": "lucua",
+   "ll": [
+    34.702887,
+    135.495324
+   ]
   },
   {
    "id": "x59",
@@ -1747,6 +1983,10 @@
      "ja": "セットドリンク",
      "p": "+¥260〜"
     }
+   ],
+   "ll": [
+    34.703354,
+    135.496307
    ]
   },
   {
@@ -1756,7 +1996,11 @@
    "k": [
     "3COINS+plus"
    ],
-   "u": "https://maps.app.goo.gl/eRJZ2fT7sthbmDg87"
+   "u": "https://maps.app.goo.gl/eRJZ2fT7sthbmDg87",
+   "ll": [
+    34.702995,
+    135.495292
+   ]
   },
   {
    "id": "x61",
@@ -1766,7 +2010,11 @@
     "@cosme",
     "@cosme OSAKA"
    ],
-   "u": "https://maps.app.goo.gl/b8Dw5iYcZspdZURS7"
+   "u": "https://maps.app.goo.gl/b8Dw5iYcZspdZURS7",
+   "ll": [
+    34.702887,
+    135.495324
+   ]
   },
   {
    "id": "x62",
@@ -1775,7 +2023,11 @@
    "k": [
     "go slow caravan"
    ],
-   "u": "https://maps.app.goo.gl/NUNCNKhDkxP1ZDxX9"
+   "u": "https://maps.app.goo.gl/NUNCNKhDkxP1ZDxX9",
+   "ll": [
+    34.702858,
+    135.494807
+   ]
   },
   {
    "id": "x63",
@@ -1785,7 +2037,11 @@
     "LOFT",
     "LOFT LUCUA"
    ],
-   "u": "https://maps.app.goo.gl/MKt8ZJgVPZQm2Zut5"
+   "u": "https://maps.app.goo.gl/MKt8ZJgVPZQm2Zut5",
+   "ll": [
+    34.703243,
+    135.495658
+   ]
   },
   {
    "id": "x64",
@@ -1795,7 +2051,11 @@
     "伊東屋",
     "伊東屋 Grand Front"
    ],
-   "u": "https://maps.app.goo.gl/hnVy1eaqe53eYZ2n7"
+   "u": "https://maps.app.goo.gl/hnVy1eaqe53eYZ2n7",
+   "ll": [
+    34.704535,
+    135.494393
+   ]
   },
   {
    "id": "x65",
@@ -1862,6 +2122,10 @@
      "ja": "レモネード",
      "p": "¥715"
     }
+   ],
+   "ll": [
+    34.703583,
+    135.49457
    ]
   },
   {
@@ -1871,7 +2135,11 @@
    "k": [
     "GRAVITY RESEARCH"
    ],
-   "u": "https://maps.app.goo.gl/P5QiaCa3tFvXUzFA6"
+   "u": "https://maps.app.goo.gl/P5QiaCa3tFvXUzFA6",
+   "ll": [
+    34.705902,
+    135.49477
+   ]
   },
   {
    "id": "x67",
@@ -1881,7 +2149,11 @@
     "無印良品",
     "無印良品 Grand Front"
    ],
-   "u": "https://maps.app.goo.gl/DwG4rKSzBaQUQ2oP6"
+   "u": "https://maps.app.goo.gl/DwG4rKSzBaQUQ2oP6",
+   "ll": [
+    34.705179,
+    135.494363
+   ]
   },
   {
    "id": "x68",
@@ -1891,7 +2163,11 @@
     "gardens umekita",
     "gardens umekita by kohnan"
    ],
-   "u": "https://maps.app.goo.gl/VKByUstjAY2WSobp6"
+   "u": "https://maps.app.goo.gl/VKByUstjAY2WSobp6",
+   "ll": [
+    34.706237,
+    135.492697
+   ]
   },
   {
    "id": "x69",
@@ -1900,7 +2176,11 @@
    "k": [
     "Nintendo OSAKA"
    ],
-   "u": "https://maps.app.goo.gl/X2ue2D4Ub4aSJeSM8"
+   "u": "https://maps.app.goo.gl/X2ue2D4Ub4aSJeSM8",
+   "ll": [
+    34.701789,
+    135.496576
+   ]
   },
   {
    "id": "x70",
@@ -1910,7 +2190,11 @@
     "Pokémon Center Osaka"
    ],
    "u": "https://maps.app.goo.gl/66UGrPZRJsG3g139A",
-   "img": "pokemon"
+   "img": "pokemon",
+   "ll": [
+    34.701858,
+    135.49647
+   ]
   },
   {
    "id": "x71",
@@ -1920,7 +2204,11 @@
     "Ishii Sports",
     "Ishii Sports LINKS UMEDA"
    ],
-   "u": "https://maps.app.goo.gl/cPmhUCF2PbxnKoFR8"
+   "u": "https://maps.app.goo.gl/cPmhUCF2PbxnKoFR8",
+   "ll": [
+    34.704667,
+    135.49616
+   ]
   },
   {
    "id": "x72",
@@ -1930,7 +2218,11 @@
     "Yodobashi",
     "Yodobashi Camera 梅田"
    ],
-   "u": "https://maps.app.goo.gl/BRa6Pb3cmsvyt7DNA"
+   "u": "https://maps.app.goo.gl/BRa6Pb3cmsvyt7DNA",
+   "ll": [
+    34.704094,
+    135.496268
+   ]
   },
   {
    "id": "x73",
@@ -1939,7 +2231,11 @@
    "k": [
     "Standard Products"
    ],
-   "u": "https://maps.app.goo.gl/B88Z4mvyXVRgBcwu9"
+   "u": "https://maps.app.goo.gl/B88Z4mvyXVRgBcwu9",
+   "ll": [
+    34.70473,
+    135.500762
+   ]
   },
   {
    "id": "x74",
@@ -1949,7 +2245,11 @@
     "久世福",
     "久世福商店 阪急三番街"
    ],
-   "u": "https://maps.app.goo.gl/EAK28YVmABXeDR4t8"
+   "u": "https://maps.app.goo.gl/EAK28YVmABXeDR4t8",
+   "ll": [
+    34.706101,
+    135.498351
+   ]
   },
   {
    "id": "x76",
@@ -1959,7 +2259,11 @@
     "DAISO 梅田",
     "DAISO 梅田地下"
    ],
-   "u": "https://maps.app.goo.gl/qo9CQdj4D5UvUqLM7"
+   "u": "https://maps.app.goo.gl/qo9CQdj4D5UvUqLM7",
+   "ll": [
+    34.70475,
+    135.49971
+   ]
   },
   {
    "id": "x77",
@@ -2031,6 +2335,10 @@
      "ja": "ミルキーミルクレープ",
      "p": "¥370"
     }
+   ],
+   "ll": [
+    34.702762,
+    135.500373
    ]
   },
   {
@@ -2040,7 +2348,11 @@
    "k": [
     "梅田 LOFT"
    ],
-   "u": "https://maps.app.goo.gl/s4DQG935GAk62y3v9"
+   "u": "https://maps.app.goo.gl/s4DQG935GAk62y3v9",
+   "ll": [
+    34.701206,
+    135.498612
+   ]
   },
   {
    "id": "x79",
@@ -2050,7 +2362,11 @@
     "唐吉訶德",
     "唐吉訶德 梅田本店"
    ],
-   "u": "https://maps.app.goo.gl/uJRR66Js4vRUfWX66"
+   "u": "https://maps.app.goo.gl/uJRR66Js4vRUfWX66",
+   "ll": [
+    34.703217,
+    135.500913
+   ]
   },
   {
    "id": "x81",
@@ -2059,7 +2375,11 @@
    "k": [
     "京都鐵道博物館"
    ],
-   "u": "https://maps.app.goo.gl/powf1eCYngmjp58S8"
+   "u": "https://maps.app.goo.gl/powf1eCYngmjp58S8",
+   "ll": [
+    34.987099,
+    135.742273
+   ]
   },
   {
    "id": "x82",
@@ -2069,7 +2389,11 @@
     "AEON MALL KYOTO"
    ],
    "u": "https://maps.app.goo.gl/LcWKR1EAUzAcyEpX7",
-   "img": "aeon"
+   "img": "aeon",
+   "ll": [
+    34.982677,
+    135.755812
+   ]
   },
   {
    "id": "x83",
@@ -2141,6 +2465,10 @@
      "ja": "薄茶フロート",
      "p": "¥1,281"
     }
+   ],
+   "ll": [
+    34.985124,
+    135.758005
    ]
   },
   {
@@ -2213,6 +2541,10 @@
      "ja": "杏仁プリン",
      "p": "¥700"
     }
+   ],
+   "ll": [
+    34.986206,
+    135.757941
    ]
   },
   {
@@ -2223,7 +2555,11 @@
     "Box and needle"
    ],
    "u": "https://maps.app.goo.gl/YJ27LxBLakMcZ8zr7",
-   "img": "washi"
+   "img": "washi",
+   "ll": [
+    34.993398,
+    135.759975
+   ]
   },
   {
    "id": "x86",
@@ -2294,6 +2630,10 @@
      "n": "百年布丁（套餐甜點可選）",
      "ja": "百年プリン"
     }
+   ],
+   "ll": [
+    34.986964,
+    135.757526
    ]
   },
   {
@@ -2304,7 +2644,11 @@
     "錦市場"
    ],
    "u": "https://maps.app.goo.gl/HjMWiQLzYHsFp6NQ9",
-   "img": "nishiki-2"
+   "img": "nishiki-2",
+   "ll": [
+    35.005026,
+    135.764723
+   ]
   },
   {
    "id": "x88",
@@ -2315,7 +2659,11 @@
     "寺町通"
    ],
    "u": "https://maps.app.goo.gl/cb6pXc9s5tHmJkCg7",
-   "img": "teramachi"
+   "img": "teramachi",
+   "ll": [
+    35.003788,
+    135.766875
+   ]
   },
   {
    "id": "x89",
@@ -2325,7 +2673,11 @@
     "新京極"
    ],
    "u": "https://maps.app.goo.gl/GGz8QEy7pAJeEcWR8",
-   "img": "teramachi"
+   "img": "teramachi",
+   "ll": [
+    35.007161,
+    135.767156
+   ]
   },
   {
    "id": "x90",
@@ -2335,7 +2687,11 @@
     "京都高島屋",
     "京都高島屋 T8"
    ],
-   "u": "https://maps.app.goo.gl/bDSNk8jcL5dHRnpE9"
+   "u": "https://maps.app.goo.gl/bDSNk8jcL5dHRnpE9",
+   "ll": [
+    35.003527,
+    135.768255
+   ]
   },
   {
    "id": "x91",
@@ -2344,7 +2700,11 @@
    "k": [
     "田丸印房"
    ],
-   "u": "https://maps.app.goo.gl/NTpLEx3ri7CvGL957"
+   "u": "https://maps.app.goo.gl/NTpLEx3ri7CvGL957",
+   "ll": [
+    35.004955,
+    135.767243
+   ]
   },
   {
    "id": "x92",
@@ -2353,7 +2713,11 @@
    "k": [
     "Animate 京都"
    ],
-   "u": "https://maps.app.goo.gl/yz4K1ReVDPxu38xh8"
+   "u": "https://maps.app.goo.gl/yz4K1ReVDPxu38xh8",
+   "ll": [
+    35.005362,
+    135.767588
+   ]
   },
   {
    "id": "x93",
@@ -2362,7 +2726,11 @@
    "k": [
     "Yellow Submarine 京都"
    ],
-   "u": "https://maps.app.goo.gl/QFDB1eSLjMz34Hgx8"
+   "u": "https://maps.app.goo.gl/QFDB1eSLjMz34Hgx8",
+   "ll": [
+    35.005744,
+    135.768077
+   ]
   },
   {
    "id": "x94",
@@ -2371,7 +2739,11 @@
    "k": [
     "Can Do 寺町"
    ],
-   "u": "https://maps.app.goo.gl/4Ed12LqriFnd6rfZ6"
+   "u": "https://maps.app.goo.gl/4Ed12LqriFnd6rfZ6",
+   "ll": [
+    35.00679,
+    135.766705
+   ]
   },
   {
    "id": "x95",
@@ -2381,7 +2753,11 @@
     "3COINS",
     "3COINS 京都"
    ],
-   "u": "https://maps.app.goo.gl/or1zJehpL1L2KzQg6"
+   "u": "https://maps.app.goo.gl/or1zJehpL1L2KzQg6",
+   "ll": [
+    35.006985,
+    135.766733
+   ]
   },
   {
    "id": "x96",
@@ -2391,7 +2767,11 @@
     "Japanime",
     "Japanime Art Gallery"
    ],
-   "u": "https://maps.app.goo.gl/6fPQERorQ2VQqsyx7"
+   "u": "https://maps.app.goo.gl/6fPQERorQ2VQqsyx7",
+   "ll": [
+    35.007174,
+    135.766811
+   ]
   },
   {
    "id": "x97",
@@ -2401,7 +2781,11 @@
     "ROGER'S",
     "ROGER'S 京都"
    ],
-   "u": "https://maps.app.goo.gl/fCF5X2nbw4yQCTjY9"
+   "u": "https://maps.app.goo.gl/fCF5X2nbw4yQCTjY9",
+   "ll": [
+    35.007487,
+    135.766649
+   ]
   },
   {
    "id": "x98",
@@ -2473,6 +2857,10 @@
      "ja": "コーヒーチェリーフィズ",
      "p": "¥712"
     }
+   ],
+   "ll": [
+    35.008459,
+    135.76653
    ]
   },
   {
@@ -2483,7 +2871,11 @@
     "Stationery Shop tag",
     "Stationery Shop tag 寺町三条"
    ],
-   "u": "https://maps.app.goo.gl/96gqBJVxc3838K2F7"
+   "u": "https://maps.app.goo.gl/96gqBJVxc3838K2F7",
+   "ll": [
+    35.009092,
+    135.767455
+   ]
   },
   {
    "id": "x100",
@@ -2493,7 +2885,11 @@
     "古着屋 KINJI 京都",
     "古着屋 KINJI 京都店"
    ],
-   "u": "https://maps.app.goo.gl/HNALZ5dLyiYPsaR7A"
+   "u": "https://maps.app.goo.gl/HNALZ5dLyiYPsaR7A",
+   "ll": [
+    35.008711,
+    135.766018
+   ]
   },
   {
    "id": "x101",
@@ -2503,7 +2899,11 @@
     "45R",
     "45R 京都"
    ],
-   "u": "https://maps.app.goo.gl/skfa6RkWGMC8yo8HA"
+   "u": "https://maps.app.goo.gl/skfa6RkWGMC8yo8HA",
+   "ll": [
+    35.00852,
+    135.763097
+   ]
   },
   {
    "id": "x102",
@@ -2512,7 +2912,11 @@
    "k": [
     "中京郵便局"
    ],
-   "u": "https://maps.app.goo.gl/kF8unSzw4hwZU6T6A"
+   "u": "https://maps.app.goo.gl/kF8unSzw4hwZU6T6A",
+   "ll": [
+    35.009052,
+    135.761272
+   ]
   },
   {
    "id": "x103",
@@ -2522,7 +2926,11 @@
     "TRAVELER'S FACTORY",
     "TRAVELER'S FACTORY KYOTO"
    ],
-   "u": "https://maps.app.goo.gl/RGvHABEHqEqpMqps7"
+   "u": "https://maps.app.goo.gl/RGvHABEHqEqpMqps7",
+   "ll": [
+    35.009583,
+    135.759831
+   ]
   },
   {
    "id": "x104",
@@ -2535,7 +2943,7 @@
    "ja": "(THISIS)SHIZEN",
    "what": "新風館的花束冰淇淋，豆沙玫瑰手工擠花",
    "hours": "10:00–19:00",
-   "visit": "不接受訂位，每日限量，可能提早賣完，16:30 偏晚，想吃建議早點去。現點現做，人多時要等 30–60 分鐘。",
+   "visit": "不接受訂位，每日限量，可能提早賣完，16:05 才到偏晚，想吃建議早點去。現點現做，人多時要等 30–60 分鐘。",
    "menu_url": "https://thisis.website/shizen/cafe/",
    "price_note": "無官方價目表；ROSE MIX 為 そうだ京都 2024/5，其餘為 beautelink 部落格 2024–2025，現價可能更高",
    "menu": [
@@ -2572,6 +2980,10 @@
      "ja": "コーヒー",
      "p": "¥300"
     }
+   ],
+   "ll": [
+    35.009357,
+    135.759942
    ]
   },
   {
@@ -2582,7 +2994,11 @@
     "BEAMS JAPAN",
     "BEAMS JAPAN KYOTO"
    ],
-   "u": "https://maps.app.goo.gl/oubESPZpCnEtZyF69"
+   "u": "https://maps.app.goo.gl/oubESPZpCnEtZyF69",
+   "ll": [
+    35.009726,
+    135.759905
+   ]
   },
   {
    "id": "x106",
@@ -2652,6 +3068,10 @@
      "ja": "オーガニックオレンジジュース",
      "p": "¥630"
     }
+   ],
+   "ll": [
+    34.7066,
+    135.1952
    ]
   },
   {
@@ -2663,7 +3083,11 @@
     "布引香草園 · 纜車"
    ],
    "u": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E6%88%B8%E5%B8%83%E5%BC%95%E3%83%8F%E3%83%BC%E3%83%96%E5%9C%92",
-   "img": "ropeway"
+   "img": "ropeway",
+   "ll": [
+    34.7183,
+    135.1862
+   ]
   },
   {
    "id": "x108",
@@ -2735,6 +3159,10 @@
      "ja": "生ビール",
      "p": "¥660"
     }
+   ],
+   "ll": [
+    34.699,
+    135.1902
    ]
   },
   {
@@ -2805,6 +3233,10 @@
      "ja": "コーヒー",
      "p": "¥440–495"
     }
+   ],
+   "ll": [
+    34.687783,
+    135.184093
    ]
   },
   {
@@ -2876,6 +3308,10 @@
      "ja": "森谷商店 コロッケ",
      "p": "¥130"
     }
+   ],
+   "ll": [
+    34.688,
+    135.188
    ]
   },
   {
@@ -2886,7 +3322,11 @@
     "乙仲通"
    ],
    "u": "https://www.google.com/maps/search/?api=1&query=%E4%B9%99%E4%BB%B2%E9%80%9A%20%E7%A5%9E%E6%88%B8",
-   "img": "kaigan"
+   "img": "kaigan",
+   "ll": [
+    34.6862,
+    135.1862
+   ]
   },
   {
    "id": "x112",
@@ -2896,7 +3336,11 @@
     "BE KOBE"
    ],
    "u": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E6%88%B8%E6%B8%AF%E9%9C%87%E7%81%BD%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
-   "img": "bekobe"
+   "img": "bekobe",
+   "ll": [
+    34.6826,
+    135.1893
+   ]
   },
   {
    "id": "x113",
@@ -2906,7 +3350,11 @@
     "神戶海洋博物館"
    ],
    "u": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E6%88%B8%E6%B5%B7%E6%B4%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
-   "img": "maritime"
+   "img": "maritime",
+   "ll": [
+    34.6817,
+    135.1887
+   ]
   },
   {
    "id": "x114",
@@ -2916,7 +3364,11 @@
     "神戶港塔"
    ],
    "u": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E6%88%B8%E3%83%9D%E3%83%BC%E3%83%88%E3%82%BF%E3%83%AF%E3%83%BC",
-   "img": "port-tower"
+   "img": "port-tower",
+   "ll": [
+    34.6826,
+    135.1867
+   ]
   },
   {
    "id": "x115",
@@ -2926,7 +3378,11 @@
     "港邊散步"
    ],
    "u": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E6%88%B8%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89%20%E3%83%A2%E3%82%B6%E3%82%A4%E3%82%AF",
-   "img": "harborland"
+   "img": "harborland",
+   "ll": [
+    34.6805,
+    135.1845
+   ]
   },
   {
    "id": "x116",
@@ -2936,7 +3392,11 @@
     "Mosaic 大觀覽車"
    ],
    "u": "https://www.google.com/maps/search/?api=1&query=%E3%83%A2%E3%82%B6%E3%82%A4%E3%82%AF%E5%A4%A7%E8%A6%B3%E8%A6%A7%E8%BB%8A",
-   "img": "ferris"
+   "img": "ferris",
+   "ll": [
+    34.679,
+    135.1828
+   ]
   },
   {
    "id": "x117",
@@ -2947,7 +3407,11 @@
     "umie · Mosaic"
    ],
    "u": "https://www.google.com/maps/search/?api=1&query=umie%20MOSAIC%20%E7%A5%9E%E6%88%B8%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89",
-   "img": "umie"
+   "img": "umie",
+   "ll": [
+    34.6797,
+    135.1815
+   ]
   },
   {
    "id": "x118",
@@ -3019,6 +3483,10 @@
      "ja": "生ビール",
      "p": "¥600"
     }
+   ],
+   "ll": [
+    34.6893,
+    135.1868
    ]
   },
   {
@@ -3087,6 +3555,10 @@
      "n": "調酒",
      "ja": "カクテル"
     }
+   ],
+   "ll": [
+    34.6897,
+    135.186
    ]
   },
   {
@@ -3145,6 +3617,10 @@
      "ja": "ラッシー",
      "p": "¥400"
     }
+   ],
+   "ll": [
+    34.711002,
+    135.493607
    ]
   },
   {
@@ -3213,6 +3689,10 @@
      "ja": "ホットマサラチャイ",
      "p": "¥330"
     }
+   ],
+   "ll": [
+    34.703,
+    135.496
    ]
   },
   {
@@ -3276,6 +3756,10 @@
      "ja": "マサラ チャイ",
      "p": "¥400"
     }
+   ],
+   "ll": [
+    34.700523,
+    135.494797
    ]
   },
   {
@@ -3288,7 +3772,11 @@
    ],
    "u": "https://www.google.com/maps/search/?api=1&query=%E3%83%B4%E3%82%A3%E3%83%A9%E3%83%95%E3%82%A9%E3%83%B3%E3%83%86%E3%83%BC%E3%83%8C%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0",
    "img": "osaka-night",
-   "what": "1/15–1/18 住這裡。15:00 入住、11:00 退房，JR 大阪站御堂筋南口走約 6 分"
+   "what": "1/15–1/18 住這裡。15:00 入住、11:00 退房，JR 大阪站御堂筋南口走約 6 分",
+   "ll": [
+    34.7028,
+    135.5003
+   ]
   },
   {
    "id": "h2",
@@ -3300,7 +3788,11 @@
    ],
    "u": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%86%E3%83%AB%E9%98%AA%E6%80%A5%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%AC%E3%82%B9%E3%83%91%E3%82%A4%E3%82%A2%E5%A4%A7%E9%98%AA",
    "img": "grand-green-2",
-   "what": "1/18–1/21 住這裡。15:00 入住、12:00 退房，うめきた地下口走約 4 分，櫃台在 5F"
+   "what": "1/18–1/21 住這裡。15:00 入住、12:00 退房，うめきた地下口走約 4 分，櫃台在 5F",
+   "ll": [
+    34.704762,
+    135.49437
+   ]
   },
   {
    "id": "y1",
@@ -3310,7 +3802,11 @@
     "北野坂"
    ],
    "u": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E9%87%8E%E5%9D%82%20%E7%A5%9E%E6%88%B8",
-   "img": "kitanozaka"
+   "img": "kitanozaka",
+   "ll": [
+    34.6975,
+    135.1925
+   ]
   },
   {
    "id": "y2",
@@ -3321,7 +3817,473 @@
     "阪急百貨"
    ],
    "u": "https://www.google.com/maps/search/?api=1&query=%E9%98%AA%E6%80%A5%E3%81%86%E3%82%81%E3%81%A0%E6%9C%AC%E5%BA%97",
-   "img": "depachika"
+   "img": "depachika",
+   "ll": [
+    34.7032,
+    135.4994
+   ]
+  },
+  {
+   "id": "y10",
+   "n": "Nintendo KYOTO",
+   "t": "anime",
+   "k": [
+    "Nintendo KYOTO"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=Nintendo%20KYOTO%20%E4%BA%AC%E9%83%BD%E9%AB%98%E5%B3%B6%E5%B1%8BS.C.",
+   "ja": "Nintendo KYOTO",
+   "what": "任天堂直營店，京都限定商品",
+   "visit": "在京都高島屋 S.C. 的 T8 7 樓",
+   "ll": [
+    35.003527,
+    135.768255
+   ]
+  },
+  {
+   "id": "y11",
+   "n": "新風館",
+   "t": "shop",
+   "k": [
+    "新風館"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E9%A2%A8%E9%A4%A8%20%E4%BA%AC%E9%83%BD",
+   "ja": "新風館",
+   "what": "舊京都中央電話局紅磚建築改建的商場",
+   "hours": "商店 11:00–20:00，餐廳 10:00–22:00（依店家不同）",
+   "visit": "地下直通地鐵烏丸御池站南改札",
+   "ll": [
+    35.0108,
+    135.759
+   ]
+  },
+  {
+   "id": "y12",
+   "n": "京都水族館",
+   "t": "sight",
+   "k": [
+    "京都水族館"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E6%B0%B4%E6%97%8F%E9%A4%A8",
+   "ja": "京都水族館",
+   "what": "梅小路公園裡的水族館，禮品店有大山椒魚周邊",
+   "visit": "開館時間依日期不同，看官網營業日曆；「山紫水明」區整修到 2027 年 3 月中",
+   "ll": [
+    34.9877,
+    135.7476
+   ]
+  },
+  {
+   "id": "r1",
+   "n": "あべのハルカス美術館",
+   "t": "sight",
+   "k": [
+    "あべのハルカス美術館"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%B9%E3%81%AE%E3%83%8F%E3%83%AB%E3%82%AB%E3%82%B9%E7%BE%8E%E8%A1%93%E9%A4%A8%20%E5%A4%A7%E9%98%AA%E5%B8%82%E9%98%BF%E5%80%8D%E9%87%8E%E5%8C%BA%E9%98%BF%E5%80%8D%E9%87%8E%E7%AD%8B1-1-43%20%E3%81%82%E3%81%B9%E3%81%AE%E3%83%8F%E3%83%AB%E3%82%AB%E3%82%B916%E9%9A%8E",
+   "ja": "あべのハルカス美術館",
+   "what": "Harukas 16F 的美術館，1/16 展出英國陶藝家 Lucie Rie 的器物",
+   "hours": "「ルーシー・リー展」2026/12/26–2027/3/7；週二–五 10:00–20:00，週一、六、日、假日 10:00–18:00（閉館前 30 分停止入館）",
+   "closed": "展期內只休 12/31、1/1",
+   "visit": "當日票一般 ¥1,800；可在官網連結的 asoview 先買 QR 票，入口直接掃",
+   "ll": [
+    34.64645,
+    135.513275
+   ]
+  },
+  {
+   "id": "r2",
+   "n": "心斎橋 PARCO",
+   "t": "anime",
+   "k": [
+    "心斎橋 PARCO"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E5%BF%83%E6%96%8E%E6%A9%8BPARCO%20%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%BF%83%E6%96%8E%E6%A9%8B%E7%AD%8B1-8-3",
+   "ja": "心斎橋PARCO",
+   "what": "御堂筋線心斎橋站直通的百貨，5–6F 動漫、角色周邊店集中",
+   "hours": "商店 10:00–20:00；B1 餐飲 10:00–21:00；B2 心斎橋ネオン食堂街 11:00–23:00",
+   "closed": "公休未能確認（官網維護中）",
+   "visit": "2026 年 2–10 月大改裝，5–6F 店家可能換過，到了先看樓層圖；Hands 在同棟 9–11F",
+   "ll": [
+    34.674038,
+    135.501312
+   ]
+  },
+  {
+   "id": "r3",
+   "n": "ハンズ心斎橋店",
+   "t": "paper",
+   "k": [
+    "ハンズ心斎橋店"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%83%8F%E3%83%B3%E3%82%BA%E5%BF%83%E6%96%8E%E6%A9%8B%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%BF%83%E6%96%8E%E6%A9%8B%E7%AD%8B1-8-3%20%E5%BF%83%E6%96%8E%E6%A9%8B%E3%83%91%E3%83%AB%E3%82%B3%209%EF%BD%9E11%E9%9A%8E",
+   "ja": "ハンズ心斎橋店",
+   "what": "心斎橋 PARCO 9–11F 的 Hands，文具、手帳、紙品齊全",
+   "hours": "10:00–20:00",
+   "closed": "1/1、1/2 休（1/16 照常）",
+   "ll": [
+    34.674038,
+    135.501312
+   ]
+  },
+  {
+   "id": "r4",
+   "n": "ガシャポンのデパート なんばパークス店",
+   "t": "anime",
+   "k": [
+    "ガシャポンのデパート なんばパークス店"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%82%AC%E3%82%B7%E3%83%A3%E3%83%9D%E3%83%B3%E3%81%AE%E3%83%87%E3%83%91%E3%83%BC%E3%83%88%20%E3%81%AA%E3%82%93%E3%81%B0%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B9%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E9%9B%A3%E6%B3%A2%E4%B8%AD2-10-70%20%E3%81%AA%E3%82%93%E3%81%B0%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B9%206F",
+   "ja": "ガシャポンのデパート なんばパークス店",
+   "what": "Bandai 官方大型轉蛋店，約 800 台",
+   "hours": "11:00–22:00",
+   "closed": "全年無休（依 Namba Parks 公休）",
+   "visit": "到貨、售完消息看 X @gasha_nmbparks",
+   "ll": [
+    34.662411,
+    135.501251
+   ]
+  },
+  {
+   "id": "r5",
+   "n": "興福寺 國寶館",
+   "t": "sight",
+   "k": [
+    "興福寺 國寶館"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E8%88%88%E7%A6%8F%E5%AF%BA%20%E5%9B%BD%E5%AE%9D%E9%A4%A8%20%E5%A5%88%E8%89%AF%E5%B8%82%E7%99%BB%E5%A4%A7%E8%B7%AF%E7%94%BA48",
+   "ja": "興福寺 国宝館",
+   "what": "興福寺的室內寶物館，阿修羅像在這裡",
+   "hours": "9:00–17:00（16:45 停止入館）",
+   "closed": "全年無休",
+   "visit": "¥900，只收現金；中金堂、東金堂、國寶館三處共通券 ¥1,600，9:00–16:00 販售",
+   "ll": [
+    34.683819,
+    135.829865
+   ]
+  },
+  {
+   "id": "r6",
+   "n": "奈良國立博物館",
+   "t": "sight",
+   "k": [
+    "奈良國立博物館"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E5%A5%88%E8%89%AF%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8%20%E5%A5%88%E8%89%AF%E5%B8%82%E7%99%BB%E5%A4%A7%E8%B7%AF%E7%94%BA50",
+   "ja": "奈良国立博物館",
+   "what": "奈良公園裡的國立博物館，以佛教美術為主",
+   "hours": "9:30–17:00（16:30 停止入館）",
+   "closed": "週一（遇假日改週二）",
+   "visit": "1/17 是特別陳列「春日若宮おん祭の信仰と美術」和特集展示「新たに修理された文化財」最後一天，一般 ¥700 可一起看名品展；佛像館整修中，休館到 2028 春。售票口可刷卡、交通 IC",
+   "ll": [
+    34.684093,
+    135.835114
+   ]
+  },
+  {
+   "id": "r7",
+   "n": "CAPCOMIX あべのHoop店",
+   "t": "anime",
+   "k": [
+    "CAPCOMIX あべのHoop店"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=CAPCOMIX%20%E3%81%82%E3%81%B9%E3%81%AEHoop%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%B8%82%E9%98%BF%E5%80%8D%E9%87%8E%E5%8C%BA%E9%98%BF%E5%80%8D%E9%87%8E%E7%AD%8B1-2-30%20Hoop%203F",
+   "ja": "CAPCOMIX あべのHoop店",
+   "what": "Capcom 的室內遊樂場，夾娃娃、VR、角色周邊",
+   "hours": "週一–四、週日、假日 11:00–21:00；週五、六、假日前一天 11:00–22:45",
+   "closed": "不定休（依 Hoop）",
+   "visit": "VR-X 一場 ¥1,000–1,200（2026/3 開幕新聞稿價格）。Hoop 館內餐廳當天收據滿 ¥1,000 可換夾娃娃 1 次，活動可能提前結束",
+   "ll": [
+    34.645473,
+    135.513748
+   ]
+  },
+  {
+   "id": "r8",
+   "n": "TOHO entertainment STORE",
+   "t": "anime",
+   "k": [
+    "TOHO entertainment STORE"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=TOHO%20entertainment%20STORE%20%E5%A4%A7%E9%98%AA%E3%83%BBNU%E8%8C%B6%E5%B1%8B%E7%94%BA%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E8%8C%B6%E5%B1%8B%E7%94%BA10-12%20NU%E8%8C%B6%E5%B1%8B%E7%94%BA%207F",
+   "ja": "TOHO entertainment STORE 大阪・NU茶屋町店",
+   "what": "東寶周邊店，裡面有ゴジラ・ストア Umeda，門口有 2 m 多的哥吉拉像",
+   "hours": "11:00–21:00（依 NU 茶屋町營業時間）",
+   "closed": "不定休（依 NU 茶屋町）",
+   "visit": "2026/4 開幕，沒有自己的官網，最新消息看 X @TeS_OSAKA",
+   "ll": [
+    34.706814,
+    135.499069
+   ]
+  },
+  {
+   "id": "r9",
+   "n": "らしんばん 京都アバンティ",
+   "t": "anime",
+   "k": [
+    "らしんばん 京都アバンティ"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%81%97%E3%82%93%E3%81%B0%E3%82%93%EF%BC%88%E4%BA%AC%E9%83%BD%E3%82%A2%E3%83%90%E3%83%B3%E3%83%86%E3%82%A3%206F%EF%BC%89%20%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8D%97%E5%8C%BA%E6%9D%B1%E4%B9%9D%E6%9D%A1%E8%A5%BF%E5%B1%B1%E7%8E%8B%E7%94%BA31%20%E4%BA%AC%E9%83%BD%E3%82%A2%E3%83%90%E3%83%B3%E3%83%86%E3%82%A3%206F",
+   "ja": "らしんばん（京都アバンティ 6F）",
+   "what": "二手動漫周邊、公仔、同人誌買賣",
+   "hours": "10:00–21:00",
+   "closed": "官網沒寫固定公休（京都アバンティ 2027/1/1、1/2 休館）",
+   "visit": "京都アバンティ在京都站八条口對面，10:00 開門；6F 同層還有アニメイト、カードラボ",
+   "ll": [
+    34.983669,
+    135.760468
+   ]
+  },
+  {
+   "id": "r10",
+   "n": "ガチャゲーミックス 京都アバンティ",
+   "t": "anime",
+   "k": [
+    "ガチャゲーミックス 京都アバンティ"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%82%AC%E3%83%81%E3%83%A3%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9%EF%BC%88%E4%BA%AC%E9%83%BD%E3%82%A2%E3%83%90%E3%83%B3%E3%83%86%E3%82%A3%20B1F%EF%BC%89%20%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8D%97%E5%8C%BA%E6%9D%B1%E4%B9%9D%E6%9D%A1%E8%A5%BF%E5%B1%B1%E7%8E%8B%E7%94%BA31%20%E4%BA%AC%E9%83%BD%E3%82%A2%E3%83%90%E3%83%B3%E3%83%86%E3%82%A3%20B1F",
+   "ja": "ガチャゲーミックス（京都アバンティ B1F）",
+   "what": "大人向的扭蛋專賣店",
+   "hours": "10:00–21:00",
+   "closed": "官網沒寫固定公休（京都アバンティ 2027/1/1、1/2 休館）",
+   "visit": "アバンティ官網公告 8/17 起部分賣場縮小營業，台數可能比以前少",
+   "ll": [
+    34.983669,
+    135.760468
+   ]
+  },
+  {
+   "id": "r11",
+   "n": "大丸京都店",
+   "t": "shop",
+   "k": [
+    "大丸京都店"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E4%B8%B8%E4%BA%AC%E9%83%BD%E5%BA%97%20%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%8B%E4%BA%AC%E5%8C%BA%E5%9B%9B%E6%9D%A1%E9%80%9A%E9%AB%98%E5%80%89%E8%A5%BF%E5%85%A5%E7%AB%8B%E5%A3%B2%E8%A5%BF%E7%94%BA79",
+   "ja": "大丸京都店",
+   "what": "四条烏丸的百貨公司，地下道直通地鐵四条站",
+   "hours": "B2–2F 10:00–20:00；3–7F 10:00–19:00；8F 11:00–22:00",
+   "closed": "1/1、1/2",
+   "visit": "從 1F 高倉北入口出去，往北就是錦市場西口",
+   "ll": [
+    35.0036,
+    135.7613
+   ]
+  },
+  {
+   "id": "r12",
+   "n": "スマート珈琲店",
+   "t": "cafe",
+   "k": [
+    "スマート珈琲店"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E7%8F%88%E7%90%B2%E5%BA%97%20%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%AD%E4%BA%AC%E5%8C%BA%E5%AF%BA%E7%94%BA%E9%80%9A%E4%B8%89%E6%9D%A1%E4%B8%8A%E3%82%8B%E5%A4%A9%E6%80%A7%E5%AF%BA%E5%89%8D%E7%94%BA537",
+   "ja": "スマート珈琲店",
+   "what": "1932 年創業的寺町老喫茶，自家烘焙咖啡、布丁、鬆餅",
+   "hours": "8:00–19:00（2F 午餐 11:00–14:30 L.O.）",
+   "closed": "喫茶部無休；2F 午餐週二休；1/1–1/3 休",
+   "visit": "有賣原創紙膠帶 ¥440、便利貼 ¥440、信紙組 ¥528，只在店頭賣。2026/12/15 起調價，菜單價格以店內為準",
+   "ll": [
+    35.0095,
+    135.7672
+   ]
+  },
+  {
+   "id": "r13",
+   "n": "鳩居堂 京都本店",
+   "t": "paper",
+   "k": [
+    "鳩居堂 京都本店"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E9%B3%A9%E5%B1%85%E5%A0%82%20%E6%9C%AC%E5%BA%97%20%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%AD%E4%BA%AC%E5%8C%BA%E5%AF%BA%E7%94%BA%E5%A7%89%E5%B0%8F%E8%B7%AF%E4%B8%8A%E3%83%AB%E4%B8%8B%E6%9C%AC%E8%83%BD%E5%AF%BA%E5%89%8D%E7%94%BA520",
+   "ja": "京都鳩居堂 本店",
+   "what": "京都老舖，和紙信紙、明信片、紅包袋、線香",
+   "hours": "10:00–18:00",
+   "closed": "1/1–1/3；2027 另有 3/1、6/7 臨時休",
+   "visit": "在寺町通有屋頂的那段，京都市役所前站走約 1 分",
+   "ll": [
+    35.0103,
+    135.7672
+   ]
+  },
+  {
+   "id": "r14",
+   "n": "ゼスト御池",
+   "t": "move",
+   "k": [
+    "ゼスト御池"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%82%BC%E3%82%B9%E3%83%88%E5%BE%A1%E6%B1%A0%20%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%AD%E4%BA%AC%E5%8C%BA%E4%B8%8B%E6%9C%AC%E8%83%BD%E5%AF%BA%E5%89%8D%E7%94%BA492-1",
+   "ja": "ゼスト御池",
+   "what": "御池通下的地下街，直通地鐵京都市役所前站",
+   "hours": "物販 10:30–20:00；餐廳 11:00–21:00",
+   "closed": "1/1",
+   "visit": "寺町通那一頭是「寺町広場」",
+   "ll": [
+    35.0109,
+    135.769
+   ]
+  },
+  {
+   "id": "r15",
+   "n": "竹中大工道具館",
+   "t": "sight",
+   "k": [
+    "竹中大工道具館"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E4%B8%AD%E5%A4%A7%E5%B7%A5%E9%81%93%E5%85%B7%E9%A4%A8%20%E7%A5%9E%E6%88%B8%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E7%86%8A%E5%86%85%E7%94%BA7-5-1",
+   "ja": "竹中大工道具館",
+   "what": "介紹日本木匠道具和木造工藝的博物館，就在新神戸站旁",
+   "hours": "9:30–16:30（最後入館 16:00）",
+   "closed": "週一（遇假日改隔天）；12/26–1/4 年末年始休",
+   "visit": "門票 ¥1,000。官網說展示替換時可能臨時休館，1 月的日期沒寫，出發前再看",
+   "ll": [
+    34.706669,
+    135.1978
+   ]
+  },
+  {
+   "id": "r16",
+   "n": "ナガサワ文具センター 本店",
+   "t": "paper",
+   "k": [
+    "ナガサワ文具センター 本店"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%83%8A%E3%82%AC%E3%82%B5%E3%83%AF%E6%96%87%E5%85%B7%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%20%E6%9C%AC%E5%BA%97%20%E7%A5%9E%E6%88%B8%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E4%B8%89%E5%AE%AE%E7%94%BA1-6-18%20%E3%82%B8%E3%83%A5%E3%83%B3%E3%82%AF%E5%A0%82%E6%9B%B8%E5%BA%97%E4%B8%89%E5%AE%AE%E5%BA%97%203F",
+   "ja": "ナガサワ文具センター 本店",
+   "what": "神戶文具老店，招牌是用神戶地名命名的 Kobe INK 物語墨水",
+   "hours": "10:00–21:00",
+   "closed": "官網沒寫",
+   "visit": "在三宮センター街的ジュンク堂書店 3F（鋼筆區 PenStyle DEN 也在這層），4F 是手帳、筆記本專區 Journal Style & Chair Factory",
+   "ll": [
+    34.691307,
+    135.192245
+   ]
+  },
+  {
+   "id": "r17",
+   "n": "三宮センタープラザ",
+   "t": "anime",
+   "k": [
+    "三宮センタープラザ"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%AE%AE%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B6%EF%BC%88%E6%9C%AC%E9%A4%A8%E3%83%BB%E8%A5%BF%E9%A4%A8%EF%BC%89%20%E7%A5%9E%E6%88%B8%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E4%B8%89%E5%AE%AE%E7%94%BA1-9-1",
+   "ja": "三宮センタープラザ（本館・西館）",
+   "what": "三宮的動漫、卡牌、模型店集中在本館和西館 2–3F",
+   "hours": "各店不同；アニメイト三宮（本館 3F）10:00–20:00",
+   "closed": "各店不同（アニメイト三宮 1/1 休）",
+   "visit": "整棟沒有統一的官方營業時間，其他店開門時間不一，有的中午才開",
+   "ll": [
+    34.691673,
+    135.192444
+   ]
+  },
+  {
+   "id": "r18",
+   "n": "元町福芳商店",
+   "t": "paper",
+   "k": [
+    "元町福芳商店"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E5%85%83%E7%94%BA%E7%A6%8F%E8%8A%B3%E5%95%86%E5%BA%97%20%E7%A5%9E%E6%88%B8%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%85%83%E7%94%BA%E9%80%9A5-7-6",
+   "ja": "元町福芳商店",
+   "what": "1889 年創業的元町商店街老文具店，神戶限定紙膠帶、神戸ノート",
+   "hours": "10:00–18:00（まっぷる的資料）",
+   "closed": "查不到",
+   "visit": "沒有官網，營業時間和公休只查到旅遊網站資料，去之前先看 Google Maps。神戶圖案紙膠帶一卷約 ¥410",
+   "ll": [
+    34.685867,
+    135.182129
+   ]
+  },
+  {
+   "id": "r19",
+   "n": "神戸風月堂 元町本店",
+   "t": "cafe",
+   "k": [
+    "神戸風月堂 元町本店"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E6%88%B8%E9%A2%A8%E6%9C%88%E5%A0%82%20%E5%85%83%E7%94%BA%E6%9C%AC%E5%BA%97%20%E7%A5%9E%E6%88%B8%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%85%83%E7%94%BA%E9%80%9A3-3-10",
+   "ja": "神戸風月堂 元町本店",
+   "what": "神戶法蘭酥（ゴーフル）老店，1F 賣伴手禮，另有喫茶",
+   "hours": "賣店 10:00–18:00；喫茶 11:00–18:00（L.O. 17:30）",
+   "closed": "第 2、4 個週二（週二遇假日改週三）；1/1、1/2",
+   "visit": "1/20 是第 3 個週三，有開",
+   "ll": [
+    34.687973,
+    135.186035
+   ]
+  },
+  {
+   "id": "r20",
+   "n": "梅田 蔦屋書店",
+   "t": "paper",
+   "k": [
+    "梅田 蔦屋書店"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E7%94%B0%20%E8%94%A6%E5%B1%8B%E6%9B%B8%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B03-1-3%20%E3%83%AB%E3%82%AF%E3%82%A2%20%E3%82%A4%E3%83%BC%E3%83%AC%209F",
+   "ja": "梅田 蔦屋書店",
+   "what": "LUCUA 1100 9F 的大型書店，文具區很大，附星巴克",
+   "hours": "8:30–21:00（8:30–10:30 只能自助結帳）",
+   "closed": "不定休",
+   "visit": "2026/7 起賣和 TAG STATIONERY 合作的店限定墨水，售完為止",
+   "ll": [
+    34.701881,
+    135.496338
+   ]
+  },
+  {
+   "id": "r21",
+   "n": "KITTE 大阪",
+   "t": "shop",
+   "k": [
+    "KITTE 大阪"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=KITTE%E5%A4%A7%E9%98%AA%20%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B03-2-2%20JP%E3%82%BF%E3%83%AF%E3%83%BC%E5%A4%A7%E9%98%AA",
+   "ja": "KITTE大阪",
+   "what": "JR 大阪站直通的商場，2F 集合沖繩、鹿兒島、北海道等各地特產店",
+   "hours": "物販 11:00–20:00；餐廳 11:00–23:00",
+   "closed": "1/1、設施檢修日",
+   "visit": "營業時間是 2025/7 公告的。3F 的ちいかわベーカリー OSAKA 要先預約入店",
+   "ll": [
+    34.700523,
+    135.494797
+   ]
+  },
+  {
+   "id": "r22",
+   "n": "イオンモールKYOTOロフト",
+   "t": "paper",
+   "k": [
+    "イオンモールKYOTOロフト"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%ABKYOTO%E3%83%AD%E3%83%95%E3%83%88%20%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8D%97%E5%8C%BA%E8%A5%BF%E4%B9%9D%E6%9D%A1%E9%B3%A5%E5%B1%85%E5%8F%A3%E7%94%BA1%20%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%ABKYOTO%20Sakura%E9%A4%A8%202F",
+   "ja": "イオンモールKYOTOロフト",
+   "what": "AEON MALL KYOTO 2026/11 新開的 LOFT",
+   "hours": "10:00–21:00",
+   "closed": "官網沒寫",
+   "visit": "在 Sakura 館 2F",
+   "ll": [
+    34.982719,
+    135.754532
+   ]
+  },
+  {
+   "id": "r23",
+   "n": "ちいかわベーカリー OSAKA",
+   "t": "food",
+   "k": [
+    "ちいかわベーカリー OSAKA"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC%20OSAKA%20%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E6%A2%85%E7%94%B03-2-2%20KITTE%E5%A4%A7%E9%98%AA%203F",
+   "ja": "ちいかわベーカリー OSAKA",
+   "what": "ちいかわ主題麵包店，有大阪限定麵包和周邊",
+   "hours": "11:00–20:00",
+   "closed": "不定休",
+   "visit": "KITTE 官網標示要先預約；網路預約附 ¥1,000 購物券，開賣常很快額滿，下次開放時間要看官網",
+   "ll": [
+    34.700523,
+    135.494797
+   ]
   }
  ],
  "pics": [

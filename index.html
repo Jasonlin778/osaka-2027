@@ -210,6 +210,68 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .pl small{font-size:12.5px;color:var(--muted);margin-left:6px}
 .pl em{flex:0 0 auto;font-style:normal;font-size:11.5px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:3px 8px;border-radius:999px}
 .pl:active{opacity:.6}
+/* shops inside one block: small cards, each with its own photo */
+.subs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 4px}
+.sc{display:flex;flex-direction:column;text-align:left;min-width:0;border-radius:12px;overflow:hidden;background:var(--ctl);transition:transform .15s var(--ease-std)}
+.sc:active{transform:scale(.97)}
+.sc .ph{position:relative;display:block;aspect-ratio:16/10;background:var(--faint);overflow:hidden}
+.sc .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.sc .ph small{position:absolute;right:5px;bottom:5px;font-size:9.5px;line-height:1.4;padding:1px 6px;border-radius:999px;background:rgba(0,0,0,.5);color:#fff}
+.sc .ph i{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:22px;font-weight:600;color:var(--dot,var(--muted2));background:color-mix(in oklch,var(--dot,var(--muted2)) 14%,transparent)}
+.sc .tx{display:flex;flex-direction:column;gap:2px;padding:7px 9px 9px;min-width:0}
+.sc b{font-size:13px;font-weight:600;line-height:1.3;color:var(--fg);overflow-wrap:anywhere}
+.sc .rm{font-size:11.5px;line-height:1.35;color:var(--muted)}
+.sc em{align-self:flex-start;margin-top:3px;font-style:normal;font-size:10.5px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:2px 7px;border-radius:999px}
+.subs .sc:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}
+.subs .sc:last-child:nth-child(odd) .ph{flex:0 0 44%}
+.subs .sc:last-child:nth-child(odd) .tx{justify-content:center}
+.subs.skip .sc{opacity:.72}
+/* things to book before the trip: one tick for both of us */
+.todo{display:flex;align-items:center;gap:9px;margin:10px 16px 0;width:calc(100% - 32px);padding:9px 12px;border-radius:12px;text-align:left;font-size:14px;font-weight:600;color:var(--danger);background:color-mix(in oklch,var(--danger) 9%,transparent);transition:transform .15s var(--ease-std)}
+.todo:active{transform:scale(.98)}
+.todo[data-on="1"]{color:var(--accent);background:var(--accent-soft)}
+.todo .box{flex:0 0 auto;width:20px;height:20px;border-radius:6px;border:1.5px solid currentColor;display:grid;place-items:center;transition:background .2s,border-color .2s}
+.todo[data-on="1"] .box{background:var(--accent);border-color:var(--accent)}
+.todo .box svg{width:11px;height:11px;stroke:var(--on-accent);stroke-width:2.8;fill:none;opacity:0}
+.todo[data-on="1"] .box svg{opacity:1}
+.todo .t{flex:1;min-width:0}
+.todo small{font-size:12px;font-weight:500;color:var(--muted)}
+/* the day's route on a small map above the timeline */
+.daymap{position:relative;height:210px;margin:0 0 16px;padding:0;overflow:hidden;background:var(--sea)}
+.daymap[hidden]{display:none}
+.daymap .m{position:absolute;inset:0;background:var(--sea)}
+.daymap .leaflet-container{background:var(--sea);font-family:var(--sans)}
+.daymap .cap{position:absolute;z-index:500;left:10px;top:10px;font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--surface);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:var(--fg);pointer-events:none}
+.dstop{display:grid;place-items:center;border-radius:50%;background:var(--accent);color:var(--on-accent);font:600 11px/1 var(--display);border:2px solid var(--marker-stroke);box-shadow:0 2px 6px rgba(0,0,0,.28)}
+.tl-item[data-flash="1"] .card{box-shadow:0 0 0 2px var(--accent),var(--glow)}
+/* info tab: sections that open on tap */
+.fold>summary{list-style:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary.section{justify-content:flex-start}
+.fold>summary .n{margin-left:auto}
+.fold>summary .chev{flex:0 0 auto;align-self:center;width:8px;height:8px;margin:0 6px 2px 10px;border-right:1.8px solid var(--muted);border-bottom:1.8px solid var(--muted);transform:rotate(-45deg);transition:transform .2s var(--ease-std)}
+.fold[open]>summary .chev{transform:rotate(45deg)}
+.fold .donelist{margin:6px 4px 0}
+.fold .donelist .list{margin-top:6px}
+/* 下雨替代: a quiet switch, rainy-day blocks under the plan, and thin drops falling over the page */
+.raintog{display:flex;justify-content:flex-end;margin:0 2px 6px}
+.raintog button{font-size:12px;font-weight:500;letter-spacing:.02em;color:var(--muted2);padding:4px 10px;border-radius:999px;border:1px solid var(--faint);transition:color .2s,border-color .2s,background .2s}
+.raintog button[aria-pressed="true"]{color:var(--accent);border-color:color-mix(in oklch,var(--accent) 40%,transparent);background:var(--accent-soft)}
+.rainhead h2::before{content:"☂ ";font-weight:400}
+.rainlist .tl-item:first-child .rail::before{top:26px}
+.rainlist .tl-item:last-child .rail::before{bottom:calc(100% - 26px)}
+.rainlist .tl-item .dot{border-style:dashed}
+.rainfx{position:fixed;inset:-10% -10% 0;z-index:30;pointer-events:none;opacity:0;transition:opacity .9s var(--ease-std);transform:rotate(9deg);--drop:rgba(70,105,140,.42);
+  background-image:radial-gradient(1px 9px at 50% 50%,var(--drop),transparent),radial-gradient(1px 13px at 30% 40%,var(--drop),transparent),radial-gradient(1.2px 7px at 70% 60%,var(--drop),transparent),radial-gradient(1px 11px at 20% 80%,var(--drop),transparent);
+  background-size:67px 113px,103px 157px,151px 89px,89px 211px;animation:rainfall .9s linear infinite}
+@media (prefers-color-scheme:dark){.rainfx{--drop:rgba(185,210,235,.34)}}
+:root[data-theme="dark"] .rainfx{--drop:rgba(185,210,235,.34)}
+:root[data-theme="light"] .rainfx{--drop:rgba(70,105,140,.42)}
+:root[data-rain="1"] .rainfx{opacity:1}
+@keyframes rainfall{to{background-position:0 113px,0 157px,0 89px,0 211px}}
+@media (prefers-reduced-motion:reduce){.rainfx{animation:none}:root[data-rain="1"] .rainfx{opacity:.5}}
+.flight.stay .stay-pic{margin:-18px -20px 14px;width:calc(100% + 40px);aspect-ratio:2.4/1}
+.flight.stay .stay-pic small{position:absolute;right:8px;bottom:8px;font-size:10px;padding:1px 7px;border-radius:999px;background:rgba(0,0,0,.5);color:#fff}
 .skip .pl{padding:6px 0}.skip .pl b{color:var(--muted);font-weight:400}
 /* route options under a day */
 .alts{margin-bottom:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -520,9 +582,12 @@ button{background:none;border:0;padding:0;cursor:pointer}
 </div>
 <div class="topbar" id="topbar"><div class="in glass" id="topbar-in"></div></div>
 
+<div class="rainfx" aria-hidden="true"></div>
 <div class="app">
   <section class="view" id="view-plan">
+    <div class="raintog"><button type="button" id="rain-btn" aria-pressed="false">☂ 下雨替代</button></div>
     <div class="chips" id="days" role="tablist"></div>
+    <div class="daymap card" id="daymap" hidden><div class="m" id="daymap-m"></div><span class="cap" id="daymap-cap"></span></div>
     <div class="tl" id="plan-list"></div>
   </section>
 
@@ -570,13 +635,20 @@ button{background:none;border:0;padding:0;cursor:pointer}
   </section>
 
   <section class="view" id="view-info" hidden>
+    <details class="fold" id="fold-todo">
+      <summary class="section"><h2>行前待辦</h2><span class="n" id="todo-n"></span><i class="chev"></i></summary>
+      <div class="prog"><i id="todo-prog"></i></div>
+      <div class="list" id="todo-list"></div>
+    </details>
     <div class="section"><h2>航班</h2><span class="n">都是當地時間</span></div>
     <div class="stack" id="flights"></div>
     <div class="section"><h2>住宿</h2><span class="n">都在梅田</span></div>
     <div class="stack" id="stays"></div>
-    <div class="section"><h2>打包清單</h2><span class="n" id="pack-n"></span></div>
-    <div class="prog"><i id="pack-prog"></i></div>
-    <div class="list" id="pack-list"></div>
+    <details class="fold" id="fold-pack">
+      <summary class="section"><h2>打包清單</h2><span class="n" id="pack-n"></span><i class="chev"></i></summary>
+      <div class="prog"><i id="pack-prog"></i></div>
+      <div class="list" id="pack-list"></div>
+    </details>
     <div class="section"><h2>緊急聯絡</h2><span class="n">出發前再核對一次</span></div>
     <div class="kv tel">
       <div class="k">警察</div><div class="v"><a href="tel:110">110</a></div>
@@ -682,7 +754,7 @@ const store = {
   set(k, v) { try { localStorage.setItem('osaka.' + k, JSON.stringify(v)); } catch {} },
 };
 const S = {
-  tab: store.get('tab', 'plan'), day: store.get('day', 0), cat: store.get('cat', 'all'),
+  tab: store.get('tab', 'plan'), day: store.get('day', 0), rain: !!store.get('rain', false), cat: store.get('cat', 'all'),
   plan: [], ideas: [], notes: [], expenses: [], packing: [], fx: 4.8, me: store.get('me', null), db: null, writable: null, ready: false, editing: null,
 };
 const hashTab = (location.hash || '').slice(1);
@@ -772,6 +844,10 @@ addEventListener('scroll', onScroll, { passive: true });
 addEventListener('resize', () => { heroH = $('#hero').offsetHeight; onScroll(); });
 
 /* ---------- tabs ---------- */
+/* ---------- 下雨替代: shows each day's rainy-day blocks under the plan, with a light rain over the page ---------- */
+function setRain(on) { S.rain = on; store.set('rain', on); document.documentElement.dataset.rain = on ? '1' : '0'; $('#rain-btn').setAttribute('aria-pressed', on); }
+setRain(S.rain);
+$('#rain-btn').addEventListener('click', () => { setRain(!S.rain); renderPlan(); if (S.rain) setTimeout(() => $('.rainhead')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); });
 const tabBtns = [...document.querySelectorAll('.tabs [data-tab]')];
 function showTab(t) {
   S.tab = t; store.set('tab', t);
@@ -779,7 +855,7 @@ function showTab(t) {
   ['plan', 'ideas', 'map', 'cost', 'info'].forEach(v => { $('#view-' + v).hidden = v !== t; });
   $('#hero').hidden = t === 'map';
   window.scrollTo({ top: 0 });
-  if (t === 'map') { $('#topbar').dataset.on = '0'; window.__mapShow?.(); } else { syncPhoto(); renderHero(); }
+  if (t === 'map') { $('#topbar').dataset.on = '0'; window.__mapShow?.(); } else { syncPhoto(); renderHero(); if (t === 'plan') renderDayMap(); }
 }
 function syncPhoto() { setPhoto(S.tab === 'plan' ? PHOTOS.day[S.day] : S.tab === 'ideas' ? PHOTOS.ideas : S.tab === 'cost' ? PHOTOS.cost : PHOTOS.info); }
 tabBtns.forEach(b => b.addEventListener('click', () => showTab(b.dataset.tab)));
@@ -805,36 +881,117 @@ function renderDays() {
   renderDayWeather();
   $('#days').querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { S.day = +b.dataset.i; store.set('day', S.day); renderDays(); renderPlan(); syncPhoto(); renderHero(); }));
 }
-const dayItems = i => S.plan.filter(p => p.day === i && !p.alt).sort(byTime); // `alt` marks a route option, shown as a small block under the day
-const altItems = i => S.plan.filter(p => p.day === i && p.alt).sort((a, b) => (a.ord ?? 0) - (b.ord ?? 0));
+const dayItems = i => S.plan.filter(p => p.day === i && !p.alt && !p.rain).sort(byTime); // `alt` marks a route option, shown as a small block under the day
+const altItems = i => S.plan.filter(p => p.day === i && p.alt && !p.rain).sort((a, b) => (a.ord ?? 0) - (b.ord ?? 0));
+const rainItems = i => S.plan.filter(p => p.day === i && p.rain).sort(byTime); // `rain` marks a rainy-day block, shown under the day only while 下雨替代 is on
 const ALT_TITLE = { 0: ['落地後怎麼到飯店', '看幾點出關，挑一個'] };
 function renderPlan() {
   const items = dayItems(S.day), alts = altItems(S.day);
   const ti = todayIdx(); const n = now(); const hm = `${String(n.getHours()).padStart(2, '0')}:${String(n.getMinutes()).padStart(2, '0')}`;
   let nowId = null;
   if (ti === S.day) { for (const p of items) if ((p.time || '00:00') <= hm) nowId = p.id; }
-  let html = items.length ? items.map((p, idx) => {
-    const past = ti > S.day || (ti === S.day && nowId && items.findIndex(x => x.id === nowId) > idx);
-    return `<div class="tl-item" data-id="${esc(p.id)}" data-now="${p.id === nowId ? 1 : 0}" data-past="${past ? 1 : 0}">
+  const block = (p, past, isNow) => `<div class="tl-item" data-id="${esc(p.id)}" data-now="${isNow ? 1 : 0}" data-past="${past ? 1 : 0}">
       <span class="time">${esc(p.time) || ''}</span><span class="rail"><i class="dot"></i></span>
-      <div class="card"><button class="main" type="button"><span class="pic">${picImg(p)}${p.id === nowId ? '<span class="tag">現在</span>' : ''}</span><span class="title">${esc(p.title)}</span></button>${p.note ? `<div class="rich">${rich(p.note)}</div>` : ''}</div>
-    </div>`; }).join('') : emptyCard('plan');
+      <div class="card"><button class="main" type="button"><span class="pic">${picImg(p)}${isNow ? '<span class="tag">現在</span>' : ''}</span><span class="title">${esc(p.title)}</span></button>${p.note ? `<div class="rich">${rich(p.note)}</div>` : ''}${p.todo ? todoBtn(p) : ''}</div>
+    </div>`;
+  let html = items.length ? items.map((p, idx) => block(p, ti > S.day || (ti === S.day && nowId && items.findIndex(x => x.id === nowId) > idx), p.id === nowId)).join('') : emptyCard('plan');
   if (alts.length) {
     const [h, sub] = ALT_TITLE[S.day] || ['其他走法', ''];
     html += `<div class="section"><h2>${h}</h2><span class="n">${sub}</span></div><div class="alts">${alts.map((p, i) => `<div class="alt card${i ? '' : ' best'}" data-id="${esc(p.id)}">
       <button class="main" type="button"><span class="pic">${picImg(p)}<span class="lb">${esc(p.alt)}</span></span><span class="t">${p.time ? esc(p.time) + '<small>發車</small>' : '隨時'}</span><span class="n">${esc(p.title)}</span></button>${p.note ? `<div class="rich">${rich(p.note)}</div>` : ''}</div>`).join('')}</div>`;
   }
+  if (S.rain) { const rs = rainItems(S.day); html += `<div class="section rainhead"><h2>下雨備案</h2><span class="n">${rs.length ? '原定行程不變，下雨時改走這些' : '這天還沒有下雨備案'}</span></div>${rs.length ? `<div class="rainlist">${rs.map(p => block(p, false, false)).join('')}</div>` : ''}`; }
   if (canEdit()) html += `<button class="add" type="button" id="add-plan">＋ 新增這天的行程</button>`;
   if (items.length) html += `<button class="ghostbtn" type="button" id="copy-day">⧉ 複製這天行程</button>`;
   $('#plan-list').innerHTML = html;
   $('#copy-day')?.addEventListener('click', () => { const d = DAYS[S.day]; const line = p => `${p.time || '--:--'} ${p.alt ? `［${p.alt}］` : ''}${p.title}${p.note ? '（' + p.note.replace(/\*\*/g, '').replace(/\n/g, ' ') + '）' : ''}`; copyText(`${d.m}/${d.d} 週${d.w} · ${d.place}\n` + [...items, ...alts].map(line).join('\n')); });
   $('#add-plan')?.addEventListener('click', () => openSheet('plan', null));
   if (S.tab === 'plan') renderHero();
+  renderDayMap(); renderTodos();
 }
 $('#plan-list').addEventListener('click', e => {
-  const pl = e.target.closest('[data-place]'); if (pl) return openPlace(pl.dataset.place, pl.querySelector('small')?.innerHTML);
+  const t = e.target.closest('[data-todo]'); if (t) return toggleTodo(t.dataset.todo);
+  const pl = e.target.closest('[data-place]'); if (pl) return openPlace(pl.dataset.place, pl.querySelector('.rm')?.innerHTML);
   const b = e.target.closest('[data-id]'); if (b) openBlock(S.plan.find(p => p.id === b.dataset.id));
 });
+
+/* ---------- things to book: `todo` names the job (訂位, 買票…), `done` is one tick shared by both of us, `doneBy` who ticked ---------- */
+const TODO_DONE = { 訂位: '已訂位', 買票: '已買票', 預約: '已預約', 填寫: '已填寫' };
+// `todo` is the job, optionally with what it is about after ' · ' (填寫 · Visit Japan Web)
+const todoState = p => { const [verb, ...rest] = String(p.todo).split(' · '), what = rest.length ? ' ' + rest.join(' · ') : ''; return (p.done ? (TODO_DONE[verb] || verb + '好了') : '要先' + verb) + what; };
+const todoBtn = p => `<button class="todo" type="button" data-todo="${esc(p.id)}" data-on="${p.done ? 1 : 0}" aria-pressed="${p.done ? 'true' : 'false'}"><span class="box">${check}</span><span class="t">${esc(todoState(p))}</span>${p.done && p.doneBy ? `<small>${esc(p.doneBy)} 勾的</small>` : ''}</button>`;
+async function toggleTodo(id) {
+  if (!canEdit() || !needMe()) return;
+  const p = S.plan.find(x => x.id === id); if (!p) return;
+  const before = { done: !!p.done, doneBy: p.doneBy || '' }, next = { done: !before.done, doneBy: before.done ? '' : S.me };
+  Object.assign(p, next); renderPlan();
+  try { await S.db.doc('plan/' + id).update(next); } catch (e) { Object.assign(p, before); renderPlan(); fail(e); }
+}
+function renderTodos() {
+  const all = S.plan.filter(p => p.todo).sort((a, b) => a.day - b.day || byTime(a, b)), left = all.filter(p => !p.done), done = all.filter(p => p.done);
+  $('#todo-n').textContent = all.length ? (left.length ? `還有 ${left.length} 項` : '全部完成') : '';
+  $('#todo-prog').style.width = all.length ? `${Math.round(done.length / all.length * 100)}%` : '0%';
+  const row = p => { const d = DAYS[p.day] || {}; return `<div class="pack card">
+      <button class="box" type="button" data-todo="${esc(p.id)}" data-on="${p.done ? 1 : 0}" aria-label="${esc(todoState(p))}">${check}</button>
+      <button class="body" type="button" data-goto="${esc(p.id)}"><span class="title" data-done="${p.done ? 1 : 0}">${esc(p.title)}</span><span class="sub">${d.m}/${d.d} 週${d.w}${p.time ? ' ' + esc(p.time) : ''} · ${esc(todoState(p))}${p.done && p.doneBy ? `，${esc(p.doneBy)} 勾的` : ''}</span></button>
+    </div>`; };
+  let html = !all.length ? `<div class="empty">${S.ready ? '行程裡還沒有要先訂位或買票的項目' : '載入中'}</div>` : left.length ? left.map(row).join('') : '<div class="empty">都處理好了</div>';
+  if (done.length) html += `<details class="more donelist"><summary>已完成 ${done.length} 項</summary><div class="list">${done.map(row).join('')}</div></details>`;
+  const keep = $('#todo-list .donelist')?.open; $('#todo-list').innerHTML = html; if (keep) $('#todo-list .donelist').open = true;
+}
+$('#todo-list').addEventListener('click', e => {
+  const t = e.target.closest('[data-todo]'); if (t) return toggleTodo(t.dataset.todo);
+  const g = e.target.closest('[data-goto]'); const p = g && S.plan.find(x => x.id === g.dataset.goto); if (!p) return;
+  S.day = p.day; store.set('day', S.day); showTab('plan'); renderDays(); renderPlan();
+  setTimeout(() => flashItem(p.id), 150);
+});
+function flashItem(id) {
+  const el = document.querySelector(`.tl-item[data-id="${CSS.escape(id)}"]`); if (!el) return;
+  el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.dataset.flash = '1'; setTimeout(() => { el.dataset.flash = '0'; }, 1600);
+}
+
+/* ---------- the day's route: each block's first known place, in time order ---------- */
+// Stations and airports are not places (a note line starting with one would turn into a shop card), so they live here, for the map only.
+const STOPS = [['關西機場', [34.4347, 135.2440]], ['關西起飛', [34.4347, 135.2440]], ['京都站', [34.9858, 135.7588]], ['四条站', [35.0038, 135.7597]], ['烏丸御池站', [35.0107, 135.7597]], ['新神戸', [34.7066, 135.1952]], ['JR 奈良', [34.6809, 135.8195]], ['近鐵奈良', [34.6845, 135.8270]]];
+const stopOf = p => {
+  for (const x of placesIn(p.title)) if (x.ll) return x.ll;
+  const s = STOPS.find(([k]) => (p.title || '').includes(k)); if (s) return s[1];
+  for (const x of placesIn(p.note)) if (x.ll) return x.ll;
+  return null;
+};
+const kmBetween = (a, b) => { const r = Math.PI / 180, x = (b[1] - a[1]) * r * Math.cos((a[0] + b[0]) / 2 * r), y = (b[0] - a[0]) * r; return Math.hypot(x, y) * 6371; };
+let dmap = null, dlay = null, dbase = null, dbaseLay = null;
+const cssv = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+function drawDayBase() {
+  if (!dmap || !dbase) return; if (dbaseLay) dmap.removeLayer(dbaseLay);
+  dbaseLay = L.layerGroup([L.polygon(dbase.land.map(r => r.map(([x, y]) => [y, x])), { fillColor: cssv('--land'), fillOpacity: 1, color: cssv('--coast'), weight: 1, interactive: false }),
+    ...[['secondary', '--road3', .8], ['primary', '--road2', 1.3], ['trunk', '--road1', 1.9]].map(([k, v, w]) => L.polyline(dbase.roads[k].map(r => r.map(([x, y]) => [y, x])), { color: cssv(v), weight: w, interactive: false, lineCap: 'round', lineJoin: 'round' }))]).addTo(dmap);
+  dlay?.eachLayer?.(l => l.bringToFront?.());
+}
+function renderDayMap() {
+  const box = $('#daymap'); if (!window.L || !P.ready) return;
+  const items = dayItems(S.day), stops = [];
+  items.forEach(p => { const ll = stopOf(p); if (!ll || !(ll[0] > 33.95 && ll[0] < 35.45 && ll[1] > 134.55 && ll[1] < 136.35)) return; const last = stops[stops.length - 1]; if (last && kmBetween(last.ll, ll) < .04) last.ids.push(p.id); else stops.push({ ll, ids: [p.id], title: p.title }); });
+  box.hidden = stops.length < 2 || S.tab !== 'plan'; if (box.hidden) return;
+  if (!dmap) {
+    dmap = L.map('daymap-m', { zoomControl: false, attributionControl: false, dragging: false, touchZoom: false, scrollWheelZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false, zoomSnap: .25 });
+    fetch('basemap.json').then(r => r.json()).then(d => { dbase = d; drawDayBase(); }).catch(() => {});
+    const retheme = () => { drawDayBase(); renderDayMap(); };
+    try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', retheme); } catch (e) {}
+    new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  } else dmap.invalidateSize();
+  if (dlay) dmap.removeLayer(dlay);
+  const mid = [...stops.map(s => s.ll[0])].sort((a, b) => a - b)[stops.length >> 1], mlng = [...stops.map(s => s.ll[1])].sort((a, b) => a - b)[stops.length >> 1];
+  let core = stops.filter(s => kmBetween([mid, mlng], s.ll) < 15); if (core.length < 2) core = stops;  // two far-apart stops (airport → hotel): show both
+  const acc = cssv('--accent');
+  dlay = L.layerGroup([
+    L.polyline(stops.map(s => s.ll), { color: acc, weight: 3, opacity: .85, dashArray: '2 7', lineCap: 'round', interactive: false }),
+    ...stops.map((s, i) => L.marker(s.ll, { keyboard: false, title: s.title, icon: L.divIcon({ className: 'dstop', html: String(i + 1), iconSize: [22, 22], iconAnchor: [11, 11] }) }).on('click', () => flashItem(s.ids[0])))
+  ]).addTo(dmap);
+  const far = stops.length - core.length;
+  $('#daymap-cap').textContent = `今天的路線 · ${stops.length} 站${far ? `（${far} 站在畫面外）` : ''}`;
+  if (core.length > 1) dmap.fitBounds(core.map(s => s.ll), { paddingTopLeft: [26, 48], paddingBottomRight: [26, 22], maxZoom: 16 }); else dmap.setView(core[0]?.ll || stops[0].ll, 15);
+}
 
 /* ---------- places: photo, menu and Google Maps link for anything named in the plan (places.json) ---------- */
 let P = { places: [], pics: [], photos: {} }, byKey = [];
@@ -848,22 +1005,23 @@ const picFor = p => {                                                           
   return slug ? `img/p/${slug}.jpg` : PHOTOS.day[p.day] || PHOTOS.ideas;
 };
 const picImg = p => P.ready ? `<img src="${picFor(p)}" alt="" loading="lazy" decoding="async">` : '';
-const placeRow = (p, name, extra) => `<button class="pl" type="button" data-place="${p.id}" style="--dot:${PDOT[p.t] || 'var(--muted2)'}"><i></i><span><b>${name}</b>${extra ? `<small>${extra}</small>` : ''}</span>${p.menu?.length ? '<em>菜單</em>' : '<em>地圖</em>'}</button>`;
+// one shop inside a block: a small card with its own photo (or its initial on its category colour), name, remark and what tapping opens
+const placeRow = (p, name, extra) => { const src = p.img ? `img/p/${p.img}.jpg` : ''; return `<button class="sc" type="button" data-place="${p.id}" style="--dot:${PDOT[p.t] || 'var(--muted2)'}"><span class="ph">${src ? `<img src="${src}" alt="" loading="lazy" decoding="async">${picTag(src)}` : `<i>${esc([...p.n.replace(/^[(（][^)）]*[)）]/, '')][0] || '·')}</i>`}</span><span class="tx"><b>${name}</b>${extra ? `<span class="rm">${extra}</span>` : ''}<em>${p.menu?.length ? '菜單' : '地圖'}</em></span></button>`; };
 const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
   .replace(/(約 ?)?¥[\d,]+(–[\d,]+)?/g, '<span class="yen">$&</span>')
   .replace(/(^|[^\d:>¥,/–-])((?:\d{1,2}[–-])?\d{1,2}:\d{2}(?:[–-]\d{1,2}:\d{2})?)(?![\d:])/g, '$1<span class="tm">$2</span>')
   .replace(/(不定休|週[一二三四五六日、]+休|停駛|只收現金|只收電子支付|要先預約|要先網路預約|要先訂位|現場等|提早結束|要排隊|趕不上|還沒開)/g, '<span class="warn">$1</span>');
 const splitTop = t => { const out = ['']; let d = 0; for (const c of t) { if (c === '（' || c === '(') d++; if (c === '）' || c === ')') d--; if (c === '、' && d <= 0) out.push(''); else out[out.length - 1] += c; } return out.map(x => x.trim()).filter(Boolean); };
 // a whole item that is a place name, with an optional remark in brackets; sentences that merely start with one stay text
-const asPlace = t => { const p = placeAt(t); if (!p) return null; const m = t.match(/^(.+?)\s*[（(](.*)[）)]\s*$/); if (/[，。→；：]/.test(m ? m[1] : t)) return null; return placeRow(p, esc(m ? m[1] : t), m ? inline(m[2]) : ''); };
+const asPlace = t => { const p = placeAt(t); if (!p) return null; const m = t.match(/^(.+?)\s*[（(](.*)[）)]\s*$/); if (/[，。→；：]|約 ?\d|\d ?分/.test(m ? m[1] : t)) return null; /* a sentence that starts with a place name (…走約 5 分) stays text */ return placeRow(p, esc(m ? m[1] : t), m ? inline(m[2]) : ''); };
 function rich(note) {
   const out = []; let ul = [], rows = [];
-  const flush = () => { if (ul.length) { out.push(ul.length > 1 ? `<ul>${ul.map(x => `<li>${x}</li>`).join('')}</ul>` : `<p>${ul[0]}</p>`); ul = []; } if (rows.length) { out.push(`<div>${rows.join('')}</div>`); rows = []; } };
+  const flush = () => { if (ul.length) { out.push(ul.length > 1 ? `<ul>${ul.map(x => `<li>${x}</li>`).join('')}</ul>` : `<p>${ul[0]}</p>`); ul = []; } if (rows.length) { out.push(`<div class="subs">${rows.join('')}</div>`); rows = []; } };
   for (const raw of String(note || '').split('\n')) {
     const line = raw.replace(/^\s*[-•・]\s*/, '').trim(); if (!line) continue;
     const m = line.match(/^([^：（(]{1,16})：\s*(.+)$/); const segs = splitTop(m ? m[2] : line), ps = segs.map(asPlace);
     if (ps.every(Boolean)) {
-      if (m) { flush(); out.push(`<div class="sub">${esc(m[1])}</div><div class="${m[1].includes('跳過') ? 'skip' : ''}">${ps.join('')}</div>`); }
+      if (m) { flush(); out.push(`<div class="sub">${esc(m[1])}</div><div class="subs${m[1].includes('跳過') ? ' skip' : ''}">${ps.join('')}</div>`); }
       else { if (ul.length) flush(); rows.push(...ps); }
     } else { if (rows.length) flush(); ul.push(m ? `<b>${esc(m[1])}</b>　${inline(m[2])}` : inline(line)); }
   }
@@ -880,7 +1038,7 @@ function showDetail(html, label, back) {
   const el = $('#detail'); if (el.dataset.open !== '1') opener = document.activeElement; el.innerHTML = html; el.setAttribute('aria-label', label); el.inert = false; el.dataset.open = '1'; $('#dim').dataset.open = '1';
   el.querySelector('.scroll').scrollTop = 0; const x = el.querySelector('.x:not(.back)'); x.addEventListener('click', closeDetail); x.focus({ preventScroll: true });
   el.querySelector('.back')?.addEventListener('click', () => openBlock(back));
-  el.querySelectorAll('[data-place]').forEach(b => b.addEventListener('click', () => openPlace(b.dataset.place, b.querySelector('small')?.innerHTML, back)));
+  el.querySelectorAll('[data-place]').forEach(b => b.addEventListener('click', () => openPlace(b.dataset.place, b.querySelector('.rm')?.innerHTML, back)));
 }
 function closeDetail() { const el = $('#detail'); if (el.dataset.open !== '1') return; el.dataset.open = '0'; el.inert = true; $('#dim').dataset.open = '0'; opener?.focus?.({ preventScroll: true }); }
 addEventListener('keydown', e => { if (e.key === 'Escape') closeDetail(); });
@@ -903,7 +1061,7 @@ function openBlock(b) {
 fetch('places.json').then(r => r.json()).then(j => {
   P = { ...j, ready: 1 }; byKey = j.places.flatMap(p => (p.k || [p.n]).map(k => [k.toLowerCase(), p])).sort((a, b) => b[0].length - a[0].length);
   const c = Object.values(j.photos); $('#credits').innerHTML = c.map(x => `<div class="k">${esc(x.cap)}</div><div class="v"><a href="${esc(x.pg)}" target="_blank" rel="noopener">${esc(x.by)} · ${esc(x.lic)}</a></div>`).join('');
-  renderPlan();
+  renderPlan(); renderStays();
 }).catch(e => { P.ready = 1; renderPlan(); console.warn('places', e); });
 
 /* ---------- ideas ---------- */
@@ -1107,7 +1265,9 @@ const FIELDS = {
   plan: d => `
     <div class="two"><input id="f-time" type="time" value="${esc(d?.time)}" aria-label="時間"><div class="seg" id="f-day">${DAYS.map((x, i) => `<button type="button" data-v="${i}" aria-pressed="${(d?.day ?? S.day) === i}">${x.d}</button>`).join('')}</div></div>
     <input id="f-title" placeholder="要做什麼" value="${esc(d?.title)}" required>
-    <textarea id="f-note" placeholder="一行一個重點，**這樣**會變粗體" rows="6">${esc(d?.note)}</textarea>`,
+    <textarea id="f-note" placeholder="一行一個重點，**這樣**會變粗體" rows="6">${esc(d?.note)}</textarea>
+    <label class="lbl">出發前要先</label>
+    <div class="seg" id="f-todo">${['', '訂位', '買票', '預約', '填寫'].map(v => `<button type="button" data-v="${v}" aria-pressed="${(d?.todo || '').split(' · ')[0] === v}">${v || '不用'}</button>`).join('')}</div>`,
   ideas: d => `
     <input id="f-name" placeholder="地點或活動" value="${esc(d?.name)}" required>
     <div class="seg" id="f-cat">${Object.entries(CATS).map(([k, v]) => `<button type="button" data-v="${k}" aria-pressed="${(d?.cat ?? (S.cat === 'all' ? 'sight' : S.cat)) === k}">${v}</button>`).join('')}</div>
@@ -1165,7 +1325,7 @@ $('#sheet').addEventListener('submit', async ev => {
   if (S.editing.kind === 'me') { const v = segVal('f-me'); if (!v) return toast('選一個名字'); S.me = v; store.set('me', v); closeSheet(); renderWho(); renderAll(); toast(`好，${v}`); return; }
   if (!S.db) return;
   const { kind, doc } = S.editing; let data;
-  if (kind === 'plan') data = { day: +segVal('f-day'), time: $('#f-time').value, title: $('#f-title').value.trim(), note: $('#f-note').value.trim() };
+  if (kind === 'plan') { data = { day: +segVal('f-day'), time: $('#f-time').value, title: $('#f-title').value.trim(), note: $('#f-note').value.trim(), todo: segVal('f-todo') || '' }; if (data.todo && data.todo === (doc?.todo || '').split(' · ')[0]) data.todo = doc.todo; if (!data.todo && doc?.done) Object.assign(data, { done: false, doneBy: '' }); }
   if (kind === 'ideas') data = { name: $('#f-name').value.trim(), cat: segVal('f-cat'), area: $('#f-area').value.trim(), note: $('#f-inote').value.trim(), url: $('#f-url').value.trim(), status: doc?.status || 'idea', order: doc?.order ?? Date.now() };
   if (kind === 'notes') data = { title: $('#f-ntitle').value.trim(), body: $('#f-body').value.trim(), order: doc?.order ?? Date.now() };
   if (kind === 'packing') data = { title: $('#f-ptitle').value.trim(), note: $('#f-pnote').value.trim(), by: doc?.by || {}, order: doc?.order ?? Date.now() };
@@ -1211,12 +1371,15 @@ function renderFlights() {
   </div>`).join('');
 }
 renderFlights();
-$('#stays').innerHTML = STAYS.map(h => `<div class="flight stay">
+function renderStays() {
+  $('#stays').innerHTML = STAYS.map(h => `<div class="flight stay">${h.img ? `<div class="pic stay-pic"><img src="img/p/${h.img}.jpg" alt="" loading="lazy" decoding="async">${picTag('img/p/' + h.img + '.jpg')}</div>` : ''}
     <div class="code"><span>${h.when}</span><b>${h.nights}</b></div>
     <div class="stay-name">${esc(h.name)}</div>
     <div class="meta">${esc(h.addr)}<br>${esc(h.times)}<br>${esc(h.how)}</div>
     <a class="ghostbtn" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(h.q)}" target="_blank" rel="noopener">地圖 ↗</a>
   </div>`).join('');
+}
+renderStays();
 
 /* ---------- data ---------- */
 function renderAll() { renderDays(); renderPlan(); renderCats(); renderIdeas(); renderNotes(); renderPacking(); renderExpenses(); renderHero(); renderWho(); }
