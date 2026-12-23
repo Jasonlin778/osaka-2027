@@ -2673,7 +2673,7 @@
     "新京極"
    ],
    "u": "https://maps.app.goo.gl/GGz8QEy7pAJeEcWR8",
-   "img": "teramachi",
+   "img": "shinkyogoku",
    "ll": [
     35.007161,
     135.767156
@@ -2691,7 +2691,8 @@
    "ll": [
     35.003527,
     135.768255
-   ]
+   ],
+   "img": "takashimaya-kyoto"
   },
   {
    "id": "x91",
@@ -2704,7 +2705,8 @@
    "ll": [
     35.004955,
     135.767243
-   ]
+   ],
+   "img": "hanko"
   },
   {
    "id": "x92",
@@ -2771,7 +2773,8 @@
    "ll": [
     35.007174,
     135.766811
-   ]
+   ],
+   "img": "anime-gallery"
   },
   {
    "id": "x97",
@@ -2796,7 +2799,7 @@
     "HUMAN MADE 1928 Cafe by Blue Bottle"
    ],
    "u": "https://maps.app.goo.gl/dz9eBRWX4xMAj8EVA",
-   "img": "coffee-cup",
+   "img": "bldg-1928",
    "ja": "HUMAN MADE 1928 Cafe by Blue Bottle Coffee",
    "what": "藍瓶咖啡聯名店，1928 老建築",
    "hours": "9:00–19:00",
@@ -2875,7 +2878,8 @@
    "ll": [
     35.009092,
     135.767455
-   ]
+   ],
+   "img": "stationery"
   },
   {
    "id": "x100",
@@ -2903,7 +2907,8 @@
    "ll": [
     35.00852,
     135.763097
-   ]
+   ],
+   "img": "denim"
   },
   {
    "id": "x102",
@@ -2916,7 +2921,8 @@
    "ll": [
     35.009052,
     135.761272
-   ]
+   ],
+   "img": "nakagyo-post"
   },
   {
    "id": "x103",
@@ -2930,7 +2936,8 @@
    "ll": [
     35.009583,
     135.759831
-   ]
+   ],
+   "img": "travelers-notebook"
   },
   {
    "id": "x104",
@@ -2984,7 +2991,8 @@
    "ll": [
     35.009357,
     135.759942
-   ]
+   ],
+   "img": "rose-icecream"
   },
   {
    "id": "x105",
@@ -2998,7 +3006,8 @@
    "ll": [
     35.009726,
     135.759905
-   ]
+   ],
+   "img": "kyoto-zakka"
   },
   {
    "id": "x106",
@@ -3837,7 +3846,8 @@
    "ll": [
     35.003527,
     135.768255
-   ]
+   ],
+   "img": "nintendo-kyoto"
   },
   {
    "id": "y11",
@@ -3854,7 +3864,8 @@
    "ll": [
     35.0108,
     135.759
-   ]
+   ],
+   "img": "shinpuhkan"
   },
   {
    "id": "y12",
@@ -3870,7 +3881,8 @@
    "ll": [
     34.9877,
     135.7476
-   ]
+   ],
+   "img": "kyoto-aquarium"
   },
   {
    "id": "r1",
@@ -3934,7 +3946,7 @@
    ],
    "u": "https://www.google.com/maps/search/?api=1&query=%E3%82%AC%E3%82%B7%E3%83%A3%E3%83%9D%E3%83%B3%E3%81%AE%E3%83%87%E3%83%91%E3%83%BC%E3%83%88%20%E3%81%AA%E3%82%93%E3%81%B0%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B9%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%B8%82%E6%B5%AA%E9%80%9F%E5%8C%BA%E9%9B%A3%E6%B3%A2%E4%B8%AD2-10-70%20%E3%81%AA%E3%82%93%E3%81%B0%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B9%206F",
    "ja": "ガシャポンのデパート なんばパークス店",
-   "what": "Bandai 官方大型轉蛋店，約 800 台",
+   "what": "Bandai 官方大型轉蛋店，幾百台轉蛋機",
    "hours": "11:00–22:00",
    "closed": "全年無休（依 Namba Parks 公休）",
    "visit": "到貨、售完消息看 X @gasha_nmbparks",
@@ -4543,6 +4555,25 @@
    ],
    "osaka-sign",
    "https://www.google.com/maps/dir/?api=1&origin=%E5%85%83%E7%94%BA%E9%A7%85%20%E7%A5%9E%E6%88%B8&destination=%E3%83%9B%E3%83%86%E3%83%AB%E9%98%AA%E6%80%A5%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%AC%E3%82%B9%E3%83%91%E3%82%A4%E3%82%A2%E5%A4%A7%E9%98%AA&travelmode=transit"
+  ],
+  [
+   [
+    "三条通"
+   ],
+   "sanjo-dori"
+  ],
+  [
+   [
+    "走到京都站"
+   ],
+   "kyoto-station"
+  ],
+  [
+   [
+    "地鐵到四条站",
+    "地鐵回京都站"
+   ],
+   "karasuma-line"
   ]
  ],
  "photos": {
@@ -5116,6 +5147,127 @@
    "lic": "CC BY-SA 4.0",
    "pg": "https://commons.wikimedia.org/wiki/File:Andhra_Combo_Meal.JPG",
    "mock": 1
+  },
+  "shinkyogoku": {
+   "cap": "新京極商店街 · 四條～三條",
+   "by": "NevinThompson",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Shinkyogoku_shopping_arcade,_Kyoto,_August_2019.jpg"
+  },
+  "takashimaya-kyoto": {
+   "cap": "京都高島屋 S.C. · 四條河原町",
+   "by": "inunami",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Takashimaya_Kyoto_20200405120216.jpg"
+  },
+  "nintendo-kyoto": {
+   "cap": "Nintendo KYOTO · 京都高島屋 T8 7F",
+   "by": "IagoQnsi",
+   "lic": "CC BY 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Nintendo_Kyoto_(PXL_20231226_063723987).jpg"
+  },
+  "hanko": {
+   "cap": "日本印章（示意）· 田丸印房",
+   "by": "Toshiyuki IMAI",
+   "lic": "CC BY-SA 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Seals_(2616113984).jpg",
+   "mock": true
+  },
+  "anime-gallery": {
+   "cap": "藝廊畫作（示意）· Japanime Art Gallery",
+   "by": "Bidoof2022",
+   "lic": "CC0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Sean_Go_YOD.jpg",
+   "mock": true
+  },
+  "stationery": {
+   "cap": "文具賣場（示意）· Stationery Shop",
+   "by": "MIKI Yoshihito",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Diverse_choices._(53804348769).jpg",
+   "mock": true
+  },
+  "denim": {
+   "cap": "靛藍丹寧（示意）· 45R",
+   "by": "Ajay Suresh",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:RawDenim-7_(47046393204).jpg",
+   "mock": true
+  },
+  "nakagyo-post": {
+   "cap": "中京郵便局 · 三條通",
+   "by": "Pastern",
+   "lic": "CC BY-SA 3.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Nakagy%C5%8D_Post_Office_001.JPG"
+  },
+  "bldg-1928": {
+   "cap": "1928ビル · 三條御幸町",
+   "by": "Braveheart",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:1928_Building,_Kyoto_01.jpg"
+  },
+  "travelers-notebook": {
+   "cap": "旅行手帳（示意）· TRAVELER'S FACTORY",
+   "by": "Dariusz Sankowski",
+   "lic": "CC0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Dariusz_Sankowski_2016_(Unsplash).jpg",
+   "mock": true
+  },
+  "rose-icecream": {
+   "cap": "玫瑰冰淇淋（示意）· (THISIS)SHIZEN",
+   "by": "Rebecrs",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Amorino_Gelato_Flowers_and_Macaroons.jpg",
+   "mock": true
+  },
+  "kyoto-zakka": {
+   "cap": "日本工藝雜貨（示意）· BEAMS JAPAN",
+   "by": "GuillemMedina",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:06_Nakamise-dori,_Asakusa_(T%C3%B2quio),_aparador_de_nines.jpg",
+   "mock": true
+  },
+  "shinpuhkan": {
+   "cap": "新風館 · 烏丸御池",
+   "by": "Ignis",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Shinp%C3%BBkan_Kyoto_JPN_001.jpg"
+  },
+  "kyoto-aquarium": {
+   "cap": "京都水族館 · 梅小路公園",
+   "by": "Oilstreet",
+   "lic": "CC BY 2.5",
+   "pg": "https://commons.wikimedia.org/wiki/File:KYOTO_AQUARIUM01-r.jpg"
+  },
+  "sanjo-dori": {
+   "cap": "三條通 · 京都文化博物館別館",
+   "by": "Asturio Cantabrio",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:The_Museum_of_Kyoto_annex_ac_(4).jpg"
+  },
+  "kyoto-station": {
+   "cap": "JR 京都站",
+   "by": "xiquinhosilva",
+   "lic": "CC BY 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Kyoto_Station_-_55369397806.jpg"
+  },
+  "karasuma-line": {
+   "cap": "京都市營地下鐵 烏丸線",
+   "by": "MaedaAkihiko",
+   "lic": "CC0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Kyoto-Subway_Series20-2131.jpg"
+  },
+  "stay-villa-fontaine": {
+   "cap": "梅田ガーデン · Villa Fontaine Grand 大阪梅田",
+   "by": "Yama0904",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:%E6%A2%85%E7%94%B0%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3.jpg"
+  },
+  "stay-gran-respire": {
+   "cap": "グラングリーン大阪 南館 · 阪急 GRAN RESPIRE",
+   "by": "掬茶",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Grand_Green_Osaka_20250831.jpg"
   }
  }
 }
