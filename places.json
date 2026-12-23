@@ -188,7 +188,8 @@
    "ll": [
     34.644484,
     135.513882
-   ]
+   ],
+   "img": "seijo-ishii"
   },
   {
    "id": "x5",
@@ -202,7 +203,8 @@
    "ll": [
     34.646505,
     135.514937
-   ]
+   ],
+   "img": "top-of-the-hill"
   },
   {
    "id": "x6",
@@ -279,7 +281,8 @@
    "ll": [
     34.659152,
     135.50561
-   ]
+   ],
+   "img": "mandarake"
   },
   {
    "id": "x8",
@@ -308,7 +311,8 @@
    "ll": [
     34.660204,
     135.505711
-   ]
+   ],
+   "img": "surugaya-nipponbashi"
   },
   {
    "id": "x10",
@@ -321,7 +325,8 @@
    "ll": [
     34.660547,
     135.504613
-   ]
+   ],
+   "img": "animate-nipponbashi"
   },
   {
    "id": "x11",
@@ -335,7 +340,8 @@
    "ll": [
     34.660394,
     135.506057
-   ]
+   ],
+   "img": "taito-station"
   },
   {
    "id": "x12",
@@ -349,7 +355,8 @@
    "ll": [
     34.661032,
     135.505621
-   ]
+   ],
+   "img": "kbooks-namba"
   },
   {
    "id": "x13",
@@ -362,7 +369,8 @@
    "ll": [
     34.661731,
     135.506187
-   ]
+   ],
+   "img": "jungle-figures"
   },
   {
    "id": "x14",
@@ -375,7 +383,8 @@
    "ll": [
     34.662213,
     135.505149
-   ]
+   ],
+   "img": "yellow-submarine"
   },
   {
    "id": "x15",
@@ -389,7 +398,8 @@
    "ll": [
     34.66196,
     135.505058
-   ]
+   ],
+   "img": "super-potato"
   },
   {
    "id": "x16",
@@ -416,7 +426,8 @@
    "ll": [
     34.662699,
     135.50207
-   ]
+   ],
+   "img": "namba-city"
   },
   {
    "id": "x18",
@@ -500,7 +511,8 @@
    "ll": [
     34.66373,
     135.500927
-   ]
+   ],
+   "img": "namba-skyo"
   },
   {
    "id": "x20",
@@ -514,7 +526,8 @@
    "ll": [
     34.664609,
     135.501263
-   ]
+   ],
+   "img": "takashimaya-osaka"
   },
   {
    "id": "x21",
@@ -976,7 +989,8 @@
    "ll": [
     34.681103,
     135.829876
-   ]
+   ],
+   "img": "nakagawa-masashichi"
   },
   {
    "id": "x32",
@@ -989,7 +1003,8 @@
    "ll": [
     34.677395,
     135.832636
-   ]
+   ],
+   "img": "coto-mono"
   },
   {
    "id": "x33",
@@ -1002,7 +1017,8 @@
    "ll": [
     34.676627,
     135.829132
-   ]
+   ],
+   "img": "kauri"
   },
   {
    "id": "x34",
@@ -1274,7 +1290,8 @@
    "ll": [
     34.707634,
     135.505401
-   ]
+   ],
+   "img": "only-planet"
   },
   {
    "id": "x40",
@@ -1287,7 +1304,8 @@
    "ll": [
     34.707895,
     135.505392
-   ]
+   ],
+   "img": "green-pepe"
   },
   {
    "id": "x41",
@@ -1496,7 +1514,8 @@
    "ll": [
     34.709314,
     135.503308
-   ]
+   ],
+   "img": "elemeka"
   },
   {
    "id": "x45",
@@ -1569,7 +1588,8 @@
    "ll": [
     34.707241,
     135.501688
-   ]
+   ],
+   "img": "pigsty"
   },
   {
    "id": "x47",
@@ -1583,7 +1603,8 @@
    "ll": [
     34.707419,
     135.500226
-   ]
+   ],
+   "img": "surugaya-umeda"
   },
   {
    "id": "x48",
@@ -1597,7 +1618,8 @@
    "ll": [
     34.707419,
     135.500226
-   ]
+   ],
+   "img": "maruzen-junkudo"
   },
   {
    "id": "x49",
@@ -1610,7 +1632,8 @@
    "ll": [
     34.706958,
     135.499081
-   ]
+   ],
+   "img": "animate-umeda"
   },
   {
    "id": "x50",
@@ -1624,7 +1647,8 @@
    "ll": [
     34.707953,
     135.499387
-   ]
+   ],
+   "img": "gashapon-mori"
   },
   {
    "id": "x51",
@@ -1798,7 +1822,8 @@
    "ll": [
     34.704341,
     135.500665
-   ]
+   ],
+   "img": "wego-hepfive"
   },
   {
    "id": "x55",
@@ -1812,7 +1837,8 @@
    "ll": [
     34.704091,
     135.500419
-   ]
+   ],
+   "img": "loweco-jam"
   },
   {
    "id": "x56",
@@ -1902,7 +1928,8 @@
    "ll": [
     34.704144,
     135.500436
-   ]
+   ],
+   "img": "bandai-namco-cross"
   },
   {
    "id": "x58",
@@ -2000,7 +2027,8 @@
    "ll": [
     34.702995,
     135.495292
-   ]
+   ],
+   "img": "3coins"
   },
   {
    "id": "x61",
@@ -2014,7 +2042,8 @@
    "ll": [
     34.702887,
     135.495324
-   ]
+   ],
+   "img": "cosme-osaka"
   },
   {
    "id": "x62",
@@ -2027,7 +2056,8 @@
    "ll": [
     34.702858,
     135.494807
-   ]
+   ],
+   "img": "go-slow-caravan"
   },
   {
    "id": "x63",
@@ -2041,7 +2071,8 @@
    "ll": [
     34.703243,
     135.495658
-   ]
+   ],
+   "img": "loft-lucua"
   },
   {
    "id": "x64",
@@ -2055,7 +2086,8 @@
    "ll": [
     34.704535,
     135.494393
-   ]
+   ],
+   "img": "itoya"
   },
   {
    "id": "x65",
@@ -2139,7 +2171,8 @@
    "ll": [
     34.705902,
     135.49477
-   ]
+   ],
+   "img": "gravity-research"
   },
   {
    "id": "x67",
@@ -2153,7 +2186,8 @@
    "ll": [
     34.705179,
     135.494363
-   ]
+   ],
+   "img": "muji-grandfront"
   },
   {
    "id": "x68",
@@ -2167,7 +2201,8 @@
    "ll": [
     34.706237,
     135.492697
-   ]
+   ],
+   "img": "gardens-umekita"
   },
   {
    "id": "x69",
@@ -2180,7 +2215,8 @@
    "ll": [
     34.701789,
     135.496576
-   ]
+   ],
+   "img": "nintendo-osaka"
   },
   {
    "id": "x70",
@@ -2208,7 +2244,8 @@
    "ll": [
     34.704667,
     135.49616
-   ]
+   ],
+   "img": "ishii-sports"
   },
   {
    "id": "x72",
@@ -2222,7 +2259,8 @@
    "ll": [
     34.704094,
     135.496268
-   ]
+   ],
+   "img": "yodobashi-umeda"
   },
   {
    "id": "x73",
@@ -2235,7 +2273,8 @@
    "ll": [
     34.70473,
     135.500762
-   ]
+   ],
+   "img": "standard-products"
   },
   {
    "id": "x74",
@@ -2249,7 +2288,8 @@
    "ll": [
     34.706101,
     135.498351
-   ]
+   ],
+   "img": "kuzefuku"
   },
   {
    "id": "x76",
@@ -2263,7 +2303,8 @@
    "ll": [
     34.70475,
     135.49971
-   ]
+   ],
+   "img": "daiso"
   },
   {
    "id": "x77",
@@ -2352,7 +2393,8 @@
    "ll": [
     34.701206,
     135.498612
-   ]
+   ],
+   "img": "umeda-loft"
   },
   {
    "id": "x79",
@@ -2366,7 +2408,8 @@
    "ll": [
     34.703217,
     135.500913
-   ]
+   ],
+   "img": "donki-umeda"
   },
   {
    "id": "x81",
@@ -5268,6 +5311,295 @@
    "by": "掬茶",
    "lic": "CC BY-SA 4.0",
    "pg": "https://commons.wikimedia.org/wiki/File:Grand_Green_Osaka_20250831.jpg"
+  },
+  "seijo-ishii": {
+   "cap": "成城石井 · 阿倍野",
+   "by": "Fotoinjp",
+   "lic": "CC BY 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Abeno_CUES_TOWN_%E6%88%90%E5%9F%8E%E7%9F%B3%E4%BA%95_2025.jpg"
+  },
+  "top-of-the-hill": {
+   "cap": "古著店",
+   "by": "MAKY.OREL",
+   "lic": "CC0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Fabric_patterns_of_vintage_clothing_in_second-hand_shop.jpg",
+   "mock": true
+  },
+  "mandarake": {
+   "cap": "Mandarake · 福岡店",
+   "by": "Immanuelle",
+   "lic": "CC BY 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Mandarake.jpg",
+   "mock": true
+  },
+  "surugaya-nipponbashi": {
+   "cap": "駿河屋 · 高槻店",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Surugaya_Takatsuki_shop.jpg",
+   "mock": true
+  },
+  "animate-nipponbashi": {
+   "cap": "Animate · 松山店",
+   "by": "Taitaiyaki",
+   "lic": "CC BY-SA 3.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Animatematsuyama.jpg",
+   "mock": true
+  },
+  "taito-station": {
+   "cap": "Taito Station · 難波店",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:TAITO_STATION_Namba_store.jpg",
+   "mock": true
+  },
+  "kbooks-namba": {
+   "cap": "K-BOOKS · 難波壹番館",
+   "by": "othree",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:KBooks_Osaka.jpg"
+  },
+  "jungle-figures": {
+   "cap": "復古公仔玩具",
+   "by": "paranoidnotandroid",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Vintage_Action_Figures_(3276196274).jpg",
+   "mock": true
+  },
+  "yellow-submarine": {
+   "cap": "桌遊專賣店",
+   "by": "Liuxingy",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:%E9%9B%81%E5%A1%94_%E4%B8%80%E5%AE%B6%E6%A1%8C%E6%B8%B8%E5%BA%97_02.jpg",
+   "mock": true
+  },
+  "super-potato": {
+   "cap": "Super Potato · 秋葉原店",
+   "by": "Jesusbella",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Tienda_Super_Potato_(Akihabara,_Tokio).jpg",
+   "mock": true
+  },
+  "namba-city": {
+   "cap": "Namba City · 本館",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Namba_CITY_honkan.jpg"
+  },
+  "namba-skyo": {
+   "cap": "NAMBA SkyO",
+   "by": "Fotoinjp",
+   "lic": "CC BY 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Namba_Skyo_Main_Entrance_2025.jpg"
+  },
+  "takashimaya-osaka": {
+   "cap": "高島屋 大阪店",
+   "by": "663highland",
+   "lic": "CC BY 2.5",
+   "pg": "https://commons.wikimedia.org/wiki/File:Takashimaya_osaka02_1920.jpg"
+  },
+  "nakagawa-masashichi": {
+   "cap": "中川政七商店 · 銀座店",
+   "by": "Wpcpey",
+   "lic": "CC BY 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%B7%9D%E6%94%BF%E4%B8%83%E5%95%86%E5%BA%97_in_Ginza_Six_2018.jpg",
+   "mock": true
+  },
+  "coto-mono": {
+   "cap": "紙膠帶文具",
+   "by": "しんぎんぐきゃっと",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Masking_tape-1.jpg",
+   "mock": true
+  },
+  "kauri": {
+   "cap": "日式食器店",
+   "by": "Luca Sartoni from Vienna, Austria",
+   "lic": "CC BY-SA 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E6%9D%BE%E5%B1%8B_(44705931274).jpg",
+   "mock": true
+  },
+  "only-planet": {
+   "cap": "動物絨毛玩偶",
+   "by": "Nikkaella",
+   "lic": "CC0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Plushie_Toys_-_Blue_Magic.jpg",
+   "mock": true
+  },
+  "green-pepe": {
+   "cap": "雜貨小舖",
+   "by": "B.Wisp",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Kameria.jpg",
+   "mock": true
+  },
+  "elemeka": {
+   "cap": "懷舊桌型街機",
+   "by": "Kzaral",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:%E3%83%AC%E3%83%88%E3%82%B2_2016_(31265700065).jpg",
+   "mock": true
+  },
+  "pigsty": {
+   "cap": "美式古著",
+   "by": "Rex Roof from Ann Arbor, MI, USA",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Digging_through_vintage_clothing_(3148383882).jpg",
+   "mock": true
+  },
+  "surugaya-umeda": {
+   "cap": "駿河屋 · 靜岡本店",
+   "by": "Ryo FUKAsawa",
+   "lic": "CC BY 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Surugaya_Building_at_night_(54664857301).jpg",
+   "mock": true
+  },
+  "maruzen-junkudo": {
+   "cap": "MARUZEN & ジュンク堂 · 茶屋町",
+   "by": "Suzuki0411",
+   "lic": "CC BY-SA 3.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Chaska-Chayamachi.jpg"
+  },
+  "animate-umeda": {
+   "cap": "Animate · 梅田",
+   "by": "tokumeigakarinoaoshima",
+   "lic": "CC0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Animate_Umeda.jpg"
+  },
+  "gashapon-mori": {
+   "cap": "扭蛋之森 · 茶屋町",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Gachagachanomori_Umeda-Chayamachi_shop.jpg"
+  },
+  "wego-hepfive": {
+   "cap": "WEGO · 京都店",
+   "by": "運動会プロテインパワー",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:WEGO_Kyoto.jpg",
+   "mock": true
+  },
+  "loweco-jam": {
+   "cap": "二手古著店",
+   "by": "Ryohei Noda",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Second-hand_clothing_store_(54372582359).jpg",
+   "mock": true
+  },
+  "bandai-namco-cross": {
+   "cap": "Bandai Namco Cross Store · 梅田",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC0",
+   "pg": "https://commons.wikimedia.org/wiki/File:BANDAI_NAMCO_Cross_Store_Osaka_Umeda.jpg"
+  },
+  "3coins": {
+   "cap": "3COINS 商品",
+   "by": "Kyu3a",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:3coins%E3%81%AE%E3%83%9E%E3%82%B0%E3%82%AB%E3%83%83%E3%83%97_-_1.jpg",
+   "mock": true
+  },
+  "cosme-osaka": {
+   "cap": "美妝專櫃",
+   "by": "ict.wa4",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:%E5%8C%96%E7%B2%A7%E5%93%81%E5%BA%97_2011_(5535773555).jpg",
+   "mock": true
+  },
+  "go-slow-caravan": {
+   "cap": "戶外休閒服飾",
+   "by": "Kyu3a",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Mont-bell_Nagakute_-_4.jpg",
+   "mock": true
+  },
+  "loft-lucua": {
+   "cap": "LOFT · 門真店",
+   "by": "Mr.ちゅらさん",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Kadoma_Loft_at_LaLaport_Kadoma.jpg",
+   "mock": true
+  },
+  "itoya": {
+   "cap": "伊東屋 · 銀座本店",
+   "by": "Antonio Rubio",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Ito-ya_interiors_July_2015.jpg",
+   "mock": true
+  },
+  "gravity-research": {
+   "cap": "抱石館",
+   "by": "江戸村のとくぞう",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Bouldering_2019a.jpg",
+   "mock": true
+  },
+  "muji-grandfront": {
+   "cap": "無印良品 · 有明店",
+   "by": "Antonio Tajuelo from Tokio, Japón",
+   "lic": "CC BY 2.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Entrada_de_Muji_de_Ariake_(51045900881).jpg",
+   "mock": true
+  },
+  "gardens-umekita": {
+   "cap": "園藝植栽店",
+   "by": "Bl1zz4rd-editor",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Stodels_Bergvliet_Garden_Center_Interior.jpg",
+   "mock": true
+  },
+  "nintendo-osaka": {
+   "cap": "Nintendo TOKYO",
+   "by": "Fotointheworld",
+   "lic": "CC BY 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Nintendo_TOKYO_2024.JPG",
+   "mock": true
+  },
+  "standard-products": {
+   "cap": "Standard Products · 古川橋店",
+   "by": "Mr.ちゅらさん",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Standard_Products_Soyora_Furukawabashi.jpg",
+   "mock": true
+  },
+  "kuzefuku": {
+   "cap": "日式醬油調味料",
+   "by": "Kanesue",
+   "lic": "Public domain",
+   "pg": "https://commons.wikimedia.org/wiki/File:Soy_sauce_in_supermarket.JPG",
+   "mock": true
+  },
+  "ishii-sports": {
+   "cap": "戶外用品店",
+   "by": "Kyu3a",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Mont-bell_Nagakute_-_3.jpg",
+   "mock": true
+  },
+  "yodobashi-umeda": {
+   "cap": "Yodobashi 梅田",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Yodobashi_Umeda_on_4th_March_2021.jpg"
+  },
+  "daiso": {
+   "cap": "DAISO · 古川橋店",
+   "by": "Mr.ちゅらさん",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Daiso_Soyora_Furukawabashi.jpg",
+   "mock": true
+  },
+  "umeda-loft": {
+   "cap": "梅田 LOFT",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:UMEDA_LOFT.jpg"
+  },
+  "donki-umeda": {
+   "cap": "唐吉訶德 · 梅田本店",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Don_Quijote_Umeda_Store.JPG"
   }
  }
 }
