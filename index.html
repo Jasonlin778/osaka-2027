@@ -999,9 +999,11 @@ const PDOT = { food: 'var(--c2)', cafe: 'var(--c7)', shop: 'var(--c1)', anime: '
 const placeAt = t => { const l = t.trimStart().toLowerCase(); return byKey.find(([k]) => l.startsWith(k))?.[1]; };          // line starts with a known place
 const placesIn = t => { let rest = String(t || '').toLowerCase(); const at = new Map(); for (const [k, p] of byKey) { const i = rest.indexOf(k); if (i < 0) continue; if (!at.has(p)) at.set(p, i); rest = rest.split(k).join(' '.repeat(k.length)); } return [...at].sort((x, y) => x[1] - y[1]).map(x => x[0]); }; // every known place in a text, in reading order
 const gmap = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
-const picFor = p => {                                                                                                   // title keyword first, then a place in the title or note, then the day photo
+const SENTENCE = /[，。→；：]|約 ?\d|\d ?分/;                                                                            // a line with these is text, even if it starts with a place name
+const cardPlaces = n => String(n || '').split('\n').map(l => l.trim()).filter(l => placeAt(l) && !SENTENCE.test(l.replace(/\s*[（(].*$/, ''))).map(placeAt);
+const picFor = p => {                                                                                                   // title keyword, then a place in the title, then the shop cards, then (not for rain blocks, whose notes name the plan they replace) any place in the note, then the day photo
   const t = (p.title || '').toLowerCase(), hit = P.pics.find(([ks]) => ks.some(k => t.includes(k.toLowerCase())));
-  const slug = hit ? hit[1] : [...placesIn(p.title), ...placesIn(p.note)].find(x => x.img)?.img;
+  const slug = hit ? hit[1] : [...placesIn(p.title), ...cardPlaces(p.note), ...(p.rain ? [] : placesIn(p.note))].find(x => x.img)?.img;
   return slug ? `img/p/${slug}.jpg` : PHOTOS.day[p.day] || PHOTOS.ideas;
 };
 const picImg = p => P.ready ? `<img src="${picFor(p)}" alt="" loading="lazy" decoding="async">` : '';
@@ -1013,7 +1015,7 @@ const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
   .replace(/(不定休|週[一二三四五六日、]+休|停駛|只收現金|只收電子支付|要先預約|要先網路預約|要先訂位|現場等|提早結束|要排隊|趕不上|還沒開)/g, '<span class="warn">$1</span>');
 const splitTop = t => { const out = ['']; let d = 0; for (const c of t) { if (c === '（' || c === '(') d++; if (c === '）' || c === ')') d--; if (c === '、' && d <= 0) out.push(''); else out[out.length - 1] += c; } return out.map(x => x.trim()).filter(Boolean); };
 // a whole item that is a place name, with an optional remark in brackets; sentences that merely start with one stay text
-const asPlace = t => { const p = placeAt(t); if (!p) return null; const m = t.match(/^(.+?)\s*[（(](.*)[）)]\s*$/); if (/[，。→；：]|約 ?\d|\d ?分/.test(m ? m[1] : t)) return null; /* a sentence that starts with a place name (…走約 5 分) stays text */ return placeRow(p, esc(m ? m[1] : t), m ? inline(m[2]) : ''); };
+const asPlace = t => { const p = placeAt(t); if (!p) return null; const m = t.match(/^(.+?)\s*[（(](.*)[）)]\s*$/); if (SENTENCE.test(m ? m[1] : t)) return null; return placeRow(p, esc(m ? m[1] : t), m ? inline(m[2]) : ''); };
 function rich(note) {
   const out = []; let ul = [], rows = [];
   const flush = () => { if (ul.length) { out.push(ul.length > 1 ? `<ul>${ul.map(x => `<li>${x}</li>`).join('')}</ul>` : `<p>${ul[0]}</p>`); ul = []; } if (rows.length) { out.push(`<div class="subs">${rows.join('')}</div>`); rows = []; } };
