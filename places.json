@@ -4376,9 +4376,9 @@
    "u": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%82%81%E3%81%8D%E3%81%9F%E6%B8%A9%E6%B3%89%20%E8%93%AE%20Wellbeing%20Park",
    "img": "ren-umekita",
    "ja": "うめきた温泉 蓮 Wellbeing Park",
-   "what": "GRAN RESPIRE 飯店 3–4F 的溫泉設施：天然溫泉大浴場（男女分開）、5 種三溫暖、室外溫水無邊際泳池（看うめきた公園夜景）、室內 25m 溫水泳池、岩盤浴、館內餐廳",
-   "hours": "24 小時，全年無休；泳池 6:30–23:00（20:00 後是休閒泳池）；岩盤浴 5:00–24:00；餐廳 7:00–24:00",
-   "visit": "大浴場清潔時間：男湯 2:00–3:00、女湯 4:00–6:00。泳池和泳池區三溫暖要穿泳裝，現場可以付費租。有刺青不能入館，小刺青可貼館方的遮蓋貼紙，最多 4 張。離開後不能再入館",
+   "what": "GRAN RESPIRE 飯店 3–4F 的溫泉設施。基本入館含天然溫泉大浴場、三溫暖、室內 25m 溫水泳池、健身房和休息區；室外無邊際泳池和岩盤浴要另外加價",
+   "hours": "24 小時，全年無休；室內泳池 6:30–23:00（20:00 後是休閒泳池）；健身房 24 小時；餐廳 7:00–24:00",
+   "visit": "離開後不能再入館。有刺青不能入館，小刺青可貼館方的遮蓋貼紙，最多 4 張",
    "menu_label": "價錢",
    "menu_url": "https://umekita-onsen.jp/information",
    "price_note": "官網 2026/12（含稅）",
@@ -4389,49 +4389,130 @@
      "p": "¥3,190"
     },
     {
-     "n": "入館 週末、假日",
-     "ja": "ベーシックプラン 土日祝",
-     "p": "¥3,740"
-    },
-    {
      "n": "REN App 會員 平日（App 免費加入）",
      "ja": "RENアプリ会員 平日",
      "p": "¥2,970"
     },
     {
-     "n": "只泡湯（60 分內，不含三溫暖）",
-     "ja": "入湯のみ",
-     "p": "¥1,650"
-    },
-    {
-     "n": "岩盤浴、溶岩浴 加購（平日）",
-     "ja": "岩盤浴・溶岩浴",
-     "p": "¥1,650"
-    },
-    {
-     "n": "深夜費（0:00–5:00）",
+     "n": "深夜費（0:00–5:00 還在館內）",
      "ja": "深夜料金",
      "p": "¥1,100"
     },
     {
-     "n": "超過 12 小時加收",
-     "ja": "延長料金",
-     "p": "¥2,970"
+     "n": "泳裝租借",
+     "ja": "水着レンタル",
+     "p": "¥550"
+    },
+    {
+     "n": "運動服上下租借",
+     "ja": "フィットネスウェア上下",
+     "p": "¥660"
+    },
+    {
+     "n": "室內運動鞋租借",
+     "ja": "シューズ",
+     "p": "¥330"
+    },
+    {
+     "n": "襪子（販售）",
+     "ja": "靴下",
+     "p": "¥110"
     },
     {
      "n": "刺青遮蓋貼紙（1 張）",
      "ja": "カバーシール",
      "p": "¥275–440"
-    },
-    {
-     "n": "泳裝租借",
-     "ja": "水着レンタル"
     }
    ],
    "ll": [
     34.704762,
     135.49437
    ]
+  },
+  {
+   "id": "x204",
+   "n": "蓮 大浴場",
+   "t": "sight",
+   "k": [
+    "蓮 大浴場"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%82%81%E3%81%8D%E3%81%9F%E6%B8%A9%E6%B3%89%20%E8%93%AE%20Wellbeing%20Park",
+   "img": "ren-bath",
+   "ja": "3F 大浴場",
+   "what": "男女分開。天然溫泉（神戶港溫泉）源泉池、高濃度碳酸泉、每季換的節氣湯、微氣泡浴、躺著泡的寢湯、漂浮浴、電氣浴、按摩水柱池",
+   "hours": "24 小時；清潔時間男湯 2:00–3:00、女湯 4:00–6:00",
+   "visit": "化妝間有吹風機和盥洗用品，不用自己帶",
+   "em": "設施",
+   "menu_label": "官網實景照片",
+   "menu_url": "https://umekita-onsen.jp/activity"
+  },
+  {
+   "id": "x205",
+   "n": "蓮 三溫暖",
+   "t": "sight",
+   "k": [
+    "蓮 三溫暖"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%82%81%E3%81%8D%E3%81%9F%E6%B8%A9%E6%B3%89%20%E8%93%AE%20Wellbeing%20Park",
+   "img": "ren-sauna",
+   "ja": "3F サウナ",
+   "what": "在大浴場裡，男女不一樣。男湯：會自動和自己澆水的大型桑拿、25–30℃ 水風呂、羅馬風休息區。女湯：芬蘭式乾式桑拿、香氛蒸氣桑拿（附流動足湯）、藍光的 25–30℃ 冷水池",
+   "hours": "24 小時，跟大浴場一起清潔",
+   "visit": "在浴場裡面，不用穿泳裝",
+   "em": "設施",
+   "menu_label": "官網實景照片",
+   "menu_url": "https://umekita-onsen.jp/activity"
+  },
+  {
+   "id": "x206",
+   "n": "蓮 室內泳池",
+   "t": "sight",
+   "k": [
+    "蓮 室內泳池"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%82%81%E3%81%8D%E3%81%9F%E6%B8%A9%E6%B3%89%20%E8%93%AE%20Wellbeing%20Park",
+   "img": "ren-pool",
+   "ja": "3F 屋内温水プール",
+   "what": "25m 溫水泳池、水中健身區和按摩池、泳裝桑拿、池畔吧台。20:00 後是休閒泳池，晚上水面有投影",
+   "hours": "6:30–23:00",
+   "visit": "要穿泳裝，可以自己帶，或現場租 ¥550。20:00 前要戴泳帽，20:00 後不用；泳帽、蛙鏡免費借。有課的時段可能不能下水",
+   "em": "設施",
+   "menu_label": "官網實景照片",
+   "menu_url": "https://umekita-onsen.jp/activity"
+  },
+  {
+   "id": "x207",
+   "n": "蓮 健身房",
+   "t": "sight",
+   "k": [
+    "蓮 健身房"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%82%81%E3%81%8D%E3%81%9F%E6%B8%A9%E6%B3%89%20%E8%93%AE%20Wellbeing%20Park",
+   "img": "ren-gym",
+   "ja": "3F フィットネスジム",
+   "what": "Technogym 器材，有氧和重訓都有，另有會依體力自動調整重量的 AI 循環訓練區",
+   "hours": "24 小時",
+   "visit": "要穿運動服和室內運動鞋，可以自己帶，或現場租：運動服上下 ¥660、鞋 ¥330，襪子 ¥110 用買的。器材區不能吃東西",
+   "em": "設施",
+   "menu_label": "官網實景照片",
+   "menu_url": "https://umekita-onsen.jp/activity"
+  },
+  {
+   "id": "x208",
+   "n": "蓮 休息區",
+   "t": "sight",
+   "k": [
+    "蓮 休息區"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%82%81%E3%81%8D%E3%81%9F%E6%B8%A9%E6%B3%89%20%E8%93%AE%20Wellbeing%20Park",
+   "img": "ren-umekita",
+   "ja": "4F 休憩スペース・御食事処",
+   "what": "鋪地毯、有靠墊的自由休息區（另有女性專用區），可以點餐的中央休息室，館內餐廳有發酵料理和現做壽司、關東煮",
+   "hours": "休息區 24 小時；餐廳 7:00–24:00（餐點 23:00 最後點餐）",
+   "visit": "0:00–11:00 一般休息區只限男性，女性請用女性專用區。個人湯屋和按摩椅包廂要另外付費",
+   "em": "設施",
+   "menu_label": "官網實景照片",
+   "menu_url": "https://umekita-onsen.jp/activity"
   }
  ],
  "pics": [
@@ -5842,10 +5923,37 @@
    "mock": true
   },
   "ren-umekita": {
-   "cap": "グラングリーン大阪 南館（蓮在 3–4F）",
-   "by": "掬茶",
+   "cap": "うめきた温泉 蓮 入口",
+   "by": "Fotoinjp",
+   "lic": "CC BY 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Umekita_Onsen_Ren_Wellbeing_Park_reception_2025.jpg"
+  },
+  "ren-bath": {
+   "cap": "アスティルホテル十三 大浴場",
+   "by": "アスティルホテル",
    "lic": "CC BY-SA 4.0",
-   "pg": "https://commons.wikimedia.org/wiki/File:Grand_Green_Osaka_20250831.jpg",
+   "pg": "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB%E5%8D%81%E4%B8%89_%E5%A4%A7%E6%B5%B4%E5%A0%B4.jpg",
+   "mock": true
+  },
+  "ren-sauna": {
+   "cap": "Amantaka 飯店 三溫暖（寮國）",
+   "by": "Basile Morin",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Sauna_of_the_spa_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "mock": true
+  },
+  "ren-pool": {
+   "cap": "Club On The Park 室內泳池（東京）",
+   "by": "Jc8136",
+   "lic": "CC BY-SA 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Club_on_the_Park.JPG",
+   "mock": true
+  },
+  "ren-gym": {
+   "cap": "TWA Hotel 健身房（紐約）",
+   "by": "w_lemay",
+   "lic": "CC0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Fitness_Center,_TWA_Hotel,_John_F._Kennedy_International_Airport,_Jamaica,_Queens,_New_York_City,_NY_-_48581089426.jpg",
    "mock": true
   }
  }
