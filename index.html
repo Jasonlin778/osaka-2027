@@ -993,14 +993,43 @@ function renderDayMap() {
   if (dlay) dmap.removeLayer(dlay);
   const mid = [...stops.map(s => s.ll[0])].sort((a, b) => a - b)[stops.length >> 1], mlng = [...stops.map(s => s.ll[1])].sort((a, b) => a - b)[stops.length >> 1];
   let core = stops.filter(s => kmBetween([mid, mlng], s.ll) < 15); if (core.length < 2) core = stops;  // two far-apart stops (airport → hotel): show both
-  const acc = cssv('--accent');
-  dlay = L.layerGroup([
-    L.polyline(stops.map(s => s.ll), { color: acc, weight: 3, opacity: .85, dashArray: '2 7', lineCap: 'round', interactive: false }),
-    ...stops.map((s, i) => L.marker(s.ll, { keyboard: false, title: s.title, icon: L.divIcon({ className: 'dstop', html: String(i + 1), iconSize: [22, 22], iconAnchor: [11, 11] }) }).on('click', () => flashItem(s.ids[0])))
-  ]).addTo(dmap);
   const far = stops.length - core.length;
   $('#daymap-cap').textContent = `今天的路線 · ${stops.length} 站${far ? `（${far} 站在畫面外）` : ''}`;
-  if (core.length > 1) dmap.fitBounds(core.map(s => s.ll), { paddingTopLeft: [26, 48], paddingBottomRight: [26, 22], maxZoom: 16 }); else dmap.setView(core[0]?.ll || stops[0].ll, 15);
+  if (core.length > 1) dmap.fitBounds(core.map(s => s.ll), { paddingTopLeft: [26, 48], paddingBottomRight: [26, 22], maxZoom: 16, animate: false }); else dmap.setView(core[0]?.ll || stops[0].ll, 15, { animate: false });
+  // Stops a few hundred metres apart (錦市場, 寺町, 三条…) would sit on top of each other at this zoom:
+  // spread their numbers apart and tie each moved one to its real spot with a short line.
+  const pin = spreadPins(stops.map(s => dmap.latLngToContainerPoint(s.ll)));
+  const acc = cssv('--accent'), ring = cssv('--marker-stroke');
+  dlay = L.layerGroup([
+    L.polyline(stops.map(s => s.ll), { color: acc, weight: 3, opacity: .85, dashArray: '2 7', lineCap: 'round', interactive: false }),
+    ...stops.flatMap((s, i) => pin[i].moved ? [
+      L.polyline([s.ll, dmap.containerPointToLatLng(pin[i])], { color: acc, weight: 1.5, opacity: .7, interactive: false }),
+      L.circleMarker(s.ll, { radius: 3.5, color: ring, weight: 1.5, fillColor: acc, fillOpacity: 1, interactive: false })] : []),
+    ...stops.map((s, i) => L.marker(pin[i].moved ? dmap.containerPointToLatLng(pin[i]) : s.ll, { keyboard: false, title: s.title, icon: L.divIcon({ className: 'dstop', html: String(i + 1), iconSize: [22, 22], iconAnchor: [11, 11] }) }).on('click', () => flashItem(s.ids[0])))
+  ]).addTo(dmap);
+}
+// Push the numbered pins apart until none overlap, keeping each as close to its stop as it can and inside the map, clear of the caption.
+function spreadPins(pts) {
+  const size = dmap.getSize(), cap = $('#daymap-cap').getBoundingClientRect(), box = $('#daymap').getBoundingClientRect();
+  const capR = cap.right - box.left + 13, capB = cap.bottom - box.top + 13, GAP = 29, M = 13;
+  const inView = p => p.x > -GAP && p.y > -GAP && p.x < size.x + GAP && p.y < size.y + GAP;
+  const pos = pts.map(p => ({ x: p.x, y: p.y }));
+  const keepIn = p => { p.x = Math.min(Math.max(p.x, M), size.x - M); p.y = Math.min(Math.max(p.y, M), size.y - M); if (p.x < capR && p.y < capB) { if (capB - p.y < capR - p.x) p.y = capB; else p.x = capR; } };
+  for (let step = 0; step < 300; step++) {
+    let worst = 0;
+    pos.forEach((p, i) => { if (inView(pts[i])) { p.x += (pts[i].x - p.x) * .03; p.y += (pts[i].y - p.y) * .03; } });
+    for (let i = 0; i < pos.length; i++) for (let j = i + 1; j < pos.length; j++) {
+      if (!inView(pts[i]) || !inView(pts[j])) continue;
+      let dx = pos[j].x - pos[i].x, dy = pos[j].y - pos[i].y, d = Math.hypot(dx, dy);
+      if (d >= GAP) continue;
+      if (d < .01) { const a = (j * 2.4) % (2 * Math.PI); dx = Math.cos(a); dy = Math.sin(a); d = 1; }
+      const push = (GAP - d) / 2 + .1; worst = Math.max(worst, GAP - d);
+      pos[i].x -= dx / d * push; pos[i].y -= dy / d * push; pos[j].x += dx / d * push; pos[j].y += dy / d * push;
+    }
+    pos.forEach((p, i) => inView(pts[i]) && keepIn(p));
+    if (worst < .5 && step > 20) break;
+  }
+  return pos.map((p, i) => ({ ...p, moved: inView(pts[i]) && Math.hypot(p.x - pts[i].x, p.y - pts[i].y) > 4 }));
 }
 
 /* ---------- places: photo, menu and Google Maps link for anything named in the plan (places.json) ---------- */
