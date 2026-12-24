@@ -12,7 +12,7 @@ const db = {
 };
 window.claude = { use: async n => n === 'db' ? db : n === 'user' ? { can: async () => true } : null };
 (async () => {
-  const seed = await fetch('seed.json?v=20261224-10').then(r => r.json());
+  const seed = await fetch('seed.json?v=20261225-1').then(r => r.json());
   for (const [col, rows] of Object.entries(seed)) {
     const probe = await fs.collection(BASE + col).limit(1).get({ source: 'server' });
     if (!probe.empty) continue;
@@ -996,7 +996,7 @@ function renderDayMap() {
   box.hidden = stops.length < 2 || S.tab !== 'plan'; if (box.hidden) return;
   if (!dmap) {
     dmap = L.map('daymap-m', { zoomControl: false, attributionControl: false, dragging: false, touchZoom: false, scrollWheelZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false, zoomSnap: .25 });
-    fetch('basemap.json?v=20261224-10').then(r => r.json()).then(d => { dbase = d; drawDayBase(); }).catch(() => {});
+    fetch('basemap.json?v=20261225-1').then(r => r.json()).then(d => { dbase = d; drawDayBase(); }).catch(() => {});
     const retheme = () => { drawDayBase(); renderDayMap(); };
     try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', retheme); } catch (e) {}
     new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
@@ -1111,7 +1111,7 @@ function openBlock(b) {
     <div class="foot">${canEdit() ? '<button class="btn ghost" type="button" id="d-edit">編輯</button>' : ''}<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Google 地圖 ↗</a></div>`, b.title, b);
   $('#d-edit')?.addEventListener('click', () => { closeDetail(); openSheet('plan', S.plan.find(p => p.id === b.id) || b); });
 }
-fetch('places.json?v=20261224-10').then(r => r.json()).then(j => {
+fetch('places.json?v=20261225-1').then(r => r.json()).then(j => {
   P = { ...j, ready: 1 }; byKey = j.places.flatMap(p => (p.k || [p.n]).map(k => [k.toLowerCase(), p])).sort((a, b) => b[0].length - a[0].length);
   const c = Object.values(j.photos); $('#credits').innerHTML = c.map(x => `<div class="k">${esc(x.cap)}</div><div class="v"><a href="${esc(x.pg)}" target="_blank" rel="noopener">${esc(x.by)} · ${esc(x.lic)}</a></div>`).join('');
   renderPlan(); renderStays();
@@ -1572,7 +1572,7 @@ function initMap(){
     markers.push(m);
   });
   render();
-  fetch("basemap.json?v=20261224-10").then(r=>r.json()).then(data=>{window.__base=data;drawBase(data);drawTowns();
+  fetch("basemap.json?v=20261225-1").then(r=>r.json()).then(data=>{window.__base=data;drawBase(data);drawTowns();
     map.on("zoomend",()=>{drawBase(data);drawTowns();});
   }).catch(()=>{});
   const retheme=()=>{if(window.__base){drawBase(window.__base);drawTowns();}markers.forEach((m,i)=>m.setStyle(markerStyle(i,i===sel)));render();};
