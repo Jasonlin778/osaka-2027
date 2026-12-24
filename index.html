@@ -19,7 +19,18 @@ window.claude = { use: async n => n === 'db' ? db : n === 'user' ? { can: async 
     const b = fs.batch(); for (const r of rows) { const { id, ...d } = r; b.set(fs.doc(BASE + col + '/' + id), d); } await b.commit();
   }
 })().catch(e => console.warn('seed', e));
-if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+if ('serviceWorker' in navigator) addEventListener('load', () => {
+  // A phone keeps the app open in the background for days: look for a new version each time it comes back to the front.
+  navigator.serviceWorker.register('sw.js').then(reg => document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); })).catch(() => {});
+  // A new version took over this page: reload into it, unless an edit form is open (then the next time the app is put away).
+  let had = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!had) { had = true; return; }
+    if (!document.querySelector('#sheet[data-open="1"]')) return location.reload();
+    const later = () => { if (document.visibilityState === 'hidden') location.reload(); };
+    document.addEventListener('visibilitychange', later);
+  });
+});
 })();
 </script>
 </head><body><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=Noto+Sans+TC:wght@300;400;500;600&display=swap">
