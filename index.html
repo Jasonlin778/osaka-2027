@@ -12,7 +12,7 @@ const db = {
 };
 window.claude = { use: async n => n === 'db' ? db : n === 'user' ? { can: async () => true } : null };
 (async () => {
-  const seed = await fetch('seed.json').then(r => r.json());
+  const seed = await fetch('seed.json?v=20261224-6').then(r => r.json());
   for (const [col, rows] of Object.entries(seed)) {
     const probe = await fs.collection(BASE + col).limit(1).get({ source: 'server' });
     if (!probe.empty) continue;
@@ -251,6 +251,16 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .fold>summary .n{margin-left:auto}
 .fold>summary .chev{flex:0 0 auto;align-self:center;width:8px;height:8px;margin:0 6px 2px 10px;border-right:1.8px solid var(--muted);border-bottom:1.8px solid var(--muted);transform:rotate(-45deg);transition:transform .2s var(--ease-std)}
 .fold[open]>summary .chev{transform:rotate(45deg)}
+/* 行前待辦 and 打包清單 are read on a phone: the heading is the tap target, so it is larger than the other section labels */
+.fold>summary.section{padding:6px 0}
+.fold>summary h2{font-size:18px;letter-spacing:.04em;color:var(--fg)}
+.fold>summary .n{font-size:15px;color:var(--muted)}
+.fold>summary .chev{width:10px;height:10px;border-width:0 2px 2px 0}
+.fold .pack{padding:13px 14px}
+.fold .pack .box{width:26px;height:26px}
+.fold .pack .title{font-size:17px}
+.fold .pack .sub{font-size:14px;color:var(--muted);margin-top:3px;line-height:1.4}
+.fold .donelist summary{font-size:15px}
 .fold .donelist{margin:6px 4px 0}
 .fold .donelist .list{margin-top:6px}
 /* 下雨替代: a quiet switch, rainy-day blocks under the plan, and thin drops falling over the page */
@@ -975,7 +985,7 @@ function renderDayMap() {
   box.hidden = stops.length < 2 || S.tab !== 'plan'; if (box.hidden) return;
   if (!dmap) {
     dmap = L.map('daymap-m', { zoomControl: false, attributionControl: false, dragging: false, touchZoom: false, scrollWheelZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false, zoomSnap: .25 });
-    fetch('basemap.json').then(r => r.json()).then(d => { dbase = d; drawDayBase(); }).catch(() => {});
+    fetch('basemap.json?v=20261224-6').then(r => r.json()).then(d => { dbase = d; drawDayBase(); }).catch(() => {});
     const retheme = () => { drawDayBase(); renderDayMap(); };
     try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', retheme); } catch (e) {}
     new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
@@ -1060,7 +1070,7 @@ function openBlock(b) {
     <div class="foot">${canEdit() ? '<button class="btn ghost" type="button" id="d-edit">編輯</button>' : ''}<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Google 地圖 ↗</a></div>`, b.title, b);
   $('#d-edit')?.addEventListener('click', () => { closeDetail(); openSheet('plan', S.plan.find(p => p.id === b.id) || b); });
 }
-fetch('places.json').then(r => r.json()).then(j => {
+fetch('places.json?v=20261224-6').then(r => r.json()).then(j => {
   P = { ...j, ready: 1 }; byKey = j.places.flatMap(p => (p.k || [p.n]).map(k => [k.toLowerCase(), p])).sort((a, b) => b[0].length - a[0].length);
   const c = Object.values(j.photos); $('#credits').innerHTML = c.map(x => `<div class="k">${esc(x.cap)}</div><div class="v"><a href="${esc(x.pg)}" target="_blank" rel="noopener">${esc(x.by)} · ${esc(x.lic)}</a></div>`).join('');
   renderPlan(); renderStays();
@@ -1521,7 +1531,7 @@ function initMap(){
     markers.push(m);
   });
   render();
-  fetch("basemap.json").then(r=>r.json()).then(data=>{window.__base=data;drawBase(data);drawTowns();
+  fetch("basemap.json?v=20261224-6").then(r=>r.json()).then(data=>{window.__base=data;drawBase(data);drawTowns();
     map.on("zoomend",()=>{drawBase(data);drawTowns();});
   }).catch(()=>{});
   const retheme=()=>{if(window.__base){drawBase(window.__base);drawTowns();}markers.forEach((m,i)=>m.setStyle(markerStyle(i,i===sel)));render();};
