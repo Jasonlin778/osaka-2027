@@ -12,7 +12,7 @@ const db = {
 };
 window.claude = { use: async n => n === 'db' ? db : n === 'user' ? { can: async () => true } : null };
 (async () => {
-  const seed = await fetch('seed.json?v=20261227-9').then(r => r.json());
+  const seed = await fetch('seed.json?v=20261227-10').then(r => r.json());
   for (const [col, rows] of Object.entries(seed)) {
     const probe = await fs.collection(BASE + col).limit(1).get({ source: 'server' });
     if (!probe.empty) continue;
@@ -237,6 +237,7 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .subs .sc:last-child:nth-child(odd) .ph{flex:0 0 44%}
 .subs .sc:last-child:nth-child(odd) .tx{justify-content:center}
 .subs.skip .sc{opacity:.72}
+.sc .no{position:absolute;left:6px;top:6px;z-index:1;min-width:20px;height:20px;padding:0 6px;border-radius:999px;display:grid;place-items:center;font-size:11.5px;font-weight:700;line-height:1;color:#fff;background:var(--accent);box-shadow:0 1px 3px rgba(0,0,0,.28)}
 /* things to book before the trip: one tick for both of us */
 .todo{display:flex;align-items:center;gap:9px;margin:10px 16px 0;width:calc(100% - 32px);padding:9px 12px;border-radius:12px;text-align:left;font-size:14px;font-weight:600;color:var(--danger);background:color-mix(in oklch,var(--danger) 9%,transparent);transition:transform .15s var(--ease-std)}
 .todo:active{transform:scale(.98)}
@@ -915,7 +916,7 @@ function renderPlan() {
   if (ti === S.day) { for (const p of items) if ((p.time || '00:00') <= hm) nowId = p.id; }
   const block = (p, past, isNow) => `<div class="tl-item" data-id="${esc(p.id)}" data-now="${isNow ? 1 : 0}" data-past="${past ? 1 : 0}">
       <span class="time">${esc(p.time) || ''}</span><span class="rail"><i class="dot"></i></span>
-      <div class="card"><button class="main" type="button"><span class="pic">${picImg(p)}${isNow ? '<span class="tag">現在</span>' : ''}</span><span class="title">${esc(p.title)}</span></button>${p.note ? `<div class="rich">${rich(p.note)}</div>` : ''}${p.todo ? todoBtn(p) : ''}</div>
+      <div class="card"><button class="main" type="button"><span class="pic">${picImg(p)}${isNow ? '<span class="tag">現在</span>' : ''}</span><span class="title">${esc(p.title)}</span></button>${p.note ? `<div class="rich">${rich(p.note, isRoute(p))}</div>` : ''}${p.todo ? todoBtn(p) : ''}</div>
     </div>`;
   let html = items.length ? items.map((p, idx) => block(p, ti > S.day || (ti === S.day && nowId && items.findIndex(x => x.id === nowId) > idx), p.id === nowId)).join('') : emptyCard('plan');
   if (alts.length) {
@@ -1002,7 +1003,7 @@ function renderDayMap() {
   box.hidden = stops.length < 2 || S.tab !== 'plan'; if (box.hidden) return;
   if (!dmap) {
     dmap = L.map('daymap-m', { zoomControl: false, attributionControl: false, dragging: false, touchZoom: false, scrollWheelZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false, zoomSnap: .25 });
-    fetch('basemap.json?v=20261227-9').then(r => r.json()).then(d => { dbase = d; drawDayBase(); }).catch(() => {});
+    fetch('basemap.json?v=20261227-10').then(r => r.json()).then(d => { dbase = d; drawDayBase(); }).catch(() => {});
     const retheme = () => { drawDayBase(); renderDayMap(); };
     try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', retheme); } catch (e) {}
     new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
@@ -1064,26 +1065,31 @@ const picFor = p => {                                                           
 };
 const picImg = p => P.ready ? `<img src="${picFor(p)}" alt="" loading="lazy" decoding="async">` : '';
 // one shop inside a block: a small card with its own photo (or its initial on its category colour), name, remark and what tapping opens
-const placeRow = (p, name, extra) => { const src = p.img ? `img/p/${p.img}.jpg` : ''; return `<button class="sc" type="button" data-place="${p.id}" style="--dot:${PDOT[p.t] || 'var(--muted2)'}"><span class="ph">${src ? `<img src="${src}" alt="" loading="lazy" decoding="async">${picTag(src)}` : `<i>${esc([...p.n.replace(/^[(（][^)）]*[)）]/, '')][0] || '·')}</i>`}</span><span class="tx"><b>${name}</b>${extra ? `<span class="rm">${extra}</span>` : ''}<em>${p.em || (p.menu?.length ? '菜單' : '地圖')}</em></span></button>`; };
+const placeRow = (p, name, extra, no) => { const src = p.img ? `img/p/${p.img}.jpg` : ''; return `<button class="sc" type="button" data-place="${p.id}" style="--dot:${PDOT[p.t] || 'var(--muted2)'}"><span class="ph">${no ? `<span class="no">${no}</span>` : ''}${src ? `<img src="${src}" alt="" loading="lazy" decoding="async">${picTag(src)}` : `<i>${esc([...p.n.replace(/^[(（][^)）]*[)）]/, '')][0] || '·')}</i>`}</span><span class="tx"><b>${name}</b>${extra ? `<span class="rm">${extra}</span>` : ''}<em>${p.em || (p.menu?.length ? '菜單' : '地圖')}</em></span></button>`; };
 const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
   .replace(/(約 ?)?¥[\d,]+(–[\d,]+)?/g, '<span class="yen">$&</span>')
   .replace(/(^|[^\d:>¥,/–-])((?:\d{1,2}[–-])?\d{1,2}:\d{2}(?:[–-]\d{1,2}:\d{2})?)(?![\d:])/g, '$1<span class="tm">$2</span>')
   .replace(/(不定休|週[一二三四五六日、]+休|停駛|只收現金|只收電子支付|要先預約|要先網路預約|要先訂位|現場等|提早結束|要排隊|趕不上|還沒開)/g, '<span class="warn">$1</span>');
 const splitTop = t => { const out = ['']; let d = 0; for (const c of t) { if (c === '（' || c === '(') d++; if (c === '）' || c === ')') d--; if (c === '、' && d <= 0) out.push(''); else out[out.length - 1] += c; } return out.map(x => x.trim()).filter(Boolean); };
 // a whole item that is a place name, with an optional remark in brackets; sentences that merely start with one stay text
-const asPlace = t => { const p = placeAt(t); if (!p) return null; const m = t.match(/^(.+?)\s*[（(](.*)[）)]\s*$/); if (SENTENCE.test(m ? m[1] : t)) return null; return placeRow(p, esc(m ? m[1] : t), m ? inline(m[2]) : ''); };
-function rich(note) {
-  const out = []; let ul = [], rows = [];
+const asPlace = (t, no) => { const p = placeAt(t); if (!p) return null; const m = t.match(/^(.+?)\s*[（(](.*)[）)]\s*$/); if (SENTENCE.test(m ? m[1] : t)) return null; return placeRow(p, esc(m ? m[1] : t), m ? inline(m[2]) : '', no); };
+// num: number the stops in the order the note lists them (its walking order): one number per line, so shops on one line share it;
+// not for 可跳過 / 含 groups, and only when a block has two or more stops
+const isRoute = p => !/選/.test((p.title || '') + (p.note || ''));
+function rich(note, num) {
+  const out = []; let ul = [], rows = [], n = 0;
   const flush = () => { if (ul.length) { out.push(ul.length > 1 ? `<ul>${ul.map(x => `<li>${x}</li>`).join('')}</ul>` : `<p>${ul[0]}</p>`); ul = []; } if (rows.length) { out.push(`<div class="subs">${rows.join('')}</div>`); rows = []; } };
   for (const raw of String(note || '').split('\n')) {
     const line = raw.replace(/^\s*[-•・]\s*/, '').trim(); if (!line) continue;
-    const m = line.match(/^([^：（(]{1,16})：\s*(.+)$/); const segs = splitTop(m ? m[2] : line), ps = segs.map(asPlace);
-    if (ps.every(Boolean)) {
+    const m = line.match(/^([^：（(]{1,16})：\s*(.+)$/); const segs = splitTop(m ? m[2] : line);
+    if (segs.every(x => asPlace(x))) {
+      const no = num && !(m && /跳過|含/.test(m[1])) ? ++n : 0, ps = segs.map(x => asPlace(x, no));
       if (m) { flush(); out.push(`<div class="sub">${esc(m[1])}</div><div class="subs${m[1].includes('跳過') ? ' skip' : ''}">${ps.join('')}</div>`); }
       else { if (ul.length) flush(); rows.push(...ps); }
     } else { if (rows.length) flush(); ul.push(m ? `<b>${esc(m[1])}</b>　${inline(m[2])}` : inline(line)); }
   }
-  flush(); return out.join('');
+  flush(); const html = out.join('');
+  return n > 1 ? html : html.replace(/<span class="no">\d+<\/span>/g, '');
 }
 const menuHtml = p => {
   const L = esc(p.menu_label || '菜單');  // a spa lists prices, not a menu
@@ -1113,11 +1119,11 @@ function openBlock(b) {
   if (!b) return;
   const main = placesIn(b.title), one = main.length === 1 ? main[0] : null, src = picFor(b), d = DAYS[b.day];
   const url = one?.u || P.pics.find(([ks]) => ks.some(k => b.title.toLowerCase().includes(k.toLowerCase())))?.[2] || placesIn(b.note)[0]?.u || gmap(`${b.title} ${d.place}`);
-  showDetail(`${closeX}<div class="scroll"><div class="pic"><img src="${src}" alt="">${picTag(src)}</div><div class="in"><div class="when">${d.m}/${d.d} 週${d.w}${b.time ? ' · ' + esc(b.time) : ''}${b.alt ? ' · ' + esc(b.alt) : ''}</div><h2>${esc(b.title)}</h2>${one?.ja && one.ja !== one.n ? `<div class="ja" lang="ja">${esc(one.ja)}</div>` : ''}${b.note ? `<div class="rich">${rich(b.note)}</div>` : ''}${one ? factsHtml(one) + menuHtml(one) : main.length ? `<div class="rich">${main.map(p => placeRow(p, esc(p.n), '')).join('')}</div>` : ''}</div></div>
+  showDetail(`${closeX}<div class="scroll"><div class="pic"><img src="${src}" alt="">${picTag(src)}</div><div class="in"><div class="when">${d.m}/${d.d} 週${d.w}${b.time ? ' · ' + esc(b.time) : ''}${b.alt ? ' · ' + esc(b.alt) : ''}</div><h2>${esc(b.title)}</h2>${one?.ja && one.ja !== one.n ? `<div class="ja" lang="ja">${esc(one.ja)}</div>` : ''}${b.note ? `<div class="rich">${rich(b.note, isRoute(b))}</div>` : ''}${one ? factsHtml(one) + menuHtml(one) : main.length ? `<div class="rich">${main.map(p => placeRow(p, esc(p.n), '')).join('')}</div>` : ''}</div></div>
     <div class="foot">${canEdit() ? '<button class="btn ghost" type="button" id="d-edit">編輯</button>' : ''}<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Google 地圖 ↗</a></div>`, b.title, b);
   $('#d-edit')?.addEventListener('click', () => { closeDetail(); openSheet('plan', S.plan.find(p => p.id === b.id) || b); });
 }
-fetch('places.json?v=20261227-9').then(r => r.json()).then(j => {
+fetch('places.json?v=20261227-10').then(r => r.json()).then(j => {
   P = { ...j, ready: 1 }; byKey = j.places.flatMap(p => (p.k || [p.n]).map(k => [k.toLowerCase(), p])).sort((a, b) => b[0].length - a[0].length);
   const c = Object.values(j.photos); $('#credits').innerHTML = c.map(x => `<div class="k">${esc(x.cap)}</div><div class="v"><a href="${esc(x.pg)}" target="_blank" rel="noopener">${esc(x.by)} · ${esc(x.lic)}</a></div>`).join('');
   renderPlan(); renderStays();
@@ -1578,7 +1584,7 @@ function initMap(){
     markers.push(m);
   });
   render();
-  fetch("basemap.json?v=20261227-9").then(r=>r.json()).then(data=>{window.__base=data;drawBase(data);drawTowns();
+  fetch("basemap.json?v=20261227-10").then(r=>r.json()).then(data=>{window.__base=data;drawBase(data);drawTowns();
     map.on("zoomend",()=>{drawBase(data);drawTowns();});
   }).catch(()=>{});
   const retheme=()=>{if(window.__base){drawBase(window.__base);drawTowns();}markers.forEach((m,i)=>m.setStyle(markerStyle(i,i===sel)));render();};
