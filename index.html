@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Osaka 2027</title><meta name="theme-color" content="#0b0f12" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#efe9df"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Osaka"><style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}</style><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob: wss:; script-src 'self' 'sha256-iaAk8sVYEKxKej8gjvI/II/TQwu8aYxadOn0ngtRB/I=' 'sha256-V3B3EGIB/r4sAx5k7LZx/q69xblr2ZFklHIGfW/qQf8=' 'sha256-G2Q65WQzjjV4PdPLpyne1e5M8gjWOIguKiShPmbrghE=' https://www.gstatic.com https://cdnjs.cloudflare.com; object-src 'none'; base-uri 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Osaka 2027</title><meta name="theme-color" content="#0b0f12" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#efe9df"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Osaka"><style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}</style><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 <script>
 (() => {
@@ -12,7 +12,7 @@ const db = {
 };
 window.claude = { use: async n => n === 'db' ? db : n === 'user' ? { can: async () => true } : null };
 (async () => {
-  const seed = await fetch('seed.json?v=20261227-11').then(r => r.json());
+  const seed = await fetch('seed.json?v=20261227-12').then(r => r.json());
   for (const [col, rows] of Object.entries(seed)) {
     const probe = await fs.collection(BASE + col).limit(1).get({ source: 'server' });
     if (!probe.empty) continue;
@@ -920,7 +920,9 @@ tabBtns.forEach(b => b.addEventListener('click', () => showTab(b.dataset.tab)));
 $('#to-map').addEventListener('click', () => showTab('map'));
 
 /* ---------- helpers ---------- */
-const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// links from the shared database open only as web pages, never as script
+const safeUrl = u => /^https?:\/\//i.test(String(u ?? '').trim()) ? String(u).trim() : '#';
 const check = '<svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>';
 const byTime = (a, b) => (a.time || '99') < (b.time || '99') ? -1 : 1;
 let toastT; function toast(msg) { const t = $('#toast'); t.textContent = msg; t.dataset.on = '1'; clearTimeout(toastT); toastT = setTimeout(() => t.dataset.on = '0', 1800); }
@@ -1037,7 +1039,7 @@ function renderDayMap() {
   box.hidden = stops.length < 2 || S.tab !== 'plan'; if (box.hidden) return;
   if (!dmap) {
     dmap = L.map('daymap-m', { zoomControl: false, attributionControl: false, dragging: false, touchZoom: false, scrollWheelZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false, zoomSnap: .25 });
-    fetch('basemap.json?v=20261227-11').then(r => r.json()).then(d => { dbase = d; drawDayBase(); }).catch(() => {});
+    fetch('basemap.json?v=20261227-12').then(r => r.json()).then(d => { dbase = d; drawDayBase(); }).catch(() => {});
     const retheme = () => { drawDayBase(); renderDayMap(); };
     try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', retheme); } catch (e) {}
     new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
@@ -1127,7 +1129,7 @@ function rich(note, num) {
 }
 const menuHtml = p => {
   const L = esc(p.menu_label || '菜單');  // a spa lists prices, not a menu
-  const full = p.menu_url ? `<a href="${esc(p.menu_url)}" target="_blank" rel="noopener">${p.menu?.length ? '完整' + L : '打開'} ↗</a>` : '';
+  const full = p.menu_url ? `<a href="${esc(safeUrl(p.menu_url))}" target="_blank" rel="noopener">${p.menu?.length ? '完整' + L : '打開'} ↗</a>` : '';
   if (!p.menu?.length) return p.menu_url ? `<div class="sec"><h3>${L}</h3>${full}</div>` : '';
   return `<div class="sec"><h3>${L}</h3>${full}</div>${p.menu.map(x => `<div class="mi"><span>${esc(x.n)}${x.star ? '<span class="star">招牌</span>' : ''}${x.ja && x.ja !== x.n ? `<small lang="ja">${esc(x.ja)}</small>` : ''}</span>${x.p ? `<span class="yen">${esc(x.p)}</span>` : '<span class="yen q">看現場</span>'}</div>`).join('')}${p.price_note ? `<div class="ja" style="margin-top:8px">價格來源：${esc(p.price_note)}，以店內為準</div>` : ''}`;
 };
@@ -1147,19 +1149,19 @@ function openPlace(id, extra, back) { // extra = the remark written next to the 
   const p = P.places.find(x => x.id === id); if (!p) return;
   const src = p.img ? `img/p/${p.img}.jpg` : '';
   showDetail(`${closeX}${back ? '<button class="x back" type="button" aria-label="返回">‹</button>' : ''}<div class="scroll">${src ? `<div class="pic"><img src="${src}" alt="">${picTag(src)}</div>` : `<div style="height:${back ? 46 : 6}px"></div>`}<div class="in"><h2 style="${src ? '' : 'padding-right:44px'}">${esc(p.n)}</h2>${p.ja && p.ja !== p.n ? `<div class="ja" lang="ja">${esc(p.ja)}</div>` : ''}${extra ? `<div class="rich"><p>${extra}</p></div>` : ''}${factsHtml(p)}${menuHtml(p)}</div></div>
-    <div class="foot"><a class="btn" href="${esc(p.u)}" target="_blank" rel="noopener">Google 地圖 ↗</a></div>`, p.n, back);
+    <div class="foot"><a class="btn" href="${esc(safeUrl(p.u))}" target="_blank" rel="noopener">Google 地圖 ↗</a></div>`, p.n, back);
 }
 function openBlock(b) {
   if (!b) return;
   const main = placesIn(b.title), one = main.length === 1 ? main[0] : null, src = picFor(b), d = DAYS[b.day];
   const url = one?.u || P.pics.find(([ks]) => ks.some(k => b.title.toLowerCase().includes(k.toLowerCase())))?.[2] || placesIn(b.note)[0]?.u || gmap(`${b.title} ${d.place}`);
   showDetail(`${closeX}<div class="scroll"><div class="pic"><img src="${src}" alt="">${picTag(src)}</div><div class="in"><div class="when">${d.m}/${d.d} 週${d.w}${b.time ? ' · ' + esc(b.time) : ''}${b.alt ? ' · ' + esc(b.alt) : ''}</div><h2>${esc(b.title)}</h2>${one?.ja && one.ja !== one.n ? `<div class="ja" lang="ja">${esc(one.ja)}</div>` : ''}${b.note ? `<div class="rich">${rich(b.note, isRoute(b))}</div>` : ''}${one ? factsHtml(one) + menuHtml(one) : main.length ? `<div class="rich">${main.map(p => placeRow(p, esc(p.n), '')).join('')}</div>` : ''}</div></div>
-    <div class="foot">${canEdit() ? '<button class="btn ghost" type="button" id="d-edit">編輯</button>' : ''}<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Google 地圖 ↗</a></div>`, b.title, b);
+    <div class="foot">${canEdit() ? '<button class="btn ghost" type="button" id="d-edit">編輯</button>' : ''}<a class="btn" href="${esc(safeUrl(url))}" target="_blank" rel="noopener">Google 地圖 ↗</a></div>`, b.title, b);
   $('#d-edit')?.addEventListener('click', () => { closeDetail(); openSheet('plan', S.plan.find(p => p.id === b.id) || b); });
 }
-fetch('places.json?v=20261227-11').then(r => r.json()).then(j => {
+fetch('places.json?v=20261227-12').then(r => r.json()).then(j => {
   P = { ...j, ready: 1 }; byKey = j.places.flatMap(p => (p.k || [p.n]).map(k => [k.toLowerCase(), p])).sort((a, b) => b[0].length - a[0].length);
-  const c = Object.values(j.photos); $('#credits').innerHTML = c.map(x => `<div class="k">${esc(x.cap)}</div><div class="v"><a href="${esc(x.pg)}" target="_blank" rel="noopener">${esc(x.by)} · ${esc(x.lic)}</a></div>`).join('');
+  const c = Object.values(j.photos); $('#credits').innerHTML = c.map(x => `<div class="k">${esc(x.cap)}</div><div class="v"><a href="${esc(safeUrl(x.pg))}" target="_blank" rel="noopener">${esc(x.by)} · ${esc(x.lic)}</a></div>`).join('');
   renderPlan(); renderStays();
 }).catch(e => { P.ready = 1; renderPlan(); console.warn('places', e); });
 
@@ -1189,7 +1191,7 @@ function renderIdeas() {
     <div class="row card" data-id="${i.id}" data-go="${i.status === 'go' ? 1 : 0}">
       ${thumb(i)}
       <button class="body" type="button" data-edit="${i.id}"><span class="title">${esc(i.name)}</span><div class="area">${esc(m.area)}</div>${m.price ? `<div class="price">${esc(m.price)}</div>` : ''}${v.length ? `<div class="voters">${inis(v)}</div>` : ''}</button>
-      ${i.url ? `<a class="lnk" href="${esc(i.url)}" target="_blank" rel="noopener">${LINK_LABEL[i.cat] || '連結'}</a>` : ''}
+      ${i.url ? `<a class="lnk" href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener">${LINK_LABEL[i.cat] || '連結'}</a>` : ''}
       <button class="vote" type="button" data-vote="${i.id}" aria-pressed="${S.me && i.votes && i.votes[S.me] ? 'true' : 'false'}">想去${v.length ? ` ${v.length}` : ''}</button>
       <button class="mark" type="button" data-go="${i.id}" data-on="${i.status === 'go' ? 1 : 0}" aria-label="確定要去">${check}</button>
     </div>`; }).join('') : emptyCard('ideas');
@@ -1491,7 +1493,7 @@ heroH = $('#hero').offsetHeight; onScroll();
   if (!db) { renderAll(); return; }
   try { S.writable = user ? await user.can('data.write') : null; } catch { S.writable = null; }
   const sub = (col, key, after) => db.collection(col).onSnapshot(snap => {
-    S[key] = snap.docs.map(d => ({ id: d.id, ...d.data() })); S.ready = true; after();
+    S[key] = snap.docs.filter(d => /^[\w-]{1,80}$/.test(d.id)).map(d => ({ ...d.data(), id: d.id })); S.ready = true; after();
   }, e => { console.error(col, e); S.ready = true; after(); });
   sub('plan', 'plan', () => { renderPlan(); });
   sub('ideas', 'ideas', () => { renderCats(); renderIdeas(); });
@@ -1505,7 +1507,9 @@ heroH = $('#hero').offsetHeight; onScroll();
 /* ---------- 私人資料: passport-bearing QR codes and booking codes never go to Firestore or the public repo.
    Each phone keeps its own screenshots in IndexedDB, AES-GCM encrypted with a key derived (PBKDF2) from a drawn pattern;
    the key lives only in memory and is dropped when the sheet closes or the app goes to the background. ---------- */
-const VDB = 'osaka-vault', V = { key: null, urls: [], fails: 0, until: 0 }, te = new TextEncoder(), td = new TextDecoder();
+const VDB = 'osaka-vault', V = { key: null, urls: [], ...(() => { try { return JSON.parse(localStorage.getItem('osaka.vlock')) || { fails: 0, until: 0 }; } catch { return { fails: 0, until: 0 }; } })() };
+const vSave = () => { try { localStorage.setItem('osaka.vlock', JSON.stringify({ fails: V.fails, until: V.until })); } catch {} };
+const te = new TextEncoder(), td = new TextDecoder();
 const vdb = () => new Promise((ok, no) => { const r = indexedDB.open(VDB, 1); r.onupgradeneeded = () => { r.result.createObjectStore('items', { keyPath: 'id' }); r.result.createObjectStore('meta'); }; r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
 const vtx = async (store, mode, fn) => { const d = await vdb(); return new Promise((ok, no) => { const t = d.transaction(store, mode), q = fn(t.objectStore(store)); t.oncomplete = () => { d.close(); ok(q ? q.result : undefined); }; t.onerror = t.onabort = () => { d.close(); no(t.error); }; }); };
 const vMeta = () => vtx('meta', 'readonly', o => o.get('lock'));
@@ -1514,7 +1518,7 @@ async function vKey(pat, salt) { const b = await crypto.subtle.importKey('raw', 
 const vSeal = async (key, bytes) => { const iv = rnd(12); return { iv, data: await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, bytes) }; };
 const vOpen = (key, box) => crypto.subtle.decrypt({ name: 'AES-GCM', iv: box.iv }, key, box.data);
 function vRevoke() { V.urls.forEach(u => URL.revokeObjectURL(u)); V.urls = []; }
-function vLock() { if (!V.key && !V.urls.length) return; V.key = null; vRevoke(); const f = $('#vfull'); f.hidden = true; f.querySelector('img').removeAttribute('src'); }
+function vLock() { if (!V.key && !V.urls.length) return; V.key = null; vRevoke(); const f = $('#vfull'); f.hidden = true; f.querySelector('img').removeAttribute('src'); const d = $('#detail'); if (d.querySelector('.vault')) d.innerHTML = ''; }
 document.addEventListener('visibilitychange', () => { if (document.hidden && $('#detail .vault')) closeDetail(); else if (document.hidden) vLock(); });
 const vSheet = (title, body) => showDetail(`${closeX}<div class="scroll"><div class="in vault"><div class="when">只存在這支手機</div><h2>${title}</h2>${body}</div></div>`, title);
 const DOT = i => [50 + (i % 3) * 100, 50 + Math.floor(i / 3) * 100];
@@ -1543,8 +1547,8 @@ async function openVault() {
   const pad = bindPad(async s => {
     const wait = Math.ceil((V.until - Date.now()) / 1000); if (wait > 0) { pad.bad(); return vMsg(`錯太多次，${wait} 秒後再試`); }
     vMsg('解鎖中…');
-    try { const key = await vKey(s, meta.salt); await vOpen(key, meta.check); V.key = key; V.fails = 0; vList(); }
-    catch (e) { pad.bad(); V.fails = (V.fails || 0) + 1; if (V.fails >= 5) { V.until = Date.now() + 30000 * 2 ** (V.fails - 5); vMsg('錯太多次，等一下再試'); } else vMsg('手勢不對，再畫一次'); }
+    try { const key = await vKey(s, meta.salt); await vOpen(key, meta.check); V.key = key; V.fails = 0; V.until = 0; vSave(); vList(); }
+    catch (e) { pad.bad(); V.fails = (V.fails || 0) + 1; if (V.fails >= 5) { V.until = Date.now() + Math.min(30000 * 2 ** (V.fails - 5), 3600000); vMsg('錯太多次，等一下再試'); } else vMsg('手勢不對，再畫一次'); vSave(); }
   });
   $('#vforget').addEventListener('click', vWipe);
 }
@@ -1556,7 +1560,7 @@ function vSetup() {
     if (!first) { first = s; pad.reset(); return vMsg('再畫一次確認'); }
     if (s !== first) { first = ''; pad.bad(); return vMsg('兩次不一樣，重新畫'); }
     vMsg('設定中…');
-    try { const salt = rnd(16), key = await vKey(s, salt), check = await vSeal(key, te.encode('ok')); await vtx('meta', 'readwrite', o => o.put({ salt, check }, 'lock')); V.key = key; navigator.storage?.persist?.(); vList(); }
+    try { const salt = rnd(16), key = await vKey(s, salt), check = await vSeal(key, te.encode('ok')); await vtx('meta', 'readwrite', o => o.put({ salt, check }, 'lock')); V.fails = 0; V.until = 0; vSave(); V.key = key; navigator.storage?.persist?.(); vList(); }
     catch (e) { vMsg('存不進去，這個瀏覽器可能不支援'); }
   });
 }
@@ -1599,7 +1603,7 @@ const TOWNS=[["Osaka",34.6937,135.5023,9],["Kyoto",35.0116,135.7681,9],["Kobe",3
 let cat="",region="",q="",sel=-1,rain=false,inited=false;
 try{const s=JSON.parse(localStorage.getItem("osaka.mapfilter")||"{}");cat=s.cat||"";region=s.region||"";rain=!!s.rain;}catch(e){}
 const G=id=>document.getElementById(id);
-const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cssv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const catColor=c=>cssv("--c"+(CATS.indexOf(c)+1));
 
@@ -1702,7 +1706,7 @@ function initMap(){
     markers.push(m);
   });
   render();
-  fetch("basemap.json?v=20261227-11").then(r=>r.json()).then(data=>{window.__base=data;drawBase(data);drawTowns();
+  fetch("basemap.json?v=20261227-12").then(r=>r.json()).then(data=>{window.__base=data;drawBase(data);drawTowns();
     map.on("zoomend",()=>{drawBase(data);drawTowns();});
   }).catch(()=>{});
   const retheme=()=>{if(window.__base){drawBase(window.__base);drawTowns();}markers.forEach((m,i)=>m.setStyle(markerStyle(i,i===sel)));render();};
