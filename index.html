@@ -12,7 +12,7 @@ const db = {
 };
 window.claude = { use: async n => n === 'db' ? db : n === 'user' ? { can: async () => true } : null };
 (async () => {
-  const seed = await fetch('seed.json?v=20261227-10').then(r => r.json());
+  const seed = await fetch('seed.json?v=20261227-11').then(r => r.json());
   for (const [col, rows] of Object.entries(seed)) {
     const probe = await fs.collection(BASE + col).limit(1).get({ source: 'server' });
     if (!probe.empty) continue;
@@ -237,6 +237,36 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .subs .sc:last-child:nth-child(odd) .ph{flex:0 0 44%}
 .subs .sc:last-child:nth-child(odd) .tx{justify-content:center}
 .subs.skip .sc{opacity:.72}
+/* 私人資料: screenshots that stay on this phone, encrypted, opened by drawing a pattern */
+.vopen{display:flex;align-items:center;gap:14px;width:100%;padding:16px 18px;text-align:left;color:var(--fg)}
+.vquick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 2px 0}
+.vquick a{font-size:13.5px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:8px 12px;border-radius:999px;text-decoration:none}
+.vopen .vic{flex:0 0 auto;font-size:26px;line-height:1}
+.vopen b{display:block;font-size:16px;font-weight:600}
+.vopen small{display:block;margin-top:3px;font-size:13px;color:var(--muted);line-height:1.4}
+.vault .vmsg{margin:16px 0 8px;text-align:center;font-size:15px;font-weight:600;min-height:1.5em}
+.vpad{width:min(76vw,290px);margin:0 auto;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.vpad svg{display:block;width:100%;height:auto}
+.vpad circle{fill:var(--ctl);stroke:var(--muted2);stroke-width:2.5;transition:fill .12s}
+.vpad circle.on{fill:var(--accent);stroke:var(--accent)}
+.vpad polyline{fill:none;stroke:var(--accent);stroke-width:8;stroke-linecap:round;stroke-linejoin:round;opacity:.5}
+.vpad.bad circle.on{fill:var(--danger);stroke:var(--danger)}
+.vpad.bad polyline{stroke:var(--danger)}
+.vault .vnote{font-size:13px;color:var(--muted);line-height:1.55;margin:14px 0 0}
+.vlink{display:block;margin:12px auto 0;color:var(--muted);font-size:14px;padding:8px 12px}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.vitem{margin:0;border-radius:12px;overflow:hidden;background:var(--ctl)}
+.vimg{display:block;width:100%;aspect-ratio:3/4;background:#fff}
+.vimg img{width:100%;height:100%;object-fit:contain;display:block}
+.vitem figcaption{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 10px;font-size:13px;font-weight:600;line-height:1.3}
+.vdel{flex:0 0 auto;font-size:12px;color:var(--danger);font-weight:500;padding:2px 0}
+.vadd{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.vadd input{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--ctl-stroke);background:var(--ctl);color:var(--fg);font-size:16px}
+.vfoot{display:flex;justify-content:space-between;margin-top:6px}
+.vfull{position:fixed;inset:0;z-index:45;background:#fff;display:grid;place-items:center;padding:calc(12px + env(safe-area-inset-top,0px)) 12px calc(12px + env(safe-area-inset-bottom,0px))}
+.vfull[hidden]{display:none}
+.vfull img{max-width:100%;max-height:100%;object-fit:contain}
+.vfull small{position:absolute;left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom,0px));text-align:center;font-size:13px;color:#666}
 .sc .no{position:absolute;left:6px;top:6px;z-index:1;min-width:20px;height:20px;padding:0 6px;border-radius:999px;display:grid;place-items:center;font-size:11.5px;font-weight:700;line-height:1;color:#fff;background:var(--accent);box-shadow:0 1px 3px rgba(0,0,0,.28)}
 /* things to book before the trip: one tick for both of us */
 .todo{display:flex;align-items:center;gap:9px;margin:10px 16px 0;width:calc(100% - 32px);padding:9px 12px;border-radius:12px;text-align:left;font-size:14px;font-weight:600;color:var(--danger);background:color-mix(in oklch,var(--danger) 9%,transparent);transition:transform .15s var(--ease-std)}
@@ -664,6 +694,9 @@ button{background:none;border:0;padding:0;cursor:pointer}
       <div class="prog"><i id="todo-prog"></i></div>
       <div class="list" id="todo-list"></div>
     </details>
+    <div class="section"><h2>私人資料</h2><span class="n">只存在這支手機</span></div>
+    <button class="card vopen" type="button" id="vault-open"><span class="vic">🔒</span><span><b>入境 QR code、訂位確認截圖</b><small>畫手勢打開。截圖加密後只存在這支手機，不會上傳</small></span></button>
+    <div class="vquick"><a href="https://vjw.digital.go.jp/" target="_blank" rel="noopener noreferrer">Visit Japan Web 官網登入 ↗</a><a href="https://mail.google.com/mail/u/0/#search/%E4%BA%88%E7%B4%84" target="_blank" rel="noopener noreferrer">Gmail 找訂位確認信 ↗</a></div>
     <div class="section"><h2>航班</h2><span class="n">都是當地時間</span></div>
     <div class="stack" id="flights"></div>
     <div class="section"><h2>住宿</h2><span class="n">都在梅田</span></div>
@@ -723,6 +756,7 @@ button{background:none;border:0;padding:0;cursor:pointer}
   </div>
 </form>
 <div class="sheet detail" id="detail" role="dialog" aria-modal="true" aria-label="詳細" inert></div>
+<div class="vfull" id="vfull" hidden><img alt="私人截圖"><small>點一下關閉</small></div>
 <div class="toast glass" id="toast"></div>
 
 <script>
@@ -1003,7 +1037,7 @@ function renderDayMap() {
   box.hidden = stops.length < 2 || S.tab !== 'plan'; if (box.hidden) return;
   if (!dmap) {
     dmap = L.map('daymap-m', { zoomControl: false, attributionControl: false, dragging: false, touchZoom: false, scrollWheelZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false, zoomSnap: .25 });
-    fetch('basemap.json?v=20261227-10').then(r => r.json()).then(d => { dbase = d; drawDayBase(); }).catch(() => {});
+    fetch('basemap.json?v=20261227-11').then(r => r.json()).then(d => { dbase = d; drawDayBase(); }).catch(() => {});
     const retheme = () => { drawDayBase(); renderDayMap(); };
     try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', retheme); } catch (e) {}
     new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
@@ -1105,7 +1139,7 @@ function showDetail(html, label, back) {
   el.querySelector('.back')?.addEventListener('click', () => openBlock(back));
   el.querySelectorAll('[data-place]').forEach(b => b.addEventListener('click', () => openPlace(b.dataset.place, b.querySelector('.rm')?.innerHTML, back)));
 }
-function closeDetail() { const el = $('#detail'); if (el.dataset.open !== '1') return; el.dataset.open = '0'; el.inert = true; $('#dim').dataset.open = '0'; opener?.focus?.({ preventScroll: true }); }
+function closeDetail() { vLock(); const el = $('#detail'); if (el.dataset.open !== '1') return; el.dataset.open = '0'; el.inert = true; $('#dim').dataset.open = '0'; opener?.focus?.({ preventScroll: true }); }
 addEventListener('keydown', e => { if (e.key === 'Escape') closeDetail(); });
 const closeX = '<button class="x" type="button" aria-label="關閉">×</button>';
 const picTag = src => { const c = P.photos[src.replace(/^img\/p\/|\.jpg$/g, '')]; return c?.mock ? '<small>示意圖</small>' : ''; };
@@ -1123,7 +1157,7 @@ function openBlock(b) {
     <div class="foot">${canEdit() ? '<button class="btn ghost" type="button" id="d-edit">編輯</button>' : ''}<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Google 地圖 ↗</a></div>`, b.title, b);
   $('#d-edit')?.addEventListener('click', () => { closeDetail(); openSheet('plan', S.plan.find(p => p.id === b.id) || b); });
 }
-fetch('places.json?v=20261227-10').then(r => r.json()).then(j => {
+fetch('places.json?v=20261227-11').then(r => r.json()).then(j => {
   P = { ...j, ready: 1 }; byKey = j.places.flatMap(p => (p.k || [p.n]).map(k => [k.toLowerCase(), p])).sort((a, b) => b[0].length - a[0].length);
   const c = Object.values(j.photos); $('#credits').innerHTML = c.map(x => `<div class="k">${esc(x.cap)}</div><div class="v"><a href="${esc(x.pg)}" target="_blank" rel="noopener">${esc(x.by)} · ${esc(x.lic)}</a></div>`).join('');
   renderPlan(); renderStays();
@@ -1468,6 +1502,90 @@ heroH = $('#hero').offsetHeight; onScroll();
   try { db.doc('settings/fx').onSnapshot(d => { const v = d && d.exists !== false && d.data ? d.data() : null; if (v && v.jpy_per_twd) { S.fx = +v.jpy_per_twd; renderExpenses(); } }, () => {}); } catch (e) {}
   renderAll();
 })();
+/* ---------- 私人資料: passport-bearing QR codes and booking codes never go to Firestore or the public repo.
+   Each phone keeps its own screenshots in IndexedDB, AES-GCM encrypted with a key derived (PBKDF2) from a drawn pattern;
+   the key lives only in memory and is dropped when the sheet closes or the app goes to the background. ---------- */
+const VDB = 'osaka-vault', V = { key: null, urls: [], fails: 0, until: 0 }, te = new TextEncoder(), td = new TextDecoder();
+const vdb = () => new Promise((ok, no) => { const r = indexedDB.open(VDB, 1); r.onupgradeneeded = () => { r.result.createObjectStore('items', { keyPath: 'id' }); r.result.createObjectStore('meta'); }; r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
+const vtx = async (store, mode, fn) => { const d = await vdb(); return new Promise((ok, no) => { const t = d.transaction(store, mode), q = fn(t.objectStore(store)); t.oncomplete = () => { d.close(); ok(q ? q.result : undefined); }; t.onerror = t.onabort = () => { d.close(); no(t.error); }; }); };
+const vMeta = () => vtx('meta', 'readonly', o => o.get('lock'));
+const rnd = n => crypto.getRandomValues(new Uint8Array(n));
+async function vKey(pat, salt) { const b = await crypto.subtle.importKey('raw', te.encode('osaka-vault|' + pat), 'PBKDF2', false, ['deriveKey']); return crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: 310000, hash: 'SHA-256' }, b, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']); }
+const vSeal = async (key, bytes) => { const iv = rnd(12); return { iv, data: await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, bytes) }; };
+const vOpen = (key, box) => crypto.subtle.decrypt({ name: 'AES-GCM', iv: box.iv }, key, box.data);
+function vRevoke() { V.urls.forEach(u => URL.revokeObjectURL(u)); V.urls = []; }
+function vLock() { if (!V.key && !V.urls.length) return; V.key = null; vRevoke(); const f = $('#vfull'); f.hidden = true; f.querySelector('img').removeAttribute('src'); }
+document.addEventListener('visibilitychange', () => { if (document.hidden && $('#detail .vault')) closeDetail(); else if (document.hidden) vLock(); });
+const vSheet = (title, body) => showDetail(`${closeX}<div class="scroll"><div class="in vault"><div class="when">只存在這支手機</div><h2>${title}</h2>${body}</div></div>`, title);
+const DOT = i => [50 + (i % 3) * 100, 50 + Math.floor(i / 3) * 100];
+const padHTML = msg => `<p class="vmsg" id="vmsg">${msg}</p><div class="vpad" id="vpad"><svg viewBox="0 0 300 300" aria-hidden="true"><polyline id="vline" points=""/>${[...Array(9)].map((_, i) => `<circle cx="${DOT(i)[0]}" cy="${DOT(i)[1]}" r="14" data-i="${i}"/>`).join('')}</svg></div>`;
+const vMsg = t => { $('#vmsg').textContent = t; };
+// 3×3 pattern pad; passing straight over a dot between two picked dots picks it too
+function bindPad(onDone) {
+  const pad = $('#vpad'), svg = pad.querySelector('svg'), line = $('#vline'); let seq = [], on = false;
+  const pt = e => { const r = svg.getBoundingClientRect(); return [(e.clientX - r.left) * 300 / r.width, (e.clientY - r.top) * 300 / r.height]; };
+  const draw = tip => line.setAttribute('points', [...seq.map(DOT), ...(tip ? [tip] : [])].map(p => p.join(',')).join(' '));
+  const pick = i => { if (seq.includes(i)) return; const a = seq[seq.length - 1]; if (a !== undefined && (a % 3 + i % 3) % 2 === 0 && (Math.floor(a / 3) + Math.floor(i / 3)) % 2 === 0) { const m = (Math.floor(a / 3) + Math.floor(i / 3)) / 2 * 3 + (a % 3 + i % 3) / 2; if (!seq.includes(m)) { seq.push(m); svg.querySelector(`[data-i="${m}"]`).classList.add('on'); } } seq.push(i); svg.querySelector(`[data-i="${i}"]`).classList.add('on'); };
+  const hit = ([x, y]) => { for (let i = 0; i < 9; i++) { const [cx, cy] = DOT(i); if (Math.hypot(x - cx, y - cy) < 36) pick(i); } };
+  const reset = () => { seq = []; draw(); svg.querySelectorAll('.on').forEach(c => c.classList.remove('on')); pad.classList.remove('bad'); };
+  pad.addEventListener('pointerdown', e => { e.preventDefault(); reset(); on = true; pad.setPointerCapture?.(e.pointerId); const p = pt(e); hit(p); draw(p); });
+  pad.addEventListener('pointermove', e => { if (!on) return; e.preventDefault(); const p = pt(e); hit(p); draw(p); });
+  const end = () => { if (!on) return; on = false; draw(); if (seq.length) onDone(seq.join('')); };
+  pad.addEventListener('pointerup', end); pad.addEventListener('pointercancel', end);
+  return { reset, bad: () => { pad.classList.add('bad'); setTimeout(reset, 700); } };
+}
+async function openVault() {
+  if (window.top !== window.self) return toast('請直接打開這個網站再用私人資料');
+  if (!window.indexedDB || !window.crypto?.subtle) return toast('這個瀏覽器不能存私人資料');
+  let meta; try { meta = await vMeta(); } catch (e) { return toast('這個瀏覽器不能存私人資料，無痕模式不行'); }
+  if (!meta) return vSetup();
+  vSheet('私人資料', padHTML('畫手勢解鎖') + '<button class="vlink" type="button" id="vforget">忘記手勢</button>');
+  const pad = bindPad(async s => {
+    const wait = Math.ceil((V.until - Date.now()) / 1000); if (wait > 0) { pad.bad(); return vMsg(`錯太多次，${wait} 秒後再試`); }
+    vMsg('解鎖中…');
+    try { const key = await vKey(s, meta.salt); await vOpen(key, meta.check); V.key = key; V.fails = 0; vList(); }
+    catch (e) { pad.bad(); V.fails = (V.fails || 0) + 1; if (V.fails >= 5) { V.until = Date.now() + 30000 * 2 ** (V.fails - 5); vMsg('錯太多次，等一下再試'); } else vMsg('手勢不對，再畫一次'); }
+  });
+  $('#vforget').addEventListener('click', vWipe);
+}
+function vSetup() {
+  vSheet('設定手勢', padHTML('畫一個手勢，至少連 4 個點') + '<p class="vnote">這個手勢只用在這支手機。忘記的話只能清掉重加，相簿裡的原圖不受影響。</p>');
+  let first = '';
+  const pad = bindPad(async s => {
+    if (s.length < 4) { pad.bad(); return vMsg('至少連 4 個點，再畫一次'); }
+    if (!first) { first = s; pad.reset(); return vMsg('再畫一次確認'); }
+    if (s !== first) { first = ''; pad.bad(); return vMsg('兩次不一樣，重新畫'); }
+    vMsg('設定中…');
+    try { const salt = rnd(16), key = await vKey(s, salt), check = await vSeal(key, te.encode('ok')); await vtx('meta', 'readwrite', o => o.put({ salt, check }, 'lock')); V.key = key; navigator.storage?.persist?.(); vList(); }
+    catch (e) { vMsg('存不進去，這個瀏覽器可能不支援'); }
+  });
+}
+async function vWipe() {
+  if (!confirm('會刪掉這支手機上的手勢和所有私人截圖，相簿裡的原圖不受影響。確定？')) return;
+  closeDetail(); await new Promise(ok => { const r = indexedDB.deleteDatabase(VDB); r.onsuccess = r.onerror = r.onblocked = () => ok(); }); toast('已清除，下次打開重新設定手勢');
+}
+async function vList() {
+  if (!V.key) return openVault();
+  vRevoke(); const shown = [];
+  for (const it of (await vtx('items', 'readonly', o => o.getAll())).sort((a, b) => a.at - b.at)) {
+    try { const url = URL.createObjectURL(new Blob([await vOpen(V.key, it.img)], { type: it.type })); V.urls.push(url); shown.push({ id: it.id, url, label: td.decode(await vOpen(V.key, it.label)) }); } catch (e) {}
+  }
+  vSheet('私人資料', `<div class="vgrid">${shown.map(x => `<figure class="vitem"><button type="button" class="vimg" data-url="${x.url}" aria-label="放大 ${esc(x.label)}"><img src="${x.url}" alt=""></button><figcaption><span>${esc(x.label)}</span><button type="button" class="vdel" data-id="${x.id}">刪除</button></figcaption></figure>`).join('')}</div>${shown.length ? '' : '<p class="vnote">還沒有東西。在下面輸入名稱，再從相簿選截圖。</p>'}
+    <div class="vadd"><input id="vlabel" type="text" maxlength="40" placeholder="這張是什麼，例：入境 QR 彥文" autocomplete="off"><input id="vfile" type="file" accept="image/*" multiple hidden><button class="btn" type="button" id="vpick">＋ 從相簿加入截圖</button></div>
+    <p class="vnote">點圖片會全螢幕顯示，給海關或店員掃。截圖只存在這支手機，另一支手機要自己加。關掉這個視窗或切到別的 App 就會鎖上。相簿裡的原圖留著當備份。</p>
+    <div class="vfoot"><button class="btn ghost" type="button" id="vlockbtn">鎖上</button><button class="btn ghost danger" type="button" id="vforget">忘記手勢</button></div>`);
+  $('#vpick').addEventListener('click', () => $('#vfile').click());
+  $('#vfile').addEventListener('change', async e => {
+    const files = [...e.target.files]; if (!files.length || !V.key) return; const base = $('#vlabel').value.trim() || '截圖';
+    try { for (const [n, f] of files.entries()) { const img = await vSeal(V.key, await f.arrayBuffer()), label = await vSeal(V.key, te.encode(files.length > 1 ? `${base} ${n + 1}` : base)); await vtx('items', 'readwrite', o => o.put({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), at: Date.now() + n, type: f.type || 'image/jpeg', img, label })); } navigator.storage?.persist?.(); toast('已加入'); vList(); }
+    catch (err) { toast('存不進去，可能空間不夠'); }
+  });
+  document.querySelectorAll('#detail .vimg').forEach(b => b.addEventListener('click', () => { const f = $('#vfull'); f.querySelector('img').src = b.dataset.url; f.hidden = false; }));
+  document.querySelectorAll('#detail .vdel').forEach(b => b.addEventListener('click', async () => { if (!confirm('刪除這張截圖？')) return; await vtx('items', 'readwrite', o => o.delete(b.dataset.id)); vList(); }));
+  $('#vlockbtn').addEventListener('click', closeDetail); $('#vforget').addEventListener('click', vWipe);
+}
+$('#vfull').addEventListener('click', () => { const f = $('#vfull'); f.hidden = true; });
+$('#vault-open').addEventListener('click', openVault);
 })();
 </script>
 <script>
@@ -1584,7 +1702,7 @@ function initMap(){
     markers.push(m);
   });
   render();
-  fetch("basemap.json?v=20261227-10").then(r=>r.json()).then(data=>{window.__base=data;drawBase(data);drawTowns();
+  fetch("basemap.json?v=20261227-11").then(r=>r.json()).then(data=>{window.__base=data;drawBase(data);drawTowns();
     map.on("zoomend",()=>{drawBase(data);drawTowns();});
   }).catch(()=>{});
   const retheme=()=>{if(window.__base){drawBase(window.__base);drawTowns();}markers.forEach((m,i)=>m.setStyle(markerStyle(i,i===sel)));render();};
