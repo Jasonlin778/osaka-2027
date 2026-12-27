@@ -341,7 +341,11 @@
     34.660394,
     135.506057
    ],
-   "img": "taito-station"
+   "img": "goroneco-nihonbashi",
+   "what": "夾娃娃，找ごろねこサミット的小貓咪",
+   "hours": "10:00–24:00",
+   "closed": "年中無休",
+   "visit": "在你們拿到的ごろねこサミット入荷清單上。清單只代表有進貨，1 月去的時候不一定還在。"
   },
   {
    "id": "x12",
@@ -498,6 +502,26 @@
    "ll": [
     34.663419,
     135.503055
+   ]
+  },
+  {
+   "id": "x210",
+   "n": "Taito Station 難波",
+   "t": "anime",
+   "k": [
+    "Taito Station 難波",
+    "タイトーステーション 難波店"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E3%83%88%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E9%9B%A3%E6%B3%A2%E5%BA%97%20%E9%9B%A3%E6%B3%A2%E5%8D%83%E6%97%A5%E5%89%8D15-12",
+   "img": "goroneco-namba",
+   "ja": "タイトーステーション 難波店",
+   "what": "夾娃娃，找ごろねこサミット的小貓咪",
+   "hours": "10:00–24:00",
+   "closed": "年中無休",
+   "visit": "在藏壽司 難波日本橋店旁邊，走路 1 分，吃完晚餐直接過去。在你們拿到的ごろねこサミット入荷清單上。清單只代表有進貨，1 月去的時候不一定還在。",
+   "ll": [
+    34.663303,
+    135.503189
    ]
   },
   {
@@ -6041,6 +6065,20 @@
    "by": "Kent Wang",
    "lic": "CC BY 4.0",
    "pg": "https://commons.wikimedia.org/wiki/File:Sri_Lankan_rice_and_curry.jpg",
+   "mock": true
+  },
+  "goroneco-nihonbashi": {
+   "cap": "小貓咪示意圖，不是ごろねこサミット官方圖",
+   "by": "Jakub Hałun",
+   "lic": "CC BY 4.0",
+   "pg": "https://commons.wikimedia.org/wiki/File:Cat_sleeping_in_the_Ng%E1%BB%8Dc_S%C6%A1n_Temple_in_Hanoi,_20240204_1309_5747.jpg",
+   "mock": true
+  },
+  "goroneco-namba": {
+   "cap": "小貓咪示意圖，不是ごろねこサミット官方圖",
+   "by": "Marie-Lan Nguyen",
+   "lic": "CC BY 2.5",
+   "pg": "https://commons.wikimedia.org/wiki/File:Golden_tabby_and_white_kitten_n01.jpg",
    "mock": true
   }
  }
