@@ -6,3 +6,9 @@
 
 # local preview config
 .claude/
+
+# Firestore backups (tools/backup.py): notes and expenses stay off the public repo
+backup/
+
+# Python
+__pycache__/
