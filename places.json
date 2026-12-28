@@ -1739,18 +1739,23 @@
   },
   {
    "id": "x50",
-   "n": "扭蛋之森 茶屋町",
+   "n": "扭蛋之森 梅田茶屋町店",
    "t": "anime",
    "k": [
     "扭蛋之森",
-    "扭蛋之森 茶屋町"
+    "扭蛋之森 茶屋町",
+    "扭蛋之森 梅田茶屋町店"
    ],
    "u": "https://maps.app.goo.gl/qd7JAf6CmQrw2nta7",
    "ll": [
     34.707953,
     135.499387
    ],
-   "img": "gashapon-mori"
+   "img": "gashapon-mori",
+   "ja": "ガチャガチャの森 梅田茶屋町店",
+   "what": "梅田最大的扭蛋專賣店，兩層樓約 2,400 台",
+   "hours": "週日–週四 11:00–21:00；週五、六 11:00–22:00",
+   "visit": "獨立路面店，阪急大阪梅田站走路約 5 分。2F 在 2026 年 3 月改成照廠牌分區佈置的樓層，萬代、奇譚俱樂部、T-ARTS 等各有一區。"
   },
   {
    "id": "x51",
@@ -5745,7 +5750,7 @@
    "pg": "https://commons.wikimedia.org/wiki/File:Animate_Umeda.jpg"
   },
   "gashapon-mori": {
-   "cap": "扭蛋之森 · 茶屋町",
+   "cap": "扭蛋之森 · 梅田茶屋町店",
    "by": "Tokumeigakarinoaoshima",
    "lic": "CC BY-SA 4.0",
    "pg": "https://commons.wikimedia.org/wiki/File:Gachagachanomori_Umeda-Chayamachi_shop.jpg"
