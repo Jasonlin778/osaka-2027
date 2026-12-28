@@ -2294,7 +2294,11 @@
     34.705179,
     135.494363
    ],
-   "img": "muji-grandfront"
+   "img": "muji-grandfront",
+   "ja": "無印良品 グランフロント大阪",
+   "what": "關西最大的無印良品，北館 2–4F 三層樓",
+   "hours": "11:00–21:00（MUJI Coffee 點餐到 20:30）",
+   "visit": "在 Grand Front 大阪北館 2–4F，2023 年擴大成三層樓。2F 是衣服區。"
   },
   {
    "id": "x68",
@@ -4645,6 +4649,27 @@
    "what": "日本平價服飾連鎖，衣服、襪子、居家服都便宜",
    "hours": "10:00–20:00",
    "visit": "在阪急オアシスあべの店 1F，官網標示為免稅店舖。BUNGO 往南走約 8 分。"
+  },
+  {
+   "id": "x212",
+   "n": "好日山莊 Grand Front 大阪店",
+   "t": "shop",
+   "k": [
+    "好日山莊",
+    "好日山荘",
+    "好日山莊 Grand Front 大阪店"
+   ],
+   "u": "https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E6%97%A5%E5%B1%B1%E8%8D%98%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E5%A4%A7%E9%98%AA%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%B7%B1%E7%94%BA3-1",
+   "ll": [
+    34.705902,
+    135.49477
+   ],
+   "img": "grandfront",
+   "ja": "好日山荘 グランフロント大阪店",
+   "what": "日本登山用品連鎖的大型店，衣服、鞋子、背包、露營小物都有",
+   "hours": "平日 11:00–21:00；週六日、假日 10:00–20:00",
+   "closed": "無休",
+   "visit": "在 Grand Front 大阪北館的 Knowledge Capital 5F，樓上 6F 是 GRAVITY RESEARCH 抱石館。官網標示有暢貨區（outlet），也有試穿登山鞋用的試走坡道。"
   }
  ],
  "pics": [
